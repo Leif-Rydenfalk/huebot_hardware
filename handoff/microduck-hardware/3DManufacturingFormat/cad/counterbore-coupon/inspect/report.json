@@ -1,0 +1,77 @@
+{
+  "blank": [],
+  "bounds_mm": {
+    "max": [
+      48.0,
+      24.0,
+      6.0
+    ],
+    "min": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size": [
+      48.0,
+      24.0,
+      6.0
+    ]
+  },
+  "parts": [
+    "res/out/coupon-plate.stl"
+  ],
+  "sheet": "inspect/sheet.png",
+  "triangles": 5180,
+  "views": [
+    {
+      "file": "inspect/front.png",
+      "ink": 0.082,
+      "view": "front"
+    },
+    {
+      "file": "inspect/back.png",
+      "ink": 0.082,
+      "view": "back"
+    },
+    {
+      "file": "inspect/left.png",
+      "ink": 0.0411,
+      "view": "left"
+    },
+    {
+      "file": "inspect/right.png",
+      "ink": 0.0411,
+      "view": "right"
+    },
+    {
+      "file": "inspect/top.png",
+      "ink": 0.31,
+      "view": "top"
+    },
+    {
+      "file": "inspect/bottom.png",
+      "ink": 0.31,
+      "view": "bottom"
+    },
+    {
+      "file": "inspect/iso.png",
+      "ink": 0.1245,
+      "view": "iso"
+    },
+    {
+      "file": "inspect/iso-under.png",
+      "ink": 0.1247,
+      "view": "iso-under"
+    },
+    {
+      "file": "inspect/cut-x@6.0.png",
+      "ink": 0.0704,
+      "view": "cut-x@6.0"
+    },
+    {
+      "file": "inspect/cut-z@3.0.png",
+      "ink": 0.1573,
+      "view": "cut-z@3.0"
+    }
+  ]
+}

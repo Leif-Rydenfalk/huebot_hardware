@@ -1,0 +1,115 @@
+{
+  "focus": null,
+  "out": "/home/asdfghj/dev/microduck-ce/cad/counterbore-coupon/inspect",
+  "parts": [
+    {
+      "name": "coupon-plate.stl",
+      "path": "/home/asdfghj/dev/microduck-ce/cad/counterbore-coupon/res/out/coupon-plate.stl",
+      "rgb": [
+        0.8999999761581421,
+        0.6000000238418579,
+        0.20000000298023224
+      ]
+    }
+  ],
+  "px": 900,
+  "turntable": 0,
+  "views": [
+    {
+      "dir": [
+        0,
+        -1,
+        0
+      ],
+      "name": "front",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        1,
+        0
+      ],
+      "name": "back",
+      "ortho": true
+    },
+    {
+      "dir": [
+        -1,
+        0,
+        0
+      ],
+      "name": "left",
+      "ortho": true
+    },
+    {
+      "dir": [
+        1,
+        0,
+        0
+      ],
+      "name": "right",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "name": "top",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        0,
+        -1
+      ],
+      "name": "bottom",
+      "ortho": true
+    },
+    {
+      "dir": [
+        1,
+        -1,
+        0.8
+      ],
+      "name": "iso"
+    },
+    {
+      "dir": [
+        -1,
+        1,
+        -0.8
+      ],
+      "name": "iso-under"
+    },
+    {
+      "cut": {
+        "at": 6.0,
+        "axis": "x",
+        "keep_positive": true
+      },
+      "dir": [
+        -1.0,
+        -0.35,
+        0.3
+      ],
+      "name": "cut-x@6.0"
+    },
+    {
+      "cut": {
+        "at": 3.0,
+        "axis": "z",
+        "keep_positive": false
+      },
+      "dir": [
+        0.3,
+        -0.35,
+        1.0
+      ],
+      "name": "cut-z@3.0"
+    }
+  ]
+}
