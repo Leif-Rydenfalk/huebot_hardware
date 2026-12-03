@@ -1,0 +1,25 @@
+node-run: -> leif-desk (hetzner), score 0.23, load 1.64
+node-run: job folder on leif-desk in 0.6 s (rsync)
+{"name":"coupon-plate","rev":"43dbfa6aae8ba5cb","volume":6269.227626517988,"area":3709.3430493208157,"bbox":[0.0,0.0,0.0,48.0,24.0,6.0],"faces":[{"id":0,"kind":"plane","area":144.0,"pos":[0.0,0.0,0.0,0.0,24.0,6.0,0.0,24.0,0.0,0.0,0.0,6.0],"idx":[0,1,2,1,0,3]},{"id":1,"kind":"plane","area":288.0,"pos
+thread 'main' (3658698) panicked at /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/io/stdio.rs:1168:9:
+failed printing to stdout: Broken pipe (os error 32)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+259084 bytes -> out/coupon-plate.stl (rev 43dbfa6aae8ba5cb, 591 ms)
+83812 bytes -> out/coupon-plate.step (rev 43dbfa6aae8ba5cb, 186 ms)
+{"name":"coupon-block","rev":"52e2f697adaba3ea","volume":11274.981447258186,"area":4101.749509108321,"bbox":[0.0,0.0,0.0,48.0,24.0,10.000000000000002],"faces":[{"id":0,"kind":"plane","area":239.99999999999997,"pos":[0.0,0.0,0.0,0.0,24.0,10.0,0.0,24.0,0.0,0.0,0.0,10.0],"idx":[0,1,2,1,0,3]},{"id":1,"k
+thread 'main' (3658793) panicked at /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/io/stdio.rs:1168:9:
+failed printing to stdout: Broken pipe (os error 32)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+129084 bytes -> out/coupon-block.stl (rev 52e2f697adaba3ea, 267 ms)
+46838 bytes -> out/coupon-block.step (rev 52e2f697adaba3ea, 96 ms)
+total 524
+drwxr-xr-x 2 leif leif   4096 Oct 22 11:46 .
+drwxr-xr-x 3 leif leif   4096 Oct 22 11:46 ..
+-rw-r--r-- 1 leif leif  46838 Oct 22 11:46 coupon-block.step
+-rw-r--r-- 1 leif leif 129084 Oct 22 11:46 coupon-block.stl
+-rw-r--r-- 1 leif leif  83812 Oct 22 11:46 coupon-plate.step
+-rw-r--r-- 1 leif leif 259084 Oct 22 11:46 coupon-plate.stl
+node-run: leif-desk exit 0 in 4.1 s
+node-run: results in /home/asdfghj/dev/microduck-ce/cad/counterbore-coupon/res
