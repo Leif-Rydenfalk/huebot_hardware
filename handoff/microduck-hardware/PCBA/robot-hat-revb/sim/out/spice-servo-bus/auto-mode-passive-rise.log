@@ -1,0 +1,58 @@
+$ /opt/homebrew/bin/ngspice -b -r auto-mode-passive-rise.raw auto-mode-passive-rise.cir
+exit 0  0.056 s
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * robot-hat rev b servo bus at 1 mbps
+
+binary raw file "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/sim/out/spice-servo-bus/auto-mode-passive-rise.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 26  
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vcc                                        3.3
+ctlh                                         0
+ctll                                       3.3
+u2_mid                                     3.3
+y                                    0.0739308
+data                                 0.0739308
+n34                                  0.0739308
+n33                                  0.0739308
+n32                                  0.0739308
+n31                                  0.0739308
+n30                                  0.0739308
+n20                                  0.0739308
+n21                                  0.0739308
+n22                                  0.0739308
+n23                                  0.0739308
+n24                                  0.0739308
+n10                                  0.0739308
+n11                                  0.0739308
+n12                                  0.0739308
+n13                                  0.0739308
+n14                                  0.0739308
+vu2_sense#branch                             0
+vcl#branch                                   0
+vch#branch                                   0
+vcc#branch                         -0.00322607
+
+
+No. of Data Rows : 6019
+
+Total analysis time (seconds) = 0.020039
+
+Total elapsed time (seconds) = 0.029 
+
+Total DRAM available = 8192.000 MB.
+DRAM currently available = 1459.891 MB.
+Maximum ngspice program size =   10.000 MB.
+Current ngspice program size =   10.000 MB.
+
