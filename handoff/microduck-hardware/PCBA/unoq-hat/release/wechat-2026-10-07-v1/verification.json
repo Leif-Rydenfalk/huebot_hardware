@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://media.ce-net.com/m/yyknbafhC3.html",
+    "http": "200 text/html",
+    "bytes": 633553,
+    "sha256": "12ad564cffcf31cddafd6c60a8b655ca891c146c931ac68df96b6ee4f8413d38",
+    "matches_local": true
+  },
+  {
+    "url": "https://media.ce-net.com/m/7cXy7bzCQQ.zip",
+    "http": "200 application/zip",
+    "bytes": 3271977,
+    "sha256": "eabef8e6f8fc34abcc867834f43fa85f367a1656221292f90a349906bef4c859",
+    "matches_local": true
+  },
+  {
+    "url": "https://media.ce-net.com/m/QPTBGFBXw4.pdf",
+    "http": "200 application/pdf",
+    "bytes": 338264,
+    "sha256": "3f20c9d1fdbd197f4629eb93f30ecc7f819dd5e5922db309a4ae5af28745213e",
+    "matches_local": true
+  }
+]

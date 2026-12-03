@@ -1,0 +1,26 @@
+{
+  "observed_at": "2026-10-07T07:26:55.220810+00:00",
+  "transport": "ce-dev huey over ce-net; read-only",
+  "command": [
+    "ce-dev",
+    "huey",
+    "date -u +%FT%TZ; cat /proc/device-tree/model; echo; cat /proc/meminfo | head -n 1; lsblk -b -d -o NAME,SIZE,MODEL; cat /sys/block/mmcblk0/device/name; ls /proc/device-tree; cat /sys/devices/soc0/machine /sys/devices/soc0/family /sys/devices/soc0/revision /sys/devices/soc0/soc_id"
+  ],
+  "exit_code": 0,
+  "stdout": "2026-10-07T07:26:55Z\nArduino UnoQ\u0000\nMemTotal:        3755164 kB\nNAME                SIZE MODEL\nmmcblk0      31268536320 \nmmcblk0boot0     4194304 \nmmcblk0boot1     4194304 \nzram0         1922646016 \nBUTC42\n#address-cells\n#size-cells\n__symbols__\naliases\nchassis-type\nchosen\nclocks\ncompatible\ncpus\nfirmware\ngpio-keys\ninterrupt-parent\nleds\nmemory@40000000\nmodel\nmulti-led\nname\npmu\npsci\nregulator-anx-30\nregulator-vph-pwr\nremoteproc\nreserved-memory\nserial-number\nsmp2p-adsp\nsmp2p-mpss\nsoc@0\nsound\nthermal-zones\ntimer\nQRB2210\nSnapdragon\n1.0\n524\n",
+  "stderr": "",
+  "interpretation": "RAM and eMMC capacity consistent with ABX00173 4GB/32GB. PCB revision not exported in inspected device-tree root; soc0 revision identifies processor, not PCB. No physical label observed.",
+  "author": "foreman/win-8321",
+  "dmi": {
+    "observed_at": "2026-10-07T07:31:16.481191+00:00",
+    "command": [
+      "ce-dev",
+      "huey",
+      "for n in board_name board_vendor board_version product_name product_sku product_version bios_date bios_version; do printf \"%s: \" \"$n\"; cat /sys/class/dmi/id/$n; done"
+    ],
+    "stdout": "board_name: Imola\nboard_vendor: Arduino\nboard_version: 1.0\nproduct_name: Imola\nproduct_sku: \nproduct_version: 1.0\nbios_date: 01/01/2026\nbios_version: 2026.01-rc3-g572d34ccadb9\n",
+    "exit_code": 0,
+    "interpretation": "Arduino U-Boot source at exact running commit572d34ccadb9 hardcodes system/baseboard/chassis version1.0. This is not detected PCB revision.",
+    "source": "https://github.com/arduino/u-boot/blob/572d34ccadb9/arch/arm/dts/qrb2210-arduino-imola-u-boot.dtsi"
+  }
+}

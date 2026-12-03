@@ -1,0 +1,1360 @@
+{
+  "verdict": "FAIL",
+  "scope": "Released Rev B interface audit; not physical verification",
+  "author": "foreman/win-8321",
+  "board_contact_count": 120,
+  "counts": {
+    "PASS": 55,
+    "FAIL": 3,
+    "CANNOT DETERMINE": 3,
+    "UNUSED": 59
+  },
+  "design_to_pcb_mismatches": [],
+  "board_contacts": [
+    {
+      "hat_pin": "J1.1",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.2",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.3",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "MIPI_DSI0_CLK_M MIPI D-PHY DSI clock \u2212",
+      "hat_net": "unconnected-(J1-Pin_3-Pad3)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.4",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "MIPI_DSI0_L1_P MIPI D-PHY DSI lane1 +",
+      "hat_net": "unconnected-(J1-Pin_4-Pad4)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.5",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "MIPI_DSI0_CLK_P MIPI D-PHY DSI clock +",
+      "hat_net": "unconnected-(J1-Pin_5-Pad5)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.6",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "MIPI_DSI0_L1_M MIPI D-PHY DSI lane1 \u2212",
+      "hat_net": "unconnected-(J1-Pin_6-Pad6)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.7",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.8",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.9",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "MIPI_DSI0_L2_M MIPI D-PHY DSI lane2 \u2212",
+      "hat_net": "unconnected-(J1-Pin_9-Pad9)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.10",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "MIPI_DSI0_L0_P MIPI D-PHY DSI lane0 +",
+      "hat_net": "unconnected-(J1-Pin_10-Pad10)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.11",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "MIPI_DSI0_L2_P MIPI D-PHY DSI lane2 +",
+      "hat_net": "unconnected-(J1-Pin_11-Pad11)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.12",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "MIPI_DSI0_L0_M MIPI D-PHY DSI lane0 \u2212",
+      "hat_net": "unconnected-(J1-Pin_12-Pad12)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.13",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.14",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.15",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "MIPI_DSI0_L3_M MIPI D-PHY DSI lane3 \u2212",
+      "hat_net": "unconnected-(J1-Pin_15-Pad15)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.16",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "SOC_CAM_MCLK0 (GPIO_20) 1.8V MPU Camera master clock 0",
+      "hat_net": "CAM_MCLK0",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.17",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "MIPI_DSI0_L3_P MIPI D-PHY DSI lane3 +",
+      "hat_net": "unconnected-(J1-Pin_17-Pad17)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.18",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "SOC_CAM_MCLK1 (GPIO_21) 1.8V MPU Camera master clock 1",
+      "hat_net": "unconnected-(J1-Pin_18-Pad18)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.19",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.20",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.21",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI0_C0_LN0_M MIPI D-PHY CSI0 data0 \u2212",
+      "hat_net": "CSI0_D0_N",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.22",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CCI_I2C_SDA1 (GPIO_29) 1.8V MPU Camera control I\u00b2C SDA1",
+      "hat_net": "unconnected-(J1-Pin_22-Pad22)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.23",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI0_B0_LN0_P MIPI D-PHY CSI0 data0 +",
+      "hat_net": "CSI0_D0_P",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.24",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CCI_I2C_SCL1 (GPIO_30) 1.8V MPU Camera control I\u00b2C SCL1",
+      "hat_net": "unconnected-(J1-Pin_24-Pad24)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.25",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.26",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.27",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI0_B1_LN1_M MIPI D-PHY CSI0 data1 \u2212",
+      "hat_net": "CSI0_D1_N",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.28",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI1_B2_LN3_P MIPI D-PHY CSI1 data3 +",
+      "hat_net": "unconnected-(J1-Pin_28-Pad28)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.29",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI0_A1_LN1_P MIPI D-PHY CSI0 data1 +",
+      "hat_net": "CSI0_D1_P",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.30",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI1_C2_LN3_M MIPI D-PHY CSI1 data3 \u2212",
+      "hat_net": "unconnected-(J1-Pin_30-Pad30)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.31",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.32",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.33",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI0_A0_CLK_M MIPI D-PHY CSI0 clock \u2212",
+      "hat_net": "CSI0_CK_N",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.34",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI1_C1_LN2_P MIPI D-PHY CSI1 data2 +",
+      "hat_net": "unconnected-(J1-Pin_34-Pad34)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.35",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI0_NC_CLK_P MIPI D-PHY CSI0 clock +",
+      "hat_net": "CSI0_CK_P",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.36",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI1_A2_LN2_M MIPI D-PHY CSI1 data2 \u2212",
+      "hat_net": "unconnected-(J1-Pin_36-Pad36)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.37",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.38",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.39",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI0_A2_LN2_M MIPI D-PHY CSI0 data2 \u2212",
+      "hat_net": "CSI0_D2_N",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.40",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI1_NC_CLK_P MIPI D-PHY CSI1 clock +",
+      "hat_net": "unconnected-(J1-Pin_40-Pad40)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.41",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI0_C1_LN2_P MIPI D-PHY CSI0 data2 +",
+      "hat_net": "CSI0_D2_P",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.42",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI1_A0_CLK_M MIPI D-PHY CSI1 clock \u2212",
+      "hat_net": "unconnected-(J1-Pin_42-Pad42)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.43",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.44",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.45",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI0_C2_LN3_M MIPI D-PHY CSI0 data3 \u2212",
+      "hat_net": "CSI0_D3_N",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.46",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI1_A1_LN1_P MIPI D-PHY CSI1 data1 +",
+      "hat_net": "unconnected-(J1-Pin_46-Pad46)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.47",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI0_B2_LN3_P MIPI D-PHY CSI0 data3 +",
+      "hat_net": "CSI0_D3_P",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.48",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI1_B1_LN1_M MIPI D-PHY CSI1 data1 \u2212",
+      "hat_net": "unconnected-(J1-Pin_48-Pad48)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.49",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.50",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.51",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CCI_I2C_SCL0 (GPIO_23) 1.8V MPU Camera control I\u00b2C SCL0",
+      "hat_net": "CCI_SCL_1V8",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.52",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI1_B0_LN0_P MIPI D-PHY CSI1 data0 +",
+      "hat_net": "unconnected-(J1-Pin_52-Pad52)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.53",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CCI_I2C_SDA0 (GPIO_22) 1.8V MPU Camera control I\u00b2C SDA0",
+      "hat_net": "CCI_SDA_1V8",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.54",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "CSI1_C0_LN0_M MIPI D-PHY CSI1 data0 \u2212",
+      "hat_net": "unconnected-(J1-Pin_54-Pad54)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.55",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.56",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "GND Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.57",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "VIN (IN) Power 7-24 V input",
+      "hat_net": "unconnected-(J1-Pin_57-Pad57)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.58",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "+3V3 (OUT) Power 3.3 V power out",
+      "hat_net": "+3V3",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J1.59",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "VIN (IN) Power 7-24 V input",
+      "hat_net": "unconnected-(J1-Pin_59-Pad59)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J1.60",
+      "uno_connector": "JMEDIA1",
+      "official_signal": "+3V3 (OUT) Power 3.3 V power out",
+      "hat_net": "+3V3",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.1",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_D0 PC6 PSSI D0",
+      "hat_net": "AMP_SD",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.2",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_SDMMC1_CMD PD2 SDMMC1 CMD / test",
+      "hat_net": "unconnected-(J2-Pin_2-Pad2)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.3",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_D1 PC7 PSSI D1",
+      "hat_net": "unconnected-(J2-Pin_3-Pad3)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.4",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_TRACE_CLK PE2 Trace clock",
+      "hat_net": "unconnected-(J2-Pin_4-Pad4)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.5",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_D2 PC8 PSSI D2",
+      "hat_net": "unconnected-(J2-Pin_5-Pad5)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.6",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_TRACE_D0 PE3 Trace data 0",
+      "hat_net": "unconnected-(J2-Pin_6-Pad6)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.7",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_D3 PC9 PSSI D3",
+      "hat_net": "unconnected-(J2-Pin_7-Pad7)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.8",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_TRACE_D2 PE5 Trace data 2",
+      "hat_net": "unconnected-(J2-Pin_8-Pad8)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.9",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_D4 PE4 PSSI D4",
+      "hat_net": "unconnected-(J2-Pin_9-Pad9)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.10",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_TRACE_D3 PE6 Trace data 3",
+      "hat_net": "unconnected-(J2-Pin_10-Pad10)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.11",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_D5 PI4 PSSI D5",
+      "hat_net": "unconnected-(J2-Pin_11-Pad11)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.12",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PE7 PE7 GPIO",
+      "hat_net": "TXEN_GPIO",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.13",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_D6 PI6 PSSI D6",
+      "hat_net": "unconnected-(J2-Pin_13-Pad13)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.14",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PE8 PE8 GPIO",
+      "hat_net": "TOF_INT",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.15",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_D7 PI7 PSSI D7",
+      "hat_net": "unconnected-(J2-Pin_15-Pad15)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.16",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_I2C4_SCL PF14 I\u00b2C4 SCL",
+      "hat_net": "MCU_SCL",
+      "verdict": "PASS",
+      "note": "PF14/PF15 I2C4 routing exists through R6/R5, both DNP. Default ToF bus is translated CCI0, not MCU I2C4."
+    },
+    {
+      "hat_pin": "J2.17",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_PDCK PD9 PSSI clock",
+      "hat_net": "SERVO_RX",
+      "verdict": "PASS",
+      "note": "PD9 RX / PD8 TX match USART3 AF7 (ST DS13086 table28); current servo firmware uses Serial1 USART1 on D0/D1 instead. Firmware migration required."
+    },
+    {
+      "hat_pin": "J2.18",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_I2C4_SDA PF15 I\u00b2C4 SDA",
+      "hat_net": "MCU_SDA",
+      "verdict": "PASS",
+      "note": "PF14/PF15 I2C4 routing exists through R6/R5, both DNP. Default ToF bus is translated CCI0, not MCU I2C4."
+    },
+    {
+      "hat_pin": "J2.19",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_RDY PI5 PSSI ready",
+      "hat_net": "unconnected-(J2-Pin_19-Pad19)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.20",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_OPAMP1_VOUT PA3 Analog OpAmp1 VOUT",
+      "hat_net": "unconnected-(J2-Pin_20-Pad20)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.21",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_PSSI_DE PD8 PSSI data enable",
+      "hat_net": "SERVO_TX",
+      "verdict": "PASS",
+      "note": "PD9 RX / PD8 TX match USART3 AF7 (ST DS13086 table28); current servo firmware uses Serial1 USART1 on D0/D1 instead. Firmware migration required."
+    },
+    {
+      "hat_pin": "J2.22",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_OPAMP1_VINP PA0 Analog OpAmp1 VINP",
+      "hat_net": "unconnected-(J2-Pin_22-Pad22)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.23",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_MCO PA8 MCU clock out",
+      "hat_net": "unconnected-(J2-Pin_23-Pad23)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.24",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_OPAMP1_VINM PA1 Analog OpAmp1 VINM",
+      "hat_net": "unconnected-(J2-Pin_24-Pad24)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.25",
+      "uno_connector": "JMISC1",
+      "official_signal": "MCU_CRS_SYNC PA10 CRS sync",
+      "hat_net": "unconnected-(J2-Pin_25-Pad25)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.26",
+      "uno_connector": "JMISC1",
+      "official_signal": "GND - Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.27",
+      "uno_connector": "JMISC1",
+      "official_signal": "GND - Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.28",
+      "uno_connector": "JMISC1",
+      "official_signal": "EAR_P_R - Analog Audio ear P_R",
+      "hat_net": "unconnected-(J2-Pin_28-Pad28)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.29",
+      "uno_connector": "JMISC1",
+      "official_signal": "MIC2_INP - Analog Mic2 IN+",
+      "hat_net": "MIC_INP",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.30",
+      "uno_connector": "JMISC1",
+      "official_signal": "EAR_M_R - Analog Audio ear M_R",
+      "hat_net": "unconnected-(J2-Pin_30-Pad30)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.31",
+      "uno_connector": "JMISC1",
+      "official_signal": "MIC2_INM - Analog Mic2 IN\u2212",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Analog reference tied to GND, also present in Arduino Media Carrier; not a GPIO."
+    },
+    {
+      "hat_pin": "J2.32",
+      "uno_connector": "JMISC1",
+      "official_signal": "LINEOUT_P - Analog Line out P",
+      "hat_net": "LINE_P",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.33",
+      "uno_connector": "JMISC1",
+      "official_signal": "MIC2_BIAS - Analog Mic2 bias",
+      "hat_net": "MIC_BIAS",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.34",
+      "uno_connector": "JMISC1",
+      "official_signal": "LINEOUT_M - Analog Line out M",
+      "hat_net": "LINE_M",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.35",
+      "uno_connector": "JMISC1",
+      "official_signal": "GND - Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.36",
+      "uno_connector": "JMISC1",
+      "official_signal": "HPH_L - Analog Headphone L",
+      "hat_net": "unconnected-(J2-Pin_36-Pad36)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.37",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_0_SE0 - SoC GPIO 0 (SE0)",
+      "hat_net": "IMU_INT1",
+      "verdict": "FAIL",
+      "note": "U7 INT1 output uses Vdd_IO=3.3 V. Direct connection to 1.8 V MPU GPIO0; no level translator. Push-pull operation is incompatible. Also SE0 is interface-dedicated."
+    },
+    {
+      "hat_pin": "J2.38",
+      "uno_connector": "JMISC1",
+      "official_signal": "HPH_R - Analog Headphone R",
+      "hat_net": "unconnected-(J2-Pin_38-Pad38)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.39",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_1_SE0 - SoC GPIO 1 (SE0)",
+      "hat_net": "EXP_INT",
+      "verdict": "FAIL",
+      "note": "U2 INT open-drain has R2=10k pull-up to 3.3 V. Direct connection to 1.8 V MPU GPIO1; no level translator. Also SE0 is interface-dedicated."
+    },
+    {
+      "hat_pin": "J2.40",
+      "uno_connector": "JMISC1",
+      "official_signal": "HPH_REF - Analog Headphone REF",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Analog reference tied to GND, also present in Arduino Media Carrier; not a GPIO."
+    },
+    {
+      "hat_pin": "J2.41",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_2_SE0 - SoC GPIO 2 (SE0)",
+      "hat_net": "INA_ALERT",
+      "verdict": "FAIL",
+      "note": "U8 ALERT open-drain has R29=10k pull-up to 3.3 V. Direct connection to 1.8 V MPU GPIO2; no level translator. Also SE0 is interface-dedicated."
+    },
+    {
+      "hat_pin": "J2.42",
+      "uno_connector": "JMISC1",
+      "official_signal": "HS_DET - Analog Headset detect",
+      "hat_net": "unconnected-(J2-Pin_42-Pad42)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.43",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_3_SE0 - SoC GPIO 3 (SE0)",
+      "hat_net": "unconnected-(J2-Pin_43-Pad43)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.44",
+      "uno_connector": "JMISC1",
+      "official_signal": "GND - Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.45",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_86_SE0 - SoC GPIO 86 (SE0)",
+      "hat_net": "unconnected-(J2-Pin_45-Pad45)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.46",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_98 - SoC GPIO 98",
+      "hat_net": "unconnected-(J2-Pin_46-Pad46)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.47",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_82_SE0 - SoC GPIO 82 (SE0)",
+      "hat_net": "unconnected-(J2-Pin_47-Pad47)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.48",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_99 - SoC GPIO 99",
+      "hat_net": "unconnected-(J2-Pin_48-Pad48)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.49",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_18 - SoC GPIO 18",
+      "hat_net": "unconnected-(J2-Pin_49-Pad49)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.50",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_100 - SoC GPIO 100",
+      "hat_net": "unconnected-(J2-Pin_50-Pad50)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.51",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_28 - SoC GPIO 28",
+      "hat_net": "unconnected-(J2-Pin_51-Pad51)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.52",
+      "uno_connector": "JMISC1",
+      "official_signal": "SOC_GPIO_101 - SoC GPIO 101",
+      "hat_net": "unconnected-(J2-Pin_52-Pad52)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.53",
+      "uno_connector": "JMISC1",
+      "official_signal": "+3V3 (OUT) - Power 3.3 V power out",
+      "hat_net": "+3V3",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.54",
+      "uno_connector": "JMISC1",
+      "official_signal": "+5V_SYS (OUT) - Power",
+      "hat_net": "V5",
+      "verdict": "CANNOT DETERMINE",
+      "note": "HAT buck drives this pin. Oct6 datasheet says 5V_SYS with ORing; Oct2025 schematic says 5V_USB_VBUS. Board revision and reverse-current path unresolved."
+    },
+    {
+      "hat_pin": "J2.55",
+      "uno_connector": "JMISC1",
+      "official_signal": "+3V3 (OUT) - Power 3.3 V power out",
+      "hat_net": "+3V3",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.56",
+      "uno_connector": "JMISC1",
+      "official_signal": "+5V_SYS (OUT) - Power",
+      "hat_net": "V5",
+      "verdict": "CANNOT DETERMINE",
+      "note": "HAT buck drives this pin. Oct6 datasheet says 5V_SYS with ORing; Oct2025 schematic says 5V_USB_VBUS. Board revision and reverse-current path unresolved."
+    },
+    {
+      "hat_pin": "J2.57",
+      "uno_connector": "JMISC1",
+      "official_signal": "+1V8 (IN) - Power 1.8 V rail in",
+      "hat_net": "+1V8",
+      "verdict": "CANNOT DETERMINE",
+      "note": "HAT consumes 1.8 V; datasheet marks IN, while schematic connects PMIC VREG_L15A_1P8V and Media Carrier consumes it. Source direction/current budget unresolved."
+    },
+    {
+      "hat_pin": "J2.58",
+      "uno_connector": "JMISC1",
+      "official_signal": "GND - Power Ground",
+      "hat_net": "GND",
+      "verdict": "PASS",
+      "note": "Signal identity agrees with official pin table; this is a mapping-only check."
+    },
+    {
+      "hat_pin": "J2.59",
+      "uno_connector": "JMISC1",
+      "official_signal": "VCOIN (IN) - Power System voltage (PMIC RTC)",
+      "hat_net": "unconnected-(J2-Pin_59-Pad59)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    },
+    {
+      "hat_pin": "J2.60",
+      "uno_connector": "JMISC1",
+      "official_signal": "VBAT (OUT) - Power",
+      "hat_net": "unconnected-(J2-Pin_60-Pad60)",
+      "verdict": "UNUSED",
+      "note": "Intentionally unused; no HAT circuit attached."
+    }
+  ],
+  "external_port_contacts": [
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "1",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "2",
+      "net": "CSI0_D0_N",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "3",
+      "net": "CSI0_D0_P",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "4",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "5",
+      "net": "CSI0_D1_N",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "6",
+      "net": "CSI0_D1_P",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "7",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "8",
+      "net": "CSI0_CK_N",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "9",
+      "net": "CSI0_CK_P",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "10",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "11",
+      "net": "CSI0_D2_N",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "12",
+      "net": "CSI0_D2_P",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "13",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "14",
+      "net": "CSI0_D3_N",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "15",
+      "net": "CSI0_D3_P",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "16",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "17",
+      "net": "CAM_EN",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "18",
+      "net": "CAM_IO1",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "19",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "20",
+      "net": "CCI_SCL",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "21",
+      "net": "CCI_SDA",
+      "side": "bottom"
+    },
+    {
+      "port": "J3",
+      "part": "TF31-22S-0.5SH 22p 0.5 FFC (IMX219)",
+      "pin": "22",
+      "net": "+3V3",
+      "side": "bottom"
+    },
+    {
+      "port": "J4",
+      "part": "BM06B-SRSS-TB ToF",
+      "pin": "1",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J4",
+      "part": "BM06B-SRSS-TB ToF",
+      "pin": "2",
+      "net": "+3V3",
+      "side": "bottom"
+    },
+    {
+      "port": "J4",
+      "part": "BM06B-SRSS-TB ToF",
+      "pin": "3",
+      "net": "TOF_SDA",
+      "side": "bottom"
+    },
+    {
+      "port": "J4",
+      "part": "BM06B-SRSS-TB ToF",
+      "pin": "4",
+      "net": "TOF_SCL",
+      "side": "bottom"
+    },
+    {
+      "port": "J4",
+      "part": "BM06B-SRSS-TB ToF",
+      "pin": "5",
+      "net": "TOF_INT",
+      "side": "bottom"
+    },
+    {
+      "port": "J4",
+      "part": "BM06B-SRSS-TB ToF",
+      "pin": "6",
+      "net": "TOF_LPN",
+      "side": "bottom"
+    },
+    {
+      "port": "J5",
+      "part": "S3B-PH-SM4-TB servo bus",
+      "pin": "1",
+      "net": "SERVO_DATA",
+      "side": "bottom"
+    },
+    {
+      "port": "J5",
+      "part": "S3B-PH-SM4-TB servo bus",
+      "pin": "2",
+      "net": "VBAT",
+      "side": "bottom"
+    },
+    {
+      "port": "J5",
+      "part": "S3B-PH-SM4-TB servo bus",
+      "pin": "3",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J6",
+      "part": "S4B-PH-SM4-TB 2S pack in",
+      "pin": "1",
+      "net": "VBAT_IN",
+      "side": "bottom"
+    },
+    {
+      "port": "J6",
+      "part": "S4B-PH-SM4-TB 2S pack in",
+      "pin": "2",
+      "net": "VBAT_IN",
+      "side": "bottom"
+    },
+    {
+      "port": "J6",
+      "part": "S4B-PH-SM4-TB 2S pack in",
+      "pin": "3",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J6",
+      "part": "S4B-PH-SM4-TB 2S pack in",
+      "pin": "4",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J7",
+      "part": "S2B-PH-SM4-TB speaker",
+      "pin": "1",
+      "net": "SPK_P",
+      "side": "bottom"
+    },
+    {
+      "port": "J7",
+      "part": "S2B-PH-SM4-TB speaker",
+      "pin": "2",
+      "net": "SPK_N",
+      "side": "bottom"
+    },
+    {
+      "port": "J8",
+      "part": "SM02B-SRSS-TB electret mic",
+      "pin": "1",
+      "net": "MIC_INP",
+      "side": "bottom"
+    },
+    {
+      "port": "J8",
+      "part": "SM02B-SRSS-TB electret mic",
+      "pin": "2",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J9",
+      "part": "SM02B-SRSS-TB touch pad",
+      "pin": "1",
+      "net": "TOUCH_PAD",
+      "side": "bottom"
+    },
+    {
+      "port": "J9",
+      "part": "SM02B-SRSS-TB touch pad",
+      "pin": "2",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J10",
+      "part": "SM02B-SRSS-TB left foot contact",
+      "pin": "1",
+      "net": "FOOT_L",
+      "side": "bottom"
+    },
+    {
+      "port": "J10",
+      "part": "SM02B-SRSS-TB left foot contact",
+      "pin": "2",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J11",
+      "part": "SM02B-SRSS-TB right foot contact",
+      "pin": "1",
+      "net": "FOOT_R",
+      "side": "bottom"
+    },
+    {
+      "port": "J11",
+      "part": "SM02B-SRSS-TB right foot contact",
+      "pin": "2",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J12",
+      "part": "BM04B-SRSS-TB trunk IMU I2C",
+      "pin": "1",
+      "net": "GND",
+      "side": "bottom"
+    },
+    {
+      "port": "J12",
+      "part": "BM04B-SRSS-TB trunk IMU I2C",
+      "pin": "2",
+      "net": "+3V3",
+      "side": "bottom"
+    },
+    {
+      "port": "J12",
+      "part": "BM04B-SRSS-TB trunk IMU I2C",
+      "pin": "3",
+      "net": "CCI_SDA",
+      "side": "bottom"
+    },
+    {
+      "port": "J12",
+      "part": "BM04B-SRSS-TB trunk IMU I2C",
+      "pin": "4",
+      "net": "CCI_SCL",
+      "side": "bottom"
+    }
+  ],
+  "carrier_land_checks": [
+    {
+      "hat": "J1",
+      "arduino_carrier": "JMEDIA_MALE",
+      "numbered_lands": 60,
+      "max_xy_error_mm": 0.0,
+      "same_side": true,
+      "same_rotation": true
+    },
+    {
+      "hat": "J2",
+      "arduino_carrier": "JMISC_MALE",
+      "numbered_lands": 60,
+      "max_xy_error_mm": 0.0,
+      "same_side": true,
+      "same_rotation": true
+    },
+    {
+      "hat": "J3",
+      "arduino_carrier": "J3_2",
+      "numbered_lands": 22,
+      "max_xy_error_mm": 0.0,
+      "same_side": true,
+      "same_rotation": true
+    }
+  ],
+  "common_translation_mm": [
+    -114.211,
+    -78.334
+  ],
+  "camera_pin_matches": 22,
+  "trunk_pin_matches": 4,
+  "sources_sha256": {
+    "hat_parts.py": "5d30119dd6ffc6359ab3f89f2432de6e16ee2db9d97ff9c123db27d8a15ab141",
+    "release/unoq_hat/unoq_hat.kicad_pcb": "e28d94c3fe188ca6e8ccbba5bce2d23069241c6f5f7be3830cf248900d9f9013",
+    "release/unoq_hat/unoq_hat.kicad_sch": "a3d57d167578c156d2459dc187d24d5d61beaa7a2174a2c1275eaa1150d6b4a7",
+    "ref/audit-2026-10-07/datasheet.txt": "175e8060a42334ff7fff687b16b02c07f8f562953359fa24f2b8a33f614ae60d",
+    "ref/audit-2026-10-07/hat-pcb-readback.json": "a46992cc6df0e4a0530d664ac7adceb6bab179672de85aca2fd7a6b7d2cbce06",
+    "ref/audit-2026-10-07/carrier-pcb-readback.json": "9b57b78b280de655a87d2a6094560e06d2f68bd2dfe278898f2061ef8c448cf1"
+  }
+}
