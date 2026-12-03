@@ -1,0 +1,321 @@
+[live capture NOT installed: RuntimeError: cecad.livehook needs FreeCAD's geometry kernel, which this interpreter does not have (No module named 'FreeCAD').
+    Run designs through bin/cad — FreeCAD's interpreter ignores PYTHONPATH and `FreeCAD -c` hangs on stdin.
+    cecad.electrical and cecad.vision are kernel-free and work here.]
+
+[cont-emf66-rint20] rev C head power path at one operating point, cont
+  ran in 0.10 s, 208 points
+  v_star_V                     6.215 V
+  v_head_servo_V               6.018 V
+  v_conv_in_V                  5.954 V
+  i_neck_A                     6.382 A
+  i_neck_contact_A             3.191 A
+  i_f1_A                       1.882 A
+  i_branch_a_A                 2.7 A
+  i_branch_b_A                 1.8 A
+  p_fets_W                     488.8 mW
+  i_pack_A                     15.38 A
+  PASS              v_head_servo_V >= 6  (actual 6.01806)
+  PASS              v_conv_in_V >= 3.8  (actual 5.95419)
+  PASS              i_neck_contact_A <= 7  (actual 3.19107)
+  PASS              i_f1_A <= 3  (actual 1.88215)
+  PASS              i_branch_a_A <= 4  (actual 2.7)
+  PASS              i_branch_b_A <= 4  (actual 1.8)
+  PASS              p_fets_W <= 2  (actual 0.488782)
+  -> PASS
+
+[cont-emf66-rint30] rev C head power path at one operating point, cont
+  ran in 0.04 s, 208 points
+  v_star_V                     6.06 V
+  v_head_servo_V               5.861 V
+  v_conv_in_V                  5.795 V
+  i_neck_A                     6.432 A
+  i_neck_contact_A             3.216 A
+  i_f1_A                       1.932 A
+  i_branch_a_A                 2.7 A
+  i_branch_b_A                 1.8 A
+  p_fets_W                     496.5 mW
+  i_pack_A                     15.43 A
+  FAIL              v_head_servo_V >= 6  (actual 5.86116)
+  PASS              v_conv_in_V >= 3.8  (actual 5.79478)
+  PASS              i_neck_contact_A <= 7  (actual 3.21622)
+  PASS              i_f1_A <= 3  (actual 1.93245)
+  PASS              i_branch_a_A <= 4  (actual 2.7)
+  PASS              i_branch_b_A <= 4  (actual 1.8)
+  PASS              p_fets_W <= 2  (actual 0.496517)
+  -> FAIL
+
+[cont-emf66-rint50] rev C head power path at one operating point, cont
+  ran in 0.04 s, 208 points
+  v_star_V                     5.745 V
+  v_head_servo_V               5.544 V
+  v_conv_in_V                  5.472 V
+  i_neck_A                     6.543 A
+  i_neck_contact_A             3.271 A
+  i_f1_A                       2.043 A
+  i_branch_a_A                 2.7 A
+  i_branch_b_A                 1.8 A
+  p_fets_W                     513.7 mW
+  i_pack_A                     15.54 A
+  FAIL              v_head_servo_V >= 6  (actual 5.54354)
+  PASS              v_conv_in_V >= 3.8  (actual 5.47163)
+  PASS              i_neck_contact_A <= 7  (actual 3.27149)
+  PASS              i_f1_A <= 3  (actual 2.04299)
+  PASS              i_branch_a_A <= 4  (actual 2.7)
+  PASS              i_branch_b_A <= 4  (actual 1.8)
+  PASS              p_fets_W <= 2  (actual 0.513729)
+  -> FAIL
+
+[cont-emf66-rint120] rev C head power path at one operating point, cont
+  ran in 0.07 s, 208 points
+  v_star_V                     4.589 V
+  v_head_servo_V               4.373 V
+  v_conv_in_V                  4.274 V
+  i_neck_A                     7.089 A
+  i_neck_contact_A             3.544 A
+  i_f1_A                       2.589 A
+  i_branch_a_A                 2.7 A
+  i_branch_b_A                 1.8 A
+  p_fets_W                     603 mW
+  i_pack_A                     16.09 A
+  FAIL              v_head_servo_V >= 6  (actual 4.37298)
+  PASS              v_conv_in_V >= 3.8  (actual 4.27377)
+  PASS              i_neck_contact_A <= 7  (actual 3.5445)
+  PASS              i_f1_A <= 3  (actual 2.589)
+  PASS              i_branch_a_A <= 4  (actual 2.7)
+  PASS              i_branch_b_A <= 4  (actual 1.8)
+  PASS              p_fets_W <= 2  (actual 0.603047)
+  -> FAIL
+
+[cont-emf66-rint250] rev C head power path at one operating point, cont
+  ran in 0.07 s, 208 points
+  v_star_V                     490.2 mV
+  v_head_servo_V               68.19 mV
+  v_conv_in_V                  -424.6 mV
+  i_neck_A                     14.96 A
+  i_neck_contact_A             7.48 A
+  i_f1_A                       10.46 A
+  i_branch_a_A                 2.7 A
+  i_branch_b_A                 1.8 A
+  p_fets_W                     2.686 W
+  i_pack_A                     23.96 A
+  FAIL              v_head_servo_V >= 6  (actual 0.0681859)
+  FAIL              v_conv_in_V >= 3.8  (actual -0.42457)
+  FAIL              i_neck_contact_A <= 7  (actual 7.47996)
+  FAIL              i_f1_A <= 3  (actual 10.4599)
+  PASS              i_branch_a_A <= 4  (actual 2.7)
+  PASS              i_branch_b_A <= 4  (actual 1.8)
+  FAIL              p_fets_W <= 2  (actual 2.68559)
+  -> FAIL
+
+[cont-emf74-rint120] rev C head power path at one operating point, cont
+  ran in 0.06 s, 208 points
+  v_star_V                     5.442 V
+  v_head_servo_V               5.238 V
+  v_conv_in_V                  5.16 V
+  i_neck_A                     6.662 A
+  i_neck_contact_A             3.331 A
+  i_f1_A                       2.162 A
+  i_branch_a_A                 2.7 A
+  i_branch_b_A                 1.8 A
+  p_fets_W                     532.6 mW
+  i_pack_A                     15.66 A
+  FAIL              v_head_servo_V >= 6  (actual 5.23751)
+  PASS              v_conv_in_V >= 3.8  (actual 5.15964)
+  PASS              i_neck_contact_A <= 7  (actual 3.33109)
+  PASS              i_f1_A <= 3  (actual 2.16217)
+  PASS              i_branch_a_A <= 4  (actual 2.7)
+  PASS              i_branch_b_A <= 4  (actual 1.8)
+  PASS              p_fets_W <= 2  (actual 0.532615)
+  -> FAIL
+
+[cont-emf82-rint120] rev C head power path at one operating point, cont
+  ran in 0.06 s, 208 points
+  v_star_V                     6.28 V
+  v_head_servo_V               6.083 V
+  v_conv_in_V                  6.02 V
+  i_neck_A                     6.362 A
+  i_neck_contact_A             3.181 A
+  i_f1_A                       1.862 A
+  i_branch_a_A                 2.7 A
+  i_branch_b_A                 1.8 A
+  p_fets_W                     485.7 mW
+  i_pack_A                     15.36 A
+  PASS              v_head_servo_V >= 6  (actual 6.08287)
+  PASS              v_conv_in_V >= 3.8  (actual 6.02001)
+  PASS              i_neck_contact_A <= 7  (actual 3.18106)
+  PASS              i_f1_A <= 3  (actual 1.86213)
+  PASS              i_branch_a_A <= 4  (actual 2.7)
+  PASS              i_branch_b_A <= 4  (actual 1.8)
+  PASS              p_fets_W <= 2  (actual 0.48572)
+  -> PASS
+
+[cont-emf66-hot60] rev C head power path at one operating point, cont
+  ran in 0.03 s, 208 points
+  v_star_V                     4.588 V
+  v_head_servo_V               4.368 V
+  v_conv_in_V                  4.268 V
+  i_neck_A                     7.092 A
+  i_neck_contact_A             3.546 A
+  i_f1_A                       2.592 A
+  i_branch_a_A                 2.7 A
+  i_branch_b_A                 1.8 A
+  p_fets_W                     603.6 mW
+  i_pack_A                     16.09 A
+  FAIL              v_head_servo_V >= 6  (actual 4.36785)
+  PASS              v_conv_in_V >= 3.8  (actual 4.26849)
+  PASS              i_neck_contact_A <= 7  (actual 3.54602)
+  PASS              i_f1_A <= 3  (actual 2.59204)
+  PASS              i_branch_a_A <= 4  (actual 2.7)
+  PASS              i_branch_b_A <= 4  (actual 1.8)
+  PASS              p_fets_W <= 2  (actual 0.603564)
+  -> FAIL
+
+[stall-emf66-rint50] rev C head power path at one operating point, stall
+  ran in 0.03 s, 208 points
+  v_star_V                     5.357 V
+  v_head_servo_V               5.073 V
+  v_conv_in_V                  5.008 V
+  i_neck_A                     9.089 A
+  i_neck_contact_A             4.544 A
+  i_f1_A                       2.225 A
+  i_branch_a_A                 4.113 A
+  i_branch_b_A                 2.75 A
+  p_fets_W                     991.3 mW
+  i_pack_A                     22.6 A
+  PASS              v_head_servo_V >= 4.8  (actual 5.07289)
+  PASS              v_conv_in_V >= 3.8  (actual 5.00769)
+  PASS              i_neck_contact_A <= 7  (actual 4.5444)
+  PASS              i_f1_A <= 3  (actual 2.2253)
+  FAIL              i_branch_a_A <= 4  (actual 4.11316)
+  PASS              i_branch_b_A <= 4  (actual 2.75035)
+  PASS              p_fets_W <= 2  (actual 0.991278)
+  -> FAIL
+
+[stall-emf66-rint120] rev C head power path at one operating point, stall
+  ran in 0.05 s, 208 points
+  v_star_V                     4.236 V
+  v_head_servo_V               3.984 V
+  v_conv_in_V                  3.879 V
+  i_neck_A                     8.228 A
+  i_neck_contact_A             4.114 A
+  i_f1_A                       2.837 A
+  i_branch_a_A                 3.231 A
+  i_branch_b_A                 2.16 A
+  p_fets_W                     812.3 mW
+  i_pack_A                     18.91 A
+  FAIL              v_head_servo_V >= 4.8  (actual 3.98436)
+  PASS              v_conv_in_V >= 3.8  (actual 3.8787)
+  PASS              i_neck_contact_A <= 7  (actual 4.11387)
+  PASS              i_f1_A <= 3  (actual 2.83699)
+  PASS              i_branch_a_A <= 4  (actual 3.23056)
+  PASS              i_branch_b_A <= 4  (actual 2.16019)
+  PASS              p_fets_W <= 2  (actual 0.812348)
+  -> FAIL
+
+[stall-emf66-rint250] rev C head power path at one operating point, stall
+  ran in 0.05 s, 208 points
+  v_star_V                     2.792 V
+  v_head_servo_V               2.562 V
+  v_conv_in_V                  2.363 V
+  i_neck_A                     7.894 A
+  i_neck_contact_A             3.947 A
+  i_f1_A                       4.428 A
+  i_branch_a_A                 2.077 A
+  i_branch_b_A                 1.389 A
+  p_fets_W                     747.7 mW
+  i_pack_A                     14.93 A
+  FAIL              v_head_servo_V >= 4.8  (actual 2.56163)
+  FAIL              v_conv_in_V >= 3.8  (actual 2.3635)
+  PASS              i_neck_contact_A <= 7  (actual 3.94689)
+  FAIL              i_f1_A <= 3  (actual 4.42795)
+  PASS              i_branch_a_A <= 4  (actual 2.077)
+  PASS              i_branch_b_A <= 4  (actual 1.38883)
+  PASS              p_fets_W <= 2  (actual 0.747741)
+  -> FAIL
+
+[stall-emf74-rint120] rev C head power path at one operating point, stall
+  ran in 0.09 s, 208 points
+  v_star_V                     4.806 V
+  v_head_servo_V               4.539 V
+  v_conv_in_V                  4.456 V
+  i_neck_A                     8.629 A
+  i_neck_contact_A             4.315 A
+  i_f1_A                       2.488 A
+  i_branch_a_A                 3.68 A
+  i_branch_b_A                 2.461 A
+  p_fets_W                     893.6 mW
+  i_pack_A                     20.75 A
+  FAIL              v_head_servo_V >= 4.8  (actual 4.53887)
+  PASS              v_conv_in_V >= 3.8  (actual 4.45566)
+  PASS              i_neck_contact_A <= 7  (actual 4.31473)
+  PASS              i_f1_A <= 3  (actual 2.48848)
+  PASS              i_branch_a_A <= 4  (actual 3.68016)
+  PASS              i_branch_b_A <= 4  (actual 2.46082)
+  PASS              p_fets_W <= 2  (actual 0.893612)
+  -> FAIL
+
+[stall-emf66-hot60] rev C head power path at one operating point, stall
+  ran in 0.02 s, 208 points
+  v_star_V                     4.246 V
+  v_head_servo_V               3.989 V
+  v_conv_in_V                  3.884 V
+  i_neck_A                     8.231 A
+  i_neck_contact_A             4.115 A
+  i_f1_A                       2.834 A
+  i_branch_a_A                 3.234 A
+  i_branch_b_A                 2.163 A
+  p_fets_W                     812.9 mW
+  i_pack_A                     18.83 A
+  FAIL              v_head_servo_V >= 4.8  (actual 3.98911)
+  PASS              v_conv_in_V >= 3.8  (actual 3.88365)
+  PASS              i_neck_contact_A <= 7  (actual 4.11538)
+  PASS              i_f1_A <= 3  (actual 2.83359)
+  PASS              i_branch_a_A <= 4  (actual 3.23441)
+  PASS              i_branch_b_A <= 4  (actual 2.16276)
+  PASS              p_fets_W <= 2  (actual 0.812946)
+  -> FAIL
+
+[headstall-emf66-rint120] rev C head power path at one operating point, headstall
+  ran in 0.05 s, 208 points
+  v_star_V                     4.431 V
+  v_head_servo_V               4.174 V
+  v_conv_in_V                  4.077 V
+  i_neck_A                     8.355 A
+  i_neck_contact_A             4.177 A
+  i_f1_A                       2.707 A
+  i_branch_a_A                 3.384 A
+  i_branch_b_A                 2.263 A
+  p_fets_W                     837.6 mW
+  i_pack_A                     17.35 A
+  FAIL              v_head_servo_V >= 4.8  (actual 4.17397)
+  PASS              v_conv_in_V >= 3.8  (actual 4.0765)
+  PASS              i_neck_contact_A <= 7  (actual 4.1773)
+  PASS              i_f1_A <= 3  (actual 2.70733)
+  PASS              i_branch_a_A <= 4  (actual 3.3843)
+  PASS              i_branch_b_A <= 4  (actual 2.26299)
+  PASS              p_fets_W <= 2  (actual 0.837594)
+  -> FAIL
+
+[headstall-emf66-rint250] rev C head power path at one operating point, headstall
+  ran in 0.04 s, 208 points
+  v_star_V                     2.113 V
+  v_head_servo_V               1.871 V
+  v_conv_in_V                  1.585 V
+  i_neck_A                     8.595 A
+  i_neck_contact_A             4.298 A
+  i_f1_A                       6.064 A
+  i_branch_a_A                 1.517 A
+  i_branch_b_A                 1.014 A
+  p_fets_W                     886.6 mW
+  i_pack_A                     17.6 A
+  FAIL              v_head_servo_V >= 4.8  (actual 1.87106)
+  FAIL              v_conv_in_V >= 3.8  (actual 1.58486)
+  PASS              i_neck_contact_A <= 7  (actual 4.29772)
+  FAIL              i_f1_A <= 3  (actual 6.06393)
+  PASS              i_branch_a_A <= 4  (actual 1.51708)
+  PASS              i_branch_b_A <= 4  (actual 1.01443)
+  PASS              p_fets_W <= 2  (actual 0.886578)
+  -> FAIL
+
+FAIL  ->  /Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/out/power-revc
+  why: cont-emf66-rint30: v_head_servo_V = 5.86116 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-rint50: v_head_servo_V = 5.54354 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-rint120: v_head_servo_V = 4.37298 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-rint250: v_head_servo_V = 0.0681859 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); v_conv_in_V = -0.42457 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_neck_contact_A = 7.47996 is not <= 7 (JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against); i_f1_A = 10.4599 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient); p_fets_W = 2.68559 is not <= 2 (AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'); cont-emf74-rint120: v_head_servo_V = 5.23751 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-hot60: v_head_servo_V = 4.36785 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); stall-emf66-rint50: i_branch_a_A = 4.11316 is not <= 4 (te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact); stall-emf66-rint120: v_head_servo_V = 3.98436 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); stall-emf66-rint250: v_head_servo_V = 2.56163 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); v_conv_in_V = 2.3635 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_f1_A = 4.42795 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient); stall-emf74-rint120: v_head_servo_V = 4.53887 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); stall-emf66-hot60: v_head_servo_V = 3.98911 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); headstall-emf66-rint120: v_head_servo_V = 4.17397 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); headstall-emf66-rint250: v_head_servo_V = 1.87106 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); v_conv_in_V = 1.58486 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_f1_A = 6.06393 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient)

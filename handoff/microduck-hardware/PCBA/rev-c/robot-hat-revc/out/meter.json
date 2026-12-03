@@ -1,0 +1,84 @@
+{
+ "board": "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/out/microduck_head_board_revc.kicad_pcb",
+ "rows": [
+  {
+   "detail": "0 connections the netlist states and the copper does not make",
+   "row": "unrouted",
+   "value": 0,
+   "verdict": "PASS"
+  },
+  {
+   "detail": "KiCad DRC: no violations of any severity",
+   "row": "drc",
+   "value": 0,
+   "verdict": "PASS"
+  },
+  {
+   "detail": "every courtyard inside Edge.Cuts",
+   "row": "placement/outline",
+   "value": 0,
+   "verdict": "PASS"
+  },
+  {
+   "detail": "no two courtyards on a shared face overlap",
+   "row": "placement/courtyards",
+   "value": 0,
+   "verdict": "PASS"
+  },
+  {
+   "detail": "no decoupling declared in the spec, so nothing was measured",
+   "row": "decoupling",
+   "value": null,
+   "verdict": "CANNOT DETERMINE"
+  },
+  {
+   "detail": "no currents declared",
+   "row": "power_width",
+   "value": null,
+   "verdict": "CANNOT DETERMINE"
+  },
+  {
+   "detail": "no plane declared",
+   "row": "pour_islands",
+   "value": null,
+   "verdict": "CANNOT DETERMINE"
+  },
+  {
+   "detail": "no detour limit declared in the spec",
+   "row": "detour",
+   "value": null,
+   "verdict": "CANNOT DETERMINE"
+  },
+  {
+   "detail": "B.Cu 111.8 mm, F.Cu 771.1 mm",
+   "row": "track_length",
+   "value": 882.9,
+   "verdict": null
+  },
+  {
+   "detail": "GND 74, HAT_3V3 12, V5 10, TOF_LPN 10, TXEN_AUTO 9, TXEN 8, i2s3/LRCK 7, i2s3/SDI 7, VBAT_SW 6, uart2/RX 6, uart2/TX 6, Q1_B 6, TOF_INT 5, i2s3/BCLK 5, DATA_BUF 4, TXEN_GPIO 4, VGATE 4, AMP_SD 2, i2c3/SDA 2, i2c3/SCL 2",
+   "row": "vias",
+   "value": 189,
+   "verdict": null
+  },
+  {
+   "detail": "HAT_3V3 108.5, i2s3/SDI 92.8, uart2/TX 76.8, i2s3/LRCK 75.3, dxl/DATA 55.0, i2s3/BCLK 32.8, TXEN 32.5, i2s3/SDO 31.6, TOF_LPN 29.4, VBAT_MID 29.2",
+   "row": "longest_nets",
+   "value": 108.5,
+   "verdict": null
+  },
+  {
+   "detail": "vias on plane net(s) []",
+   "row": "stitching",
+   "value": 0,
+   "verdict": null
+  }
+ ],
+ "spec": {
+  "board": {
+   "h": 30.0,
+   "w": 65.0
+  }
+ },
+ "verdict": "CANNOT DETERMINE"
+}

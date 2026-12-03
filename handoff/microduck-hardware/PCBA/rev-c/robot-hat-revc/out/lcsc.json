@@ -1,0 +1,1302 @@
+{
+ "C109322": {
+  "brand": "TI",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/112777666f5e63019f626e149f96758e.pdf?productCode=C109322",
+  "desc": "2V to 16V 3.6A Buck-Boost Converter",
+  "fetched_utc": "2026-09-24T21:36:53Z",
+  "ladder": [
+   {
+    "qty": 1,
+    "usd": 1.3174
+   },
+   {
+    "qty": 10,
+    "usd": 1.1468
+   },
+   {
+    "qty": 30,
+    "usd": 0.986
+   },
+   {
+    "qty": 100,
+    "usd": 0.8662
+   },
+   {
+    "qty": 500,
+    "usd": 0.817
+   },
+   {
+    "qty": 1000,
+    "usd": 0.7924
+   }
+  ],
+  "lcsc": "C109322",
+  "min_buy": 1,
+  "mpn": "TPS63070RNMR",
+  "package": "VQFN-15-HR(2.5x3)",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C109322",
+  "stock": 24688
+ },
+ "C11702": {
+  "brand": "UNI-ROYAL",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C11702",
+  "desc": "RES 1kΩ ±1% 62.5mW 0402",
+  "fetched_utc": "2026-09-24T21:46:13Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0019
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0014
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0012
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0011
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0009
+   }
+  ],
+  "lcsc": "C11702",
+  "min_buy": 100,
+  "mpn": "0402WGF1001TCE",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C11702",
+  "stock": 1116800
+ },
+ "C13899": {
+  "brand": "AOS",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0934e1c0e13d4ba28c7432f63cfc1997.pdf?productCode=C13899",
+  "desc": "MOSFET 30V PDFN-8(5.8x4.9)",
+  "fetched_utc": "2026-09-24T21:36:48Z",
+  "ladder": [
+   {
+    "qty": 1,
+    "usd": 0.7736
+   },
+   {
+    "qty": 10,
+    "usd": 0.6192
+   },
+   {
+    "qty": 30,
+    "usd": 0.5404
+   },
+   {
+    "qty": 100,
+    "usd": 0.4648
+   },
+   {
+    "qty": 500,
+    "usd": 0.4188
+   },
+   {
+    "qty": 1000,
+    "usd": 0.3942
+   }
+  ],
+  "lcsc": "C13899",
+  "min_buy": 1,
+  "mpn": "AON6407",
+  "package": "PDFN-8(5.8x4.9)",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C13899",
+  "stock": 8753
+ },
+ "C151348": {
+  "brand": "DIODES",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/e91584fb3d2d85e136baa2628fef5f07.pdf?productCode=C151348",
+  "desc": "DIODE ZENER 5.1V 200mW SOD-323",
+  "fetched_utc": "2026-09-24T21:37:01Z",
+  "ladder": [
+   {
+    "qty": 20,
+    "usd": 0.0356
+   },
+   {
+    "qty": 200,
+    "usd": 0.028
+   },
+   {
+    "qty": 600,
+    "usd": 0.0237
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0212
+   },
+   {
+    "qty": 9000,
+    "usd": 0.019
+   },
+   {
+    "qty": 21000,
+    "usd": 0.0178
+   }
+  ],
+  "lcsc": "C151348",
+  "min_buy": 20,
+  "mpn": "BZT52C5V1S-7-F",
+  "package": "SOD-323",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C151348",
+  "stock": 71440
+ },
+ "C15850": {
+  "brand": "Samsung Electro-Mechanics",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C15850",
+  "desc": "CAP CER 10uF 25V X5R 0805",
+  "fetched_utc": "2026-09-24T21:45:09Z",
+  "ladder": [
+   {
+    "qty": 20,
+    "usd": 0.0798
+   },
+   {
+    "qty": 200,
+    "usd": 0.0617
+   },
+   {
+    "qty": 600,
+    "usd": 0.0525
+   },
+   {
+    "qty": 2000,
+    "usd": 0.0448
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0422
+   },
+   {
+    "qty": 20000,
+    "usd": 0.0404
+   }
+  ],
+  "lcsc": "C15850",
+  "min_buy": 20,
+  "mpn": "CL21A106KAYNNNE",
+  "package": "0805",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C15850",
+  "stock": 1595980
+ },
+ "C160314": {
+  "brand": "JST",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/ffdc05b29084629a75b5fed74523e74b.pdf?productCode=C160314",
+  "desc": "CONN HEADER TH 6POS 3.96mm",
+  "fetched_utc": "2026-09-24T21:44:49Z",
+  "ladder": [
+   {
+    "qty": 5,
+    "usd": 0.2189
+   },
+   {
+    "qty": 50,
+    "usd": 0.1773
+   },
+   {
+    "qty": 250,
+    "usd": 0.1594
+   },
+   {
+    "qty": 500,
+    "usd": 0.1371
+   },
+   {
+    "qty": 2500,
+    "usd": 0.1272
+   },
+   {
+    "qty": 5000,
+    "usd": 0.1212
+   }
+  ],
+  "lcsc": "C160314",
+  "min_buy": 5,
+  "mpn": "B6P-VH(LF)(SN)",
+  "package": "Through Hole,P=3.96mm",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C160314",
+  "stock": 26565
+ },
+ "C160390": {
+  "brand": "JST",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/00659630c8ad1e2184fc3218d8262faf.pdf?productCode=C160390",
+  "desc": "CONN HEADER SMD 4POS 1mm",
+  "fetched_utc": "2026-09-24T21:45:16Z",
+  "ladder": [
+   {
+    "qty": 5,
+    "usd": 0.2559
+   },
+   {
+    "qty": 50,
+    "usd": 0.2048
+   },
+   {
+    "qty": 150,
+    "usd": 0.1799
+   },
+   {
+    "qty": 1500,
+    "usd": 0.1577
+   },
+   {
+    "qty": 3000,
+    "usd": 0.1516
+   },
+   {
+    "qty": 4500,
+    "usd": 0.1479
+   }
+  ],
+  "lcsc": "C160390",
+  "min_buy": 5,
+  "mpn": "BM04B-SRSS-TB(LF)(SN)",
+  "package": "SMD,P=1mm",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C160390",
+  "stock": 57790
+ },
+ "C160392": {
+  "brand": "JST",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/e03a82bcc66e3c3589917313e54d45e2.pdf?productCode=C160392",
+  "desc": "CONN HEADER SMD 6POS 1mm",
+  "fetched_utc": "2026-09-24T21:36:52Z",
+  "ladder": [
+   {
+    "qty": 5,
+    "usd": 0.349
+   },
+   {
+    "qty": 50,
+    "usd": 0.2827
+   },
+   {
+    "qty": 150,
+    "usd": 0.2544
+   },
+   {
+    "qty": 1500,
+    "usd": 0.2189
+   },
+   {
+    "qty": 3000,
+    "usd": 0.2032
+   },
+   {
+    "qty": 4500,
+    "usd": 0.1937
+   }
+  ],
+  "lcsc": "C160392",
+  "min_buy": 5,
+  "mpn": "BM06B-SRSS-TB(LF)(SN)",
+  "package": "SMD,P=1mm",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C160392",
+  "stock": 34055
+ },
+ "C168072": {
+  "brand": "cjiang",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/a0b12ba9dfe6b9e66b6bb852b7c71c03.pdf?productCode=C168072",
+  "desc": "FIXED IND 6.8uH 3.3A 0.04Ω SMD,6x6mm",
+  "fetched_utc": "2026-09-24T21:46:09Z",
+  "ladder": [
+   {
+    "qty": 10,
+    "usd": 0.113
+   },
+   {
+    "qty": 100,
+    "usd": 0.0882
+   },
+   {
+    "qty": 300,
+    "usd": 0.0744
+   },
+   {
+    "qty": 1500,
+    "usd": 0.0662
+   },
+   {
+    "qty": 4500,
+    "usd": 0.059
+   },
+   {
+    "qty": 10500,
+    "usd": 0.0552
+   }
+  ],
+  "lcsc": "C168072",
+  "min_buy": 10,
+  "mpn": "FNR6045S6R8MT",
+  "package": "SMD,6x6mm",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C168072",
+  "stock": 910
+ },
+ "C17168": {
+  "brand": "UNI-ROYAL",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17168",
+  "desc": "RES 0Ω ±1% 62.5mW 0402",
+  "fetched_utc": "2026-09-24T21:45:13Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0025
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0019
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0016
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0015
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0013
+   }
+  ],
+  "lcsc": "C17168",
+  "min_buy": 100,
+  "mpn": "0402WGF0000TCE",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C17168",
+  "stock": 5153700
+ },
+ "C2041457": {
+  "brand": "BOURNS",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/fc722837e761f56d503be027e2e53d8f.pdf?productCode=C2041457",
+  "desc": "FIXED IND 6.8uH 3.6A 34mΩ SMD,6x6mm",
+  "fetched_utc": "2026-09-24T21:45:32Z",
+  "ladder": [
+   {
+    "qty": 1,
+    "usd": 0.6356
+   },
+   {
+    "qty": 10,
+    "usd": 0.5059
+   },
+   {
+    "qty": 30,
+    "usd": 0.4418
+   },
+   {
+    "qty": 100,
+    "usd": 0.3761
+   },
+   {
+    "qty": 500,
+    "usd": 0.3384
+   },
+   {
+    "qty": 1000,
+    "usd": 0.3187
+   }
+  ],
+  "lcsc": "C2041457",
+  "min_buy": 1,
+  "mpn": "SRN6045TA-6R8M",
+  "package": "SMD,6x6mm",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C2041457",
+  "stock": 252
+ },
+ "C23654": {
+  "brand": "TI",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/397db609d8c243daaad8f1a233af4e5d.pdf?productCode=C23654",
+  "desc": "Single Bus Buffer Gate With 3-State Output",
+  "fetched_utc": "2026-09-24T21:36:51Z",
+  "ladder": [
+   {
+    "qty": 5,
+    "usd": 0.099
+   },
+   {
+    "qty": 50,
+    "usd": 0.0765
+   },
+   {
+    "qty": 150,
+    "usd": 0.0654
+   },
+   {
+    "qty": 500,
+    "usd": 0.057
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0502
+   },
+   {
+    "qty": 6000,
+    "usd": 0.0469
+   }
+  ],
+  "lcsc": "C23654",
+  "min_buy": 5,
+  "mpn": "SN74LVC1G125DBVR",
+  "package": "SOT-23-5",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C23654",
+  "stock": 102410
+ },
+ "C25105": {
+  "brand": "UNI-ROYAL",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25105",
+  "desc": "RES 33Ω ±1% 62.5mW 0402",
+  "fetched_utc": "2026-09-24T21:45:15Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0036
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0027
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0023
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0021
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0017
+   }
+  ],
+  "lcsc": "C25105",
+  "min_buy": 100,
+  "mpn": "0402WGF330JTCE",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C25105",
+  "stock": 169400
+ },
+ "C25741": {
+  "brand": "UNI-ROYAL",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741",
+  "desc": "RES 100kΩ ±1% 62.5mW 0402",
+  "fetched_utc": "2026-09-24T21:46:10Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0025
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0019
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0016
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0015
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0013
+   }
+  ],
+  "lcsc": "C25741",
+  "min_buy": 100,
+  "mpn": "0402WGF1003TCE",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C25741",
+  "stock": 4618100
+ },
+ "C25744": {
+  "brand": "UNI-ROYAL",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744",
+  "desc": "RES 10kΩ ±1% 62.5mW 0402",
+  "fetched_utc": "2026-09-24T21:45:12Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0034
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0027
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0023
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0021
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0017
+   }
+  ],
+  "lcsc": "C25744",
+  "min_buy": 100,
+  "mpn": "0402WGF1002TCE",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C25744",
+  "stock": 11741600
+ },
+ "C25765": {
+  "brand": "UNI-ROYAL",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25765",
+  "desc": "RES 20kΩ ±1% 62.5mW 0402",
+  "fetched_utc": "2026-09-24T21:45:13Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0023
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0017
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0014
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0013
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0011
+   }
+  ],
+  "lcsc": "C25765",
+  "min_buy": 100,
+  "mpn": "0402WGF2002TCE",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C25765",
+  "stock": 360000
+ },
+ "C25803": {
+  "brand": "UNI-ROYAL",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25803",
+  "desc": "RES 100kΩ ±1% 100mW 0603",
+  "fetched_utc": "2026-09-24T21:44:50Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0031
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0024
+   },
+   {
+    "qty": 5000,
+    "usd": 0.0021
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0017
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0016
+   }
+  ],
+  "lcsc": "C25803",
+  "min_buy": 100,
+  "mpn": "0603WAF1003T5E",
+  "package": "0603",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C25803",
+  "stock": 17247300
+ },
+ "C25879": {
+  "brand": "UNI-ROYAL",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25879",
+  "desc": "RES 2.2kΩ ±1% 62.5mW 0402",
+  "fetched_utc": "2026-09-24T21:45:14Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0054
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0043
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0037
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0033
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0028
+   },
+   {
+    "qty": 100000,
+    "usd": 0.0026
+   }
+  ],
+  "lcsc": "C25879",
+  "min_buy": 100,
+  "mpn": "0402WGF2201TCE",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C25879",
+  "stock": 70900
+ },
+ "C27011": {
+  "brand": "UNI-ROYAL",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C27011",
+  "desc": "RES 523kΩ ±1% 62.5mW 0402",
+  "fetched_utc": "2026-09-24T21:46:11Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0015
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0012
+   },
+   {
+    "qty": 3000,
+    "usd": 0.001
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0009
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0008
+   }
+  ],
+  "lcsc": "C27011",
+  "min_buy": 100,
+  "mpn": "0402WGF5233TCE",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C27011",
+  "stock": 18300
+ },
+ "C270590": {
+  "brand": "UNI-ROYAL",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270590",
+  "desc": "RES 620kΩ ±1% 62.5mW 0402",
+  "fetched_utc": "2026-09-24T21:46:12Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0018
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0014
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0012
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0011
+   },
+   {
+    "qty": 50000,
+    "usd": 0.001
+   }
+  ],
+  "lcsc": "C270590",
+  "min_buy": 100,
+  "mpn": "0402WGF6203TCE",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C270590",
+  "stock": 7000
+ },
+ "C2912962": {
+  "fetched_utc": "2026-09-24T21:36:43Z",
+  "lcsc": "C2912962",
+  "verdict": "NOT FOUND"
+ },
+ "C307331": {
+  "brand": "Samsung Electro-Mechanics",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331",
+  "desc": "CAP CER 100nF 50V X7R 0402",
+  "fetched_utc": "2026-09-24T21:45:08Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0092
+   },
+   {
+    "qty": 1000,
+    "usd": 0.007
+   },
+   {
+    "qty": 3000,
+    "usd": 0.006
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0053
+   },
+   {
+    "qty": 50000,
+    "usd": 0.005
+   },
+   {
+    "qty": 100000,
+    "usd": 0.0048
+   }
+  ],
+  "lcsc": "C307331",
+  "min_buy": 100,
+  "mpn": "CL05B104KB54PNC",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C307331",
+  "stock": 733100
+ },
+ "C3200405": {
+  "brand": "TI",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/8822d9443d3405e5b17304ebbb56ac2c.pdf?productCode=C3200405",
+  "desc": "3.8V to 30V, 2A/3A synchronous buck converters",
+  "fetched_utc": "2026-09-24T21:44:48Z",
+  "ladder": [
+   {
+    "qty": 1,
+    "usd": 0.5943
+   },
+   {
+    "qty": 10,
+    "usd": 0.509
+   },
+   {
+    "qty": 30,
+    "usd": 0.4499
+   },
+   {
+    "qty": 100,
+    "usd": 0.399
+   },
+   {
+    "qty": 500,
+    "usd": 0.3875
+   },
+   {
+    "qty": 1000,
+    "usd": 0.3776
+   }
+  ],
+  "lcsc": "C3200405",
+  "min_buy": 1,
+  "mpn": "TPS62933DRLR",
+  "package": "SOT-583",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C3200405",
+  "stock": 39359
+ },
+ "C5124634": {
+  "brand": "BOOMELE(Boom Precision Elec)",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0d896bd5467e9ba0b8083551187b82d9.pdf?productCode=C5124634",
+  "desc": "CONN SOCKET 40POS 2.54mm DUAL ROW TH",
+  "fetched_utc": "2026-09-24T21:36:56Z",
+  "ladder": [
+   {
+    "qty": 5,
+    "usd": 0.3317
+   },
+   {
+    "qty": 50,
+    "usd": 0.2671
+   },
+   {
+    "qty": 160,
+    "usd": 0.2111
+   },
+   {
+    "qty": 480,
+    "usd": 0.1766
+   },
+   {
+    "qty": 2480,
+    "usd": 0.1612
+   },
+   {
+    "qty": 4960,
+    "usd": 0.1519
+   }
+  ],
+  "lcsc": "C5124634",
+  "min_buy": 5,
+  "mpn": "2.54-2*20P",
+  "package": "Through Hole,P=2.54mm",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C5124634",
+  "stock": 10775
+ },
+ "C52306": {
+  "brand": "Samsung Electro-Mechanics",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C52306",
+  "desc": "CAP CER 22uF 25V X5R 1210",
+  "fetched_utc": "2026-09-24T21:45:11Z",
+  "ladder": [
+   {
+    "qty": 2,
+    "usd": 0.3076
+   },
+   {
+    "qty": 20,
+    "usd": 0.2434
+   },
+   {
+    "qty": 60,
+    "usd": 0.2121
+   },
+   {
+    "qty": 200,
+    "usd": 0.1841
+   },
+   {
+    "qty": 1000,
+    "usd": 0.144
+   },
+   {
+    "qty": 2000,
+    "usd": 0.1393
+   }
+  ],
+  "lcsc": "C52306",
+  "min_buy": 2,
+  "mpn": "CL32A226KAJNNNE",
+  "package": "1210",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C52306",
+  "stock": 262572
+ },
+ "C5251182": {
+  "brand": "JST",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C5251182",
+  "desc": "CONN HEADER TH 2POS 2mm",
+  "fetched_utc": "2026-09-24T21:36:59Z",
+  "ladder": [
+   {
+    "qty": 5,
+    "usd": 0.1436
+   },
+   {
+    "qty": 50,
+    "usd": 0.1168
+   },
+   {
+    "qty": 150,
+    "usd": 0.1035
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0934
+   },
+   {
+    "qty": 2000,
+    "usd": 0.0854
+   },
+   {
+    "qty": 5000,
+    "usd": 0.0814
+   }
+  ],
+  "lcsc": "C5251182",
+  "min_buy": 5,
+  "mpn": "B2B-PH-K-S-GW",
+  "package": "Through Hole,P=2mm",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C5251182",
+  "stock": 36795
+ },
+ "C52923": {
+  "brand": "Samsung Electro-Mechanics",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C52923",
+  "desc": "CAP CER 1uF 25V X5R 0402",
+  "fetched_utc": "2026-09-24T21:45:08Z",
+  "ladder": [
+   {
+    "qty": 50,
+    "usd": 0.01
+   },
+   {
+    "qty": 500,
+    "usd": 0.0075
+   },
+   {
+    "qty": 1500,
+    "usd": 0.0064
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0047
+   },
+   {
+    "qty": 20000,
+    "usd": 0.0044
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0042
+   }
+  ],
+  "lcsc": "C52923",
+  "min_buy": 50,
+  "mpn": "CL05A105KA5NQNC",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C52923",
+  "stock": 1020650
+ },
+ "C5656610": {
+  "brand": "TDK InvenSense",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/71ad5077f354aad3d252d8bdaf2401d5.pdf?productCode=C5656610",
+  "desc": "Multi-Mode Microphone with I²S Digital Output",
+  "fetched_utc": "2026-09-24T21:36:46Z",
+  "ladder": [
+   {
+    "qty": 1,
+    "usd": 4.354
+   },
+   {
+    "qty": 10,
+    "usd": 3.8126
+   },
+   {
+    "qty": 30,
+    "usd": 3.537
+   },
+   {
+    "qty": 100,
+    "usd": 3.1679
+   },
+   {
+    "qty": 500,
+    "usd": 3.035
+   },
+   {
+    "qty": 1000,
+    "usd": 2.9792
+   }
+  ],
+  "lcsc": "C5656610",
+  "min_buy": 1,
+  "mpn": "ICS-43434",
+  "package": "LGA-6(3.5x2.7)",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C5656610",
+  "stock": 1620
+ },
+ "C57254": {
+  "fetched_utc": "2026-09-24T21:45:07Z",
+  "lcsc": "C57254",
+  "verdict": "NOT FOUND"
+ },
+ "C590678": {
+  "brand": "TE Connectivity",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/d2b0a42e13ff3598f711f39f338cbad7.pdf?productCode=C590678",
+  "desc": "POST HEADER ASS'Y (BOXV TYPE) W/O KINK, AMP CT CONNECTOR 2mm PITCH",
+  "fetched_utc": "2026-09-24T21:36:55Z",
+  "ladder": [
+   {
+    "qty": 5,
+    "usd": 0.0711
+   },
+   {
+    "qty": 50,
+    "usd": 0.0642
+   },
+   {
+    "qty": 150,
+    "usd": 0.0607
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0561
+   },
+   {
+    "qty": 2000,
+    "usd": 0.054
+   },
+   {
+    "qty": 5000,
+    "usd": 0.053
+   }
+  ],
+  "lcsc": "C590678",
+  "min_buy": 5,
+  "mpn": "292133-3",
+  "package": "Through Hole,P=2mm",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C590678",
+  "stock": 19235
+ },
+ "C60133": {
+  "brand": "YAGEO",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C60133",
+  "desc": "CAP CER 10nF 50V X7R 0402",
+  "fetched_utc": "2026-09-24T21:46:14Z",
+  "ladder": [
+   {
+    "qty": 100,
+    "usd": 0.0042
+   },
+   {
+    "qty": 1000,
+    "usd": 0.0032
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0027
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0022
+   },
+   {
+    "qty": 50000,
+    "usd": 0.0021
+   },
+   {
+    "qty": 100000,
+    "usd": 0.002
+   }
+  ],
+  "lcsc": "C60133",
+  "min_buy": 100,
+  "mpn": "CC0402KRX7R9BB103",
+  "package": "0402",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C60133",
+  "stock": 6581900
+ },
+ "C702820": {
+  "brand": "RUILON",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/cfa74b12b2251ef3c7fa909bdad1e8a9.pdf?productCode=C702820",
+  "desc": "PTC RESET FUSE 16V 3A 1812",
+  "fetched_utc": "2026-09-24T21:37:00Z",
+  "ladder": [
+   {
+    "qty": 5,
+    "usd": 0.1986
+   },
+   {
+    "qty": 50,
+    "usd": 0.1539
+   },
+   {
+    "qty": 150,
+    "usd": 0.1347
+   },
+   {
+    "qty": 1500,
+    "usd": 0.1066
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0959
+   },
+   {
+    "qty": 4500,
+    "usd": 0.0895
+   }
+  ],
+  "lcsc": "C702820",
+  "min_buy": 5,
+  "mpn": "SMD1812P300TF/16",
+  "package": "1812",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C702820",
+  "stock": 9220
+ },
+ "C727128": {
+  "brand": "TWGMC",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/5fb8abfb58de49a9e93c5a14c4951afe.pdf?productCode=C727128",
+  "desc": "TRANS PNP 40V 200mA SOT-23",
+  "fetched_utc": "2026-09-24T21:37:02Z",
+  "ladder": [
+   {
+    "qty": 50,
+    "usd": 0.0073
+   },
+   {
+    "qty": 500,
+    "usd": 0.0056
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0048
+   },
+   {
+    "qty": 6000,
+    "usd": 0.0039
+   },
+   {
+    "qty": 51000,
+    "usd": 0.0038
+   }
+  ],
+  "lcsc": "C727128",
+  "min_buy": 50,
+  "mpn": "MMBT3906",
+  "package": "SOT-23",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C727128",
+  "stock": 398550
+ },
+ "C7427153": {
+  "brand": "APV",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/a15e54507aca7b688df779462a1a4487.pdf?productCode=C7427153",
+  "desc": "FIXED IND 6.8uH 2.6A SMD,6x6mm",
+  "fetched_utc": "2026-09-24T21:45:33Z",
+  "ladder": [
+   {
+    "qty": 10,
+    "usd": 0.066
+   },
+   {
+    "qty": 100,
+    "usd": 0.0522
+   },
+   {
+    "qty": 300,
+    "usd": 0.0453
+   },
+   {
+    "qty": 2000,
+    "usd": 0.0401
+   },
+   {
+    "qty": 4000,
+    "usd": 0.036
+   },
+   {
+    "qty": 10000,
+    "usd": 0.0339
+   }
+  ],
+  "lcsc": "C7427153",
+  "min_buy": 10,
+  "mpn": "ANR6028T6R8M",
+  "package": "SMD,6x6mm",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C7427153",
+  "stock": 2290
+ },
+ "C77090": {
+  "brand": "muRata",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/5d6d0805a03309170176423d23331af1.pdf?productCode=C77090",
+  "desc": "CAP CER 10uF 25V X5R 1206",
+  "fetched_utc": "2026-09-24T21:45:10Z",
+  "ladder": [
+   {
+    "qty": 5,
+    "usd": 0.1677
+   },
+   {
+    "qty": 50,
+    "usd": 0.1401
+   },
+   {
+    "qty": 150,
+    "usd": 0.1263
+   },
+   {
+    "qty": 500,
+    "usd": 0.1159
+   },
+   {
+    "qty": 2000,
+    "usd": 0.0908
+   },
+   {
+    "qty": 4000,
+    "usd": 0.0866
+   }
+  ],
+  "lcsc": "C77090",
+  "min_buy": 5,
+  "mpn": "GRM31CR61E106KA12L",
+  "package": "1206",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C77090",
+  "stock": 17695
+ },
+ "C7834": {
+  "brand": "TI",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/3d79861610d54464b4b035cabb370158.pdf?productCode=C7834",
+  "desc": "Single Bus Buffer Gate With 3-State Output",
+  "fetched_utc": "2026-09-24T21:36:50Z",
+  "ladder": [
+   {
+    "qty": 10,
+    "usd": 0.0754
+   },
+   {
+    "qty": 100,
+    "usd": 0.0589
+   },
+   {
+    "qty": 300,
+    "usd": 0.0507
+   },
+   {
+    "qty": 3000,
+    "usd": 0.0421
+   },
+   {
+    "qty": 6000,
+    "usd": 0.0371
+   },
+   {
+    "qty": 9000,
+    "usd": 0.0347
+   }
+  ],
+  "lcsc": "C7834",
+  "min_buy": 10,
+  "mpn": "SN74LVC1G126DBVR",
+  "package": "SOT-23-5",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C7834",
+  "stock": 74640
+ },
+ "C910544": {
+  "brand": "MAXIM",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544",
+  "desc": "Tiny, Low-Cost, PCM Class D Amplifier with Class AB Performance",
+  "fetched_utc": "2026-09-24T21:43:35Z",
+  "ladder": [
+   {
+    "qty": 1,
+    "usd": 1.3297
+   },
+   {
+    "qty": 10,
+    "usd": 1.1637
+   },
+   {
+    "qty": 30,
+    "usd": 1.0076
+   },
+   {
+    "qty": 100,
+    "usd": 0.8909
+   },
+   {
+    "qty": 500,
+    "usd": 0.8432
+   },
+   {
+    "qty": 1000,
+    "usd": 0.8202
+   }
+  ],
+  "lcsc": "C910544",
+  "min_buy": 1,
+  "mpn": "MAX98357AETE+T",
+  "package": "TQFN-16-EP(3x3)",
+  "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C910544",
+  "stock": 27373
+ }
+}

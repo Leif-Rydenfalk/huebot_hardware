@@ -1,0 +1,155 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_hole_clearance": 0.25,
+        "min_through_hole_diameter": 0.3,
+        "min_via_diameter": 0.6,
+        "min_resolved_spokes": 1.0
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.15,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "name": "FEED",
+        "clearance": 0.2,
+        "track_width": 2.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 0
+      },
+      {
+        "name": "CONV",
+        "clearance": 0.15,
+        "track_width": 1.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 1
+      },
+      {
+        "name": "V5",
+        "clearance": 0.2,
+        "track_width": 1.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 2
+      },
+      {
+        "name": "RAIL3V3",
+        "clearance": 0.15,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 3
+      },
+      {
+        "name": "BUS",
+        "clearance": 0.2,
+        "track_width": 0.3,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 4
+      },
+      {
+        "name": "AUDIO",
+        "clearance": 0.15,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 5
+      },
+      {
+        "name": "CLOCK",
+        "clearance": 0.15,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 6
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "FEED",
+        "pattern": "VBAT_IN"
+      },
+      {
+        "netclass": "FEED",
+        "pattern": "VBAT_MID"
+      },
+      {
+        "netclass": "FEED",
+        "pattern": "VBAT_SW"
+      },
+      {
+        "netclass": "FEED",
+        "pattern": "VGATE"
+      },
+      {
+        "netclass": "CONV",
+        "pattern": "VBAT_CONV"
+      },
+      {
+        "netclass": "CONV",
+        "pattern": "SW"
+      },
+      {
+        "netclass": "CONV",
+        "pattern": "BST"
+      },
+      {
+        "netclass": "CONV",
+        "pattern": "SS"
+      },
+      {
+        "netclass": "CONV",
+        "pattern": "V5_FB"
+      },
+      {
+        "netclass": "V5",
+        "pattern": "V5"
+      },
+      {
+        "netclass": "RAIL3V3",
+        "pattern": "HAT_3V3"
+      },
+      {
+        "netclass": "BUS",
+        "pattern": "dxl/DATA"
+      },
+      {
+        "netclass": "BUS",
+        "pattern": "DATA_BUF"
+      },
+      {
+        "netclass": "AUDIO",
+        "pattern": "SPK_P"
+      },
+      {
+        "netclass": "AUDIO",
+        "pattern": "SPK_N"
+      },
+      {
+        "netclass": "CLOCK",
+        "pattern": "i2s3/BCLK"
+      },
+      {
+        "netclass": "CLOCK",
+        "pattern": "i2s3/LRCK"
+      }
+    ]
+  },
+  "meta": {
+    "filename": "microduck_head_board_revc.kicad_pcb",
+    "version": 3
+  }
+}

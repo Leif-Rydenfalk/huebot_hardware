@@ -1,0 +1,61 @@
+$ /opt/homebrew/bin/ngspice -b -r cont-emf66-hot60.raw cont-emf66-hot60.cir
+exit 0  0.030 s
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * rev c head power path at one operating point, cont
+
+binary raw file "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/out/power-revc/cont-emf66-hot60.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 29  
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vcell                                      6.6
+vcellb                                     6.6
+vpack                                  4.66896
+vstar                                   4.5885
+vlegs                                   4.4506
+glegs                                 0.137898
+vnecka                                  4.5885
+vhead                                  4.53584
+ghead                                0.0526518
+gns                                          0
+vsw                                    4.45074
+j3v                                     4.4475
+j4v                                    4.44858
+va                                      4.4205
+vb                                     4.43058
+f1b                                    4.32114
+convin                                 4.32114
+vheada                                 4.36785
+vheadb                                 4.37793
+convd                                  4.26849
+econv_d#branch                               0
+ehead_b#branch                               0
+ehead_a#branch                               0
+vif1#branch                            2.59204
+vineckret#branch                       7.09204
+vineck#branch                          7.09204
+vipack#branch                           16.092
+vcell#branch                           -16.092
+
+
+No. of Data Rows : 208
+
+Total analysis time (seconds) = 0.002821
+
+Total elapsed time (seconds) = 0.009 
+
+Total DRAM available = 8192.000 MB.
+DRAM currently available = 1301.562 MB.
+Maximum ngspice program size =    9.984 MB.
+Current ngspice program size =    9.984 MB.
+
