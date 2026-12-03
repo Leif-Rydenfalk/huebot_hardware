@@ -1,6 +1,6 @@
 """Hard evidence on the connectors: 200 position reads of each id, TORQUE OFF, nothing moving.
 
-Asked for by huebot-team on 2026-10-05 after correctly pointing out that
+Asked for by the project team on 2026-10-05 after correctly pointing out that
 "112 and 13 are never read in any run" was an artifact: LegMap filters out any joint whose
 zero_count is null, so the run loop never ASKS them. Never asked is not never answered.
 

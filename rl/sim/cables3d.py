@@ -3,7 +3,7 @@
 assembly, checked against the solids and the joint ranges, drawable by both
 renderers.
 
-Leif, 2026-09-03: "the wiring doesnt show up in ours". wiring/cables.json is a
+2026-09-03: the wiring was missing from our renders. wiring/cables.json is a
 LIST (22 cables, 1615 mm, floor-length rule); this tool turns every cable that
 has two known endpoints into a route:
 

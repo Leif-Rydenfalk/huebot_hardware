@@ -48,7 +48,7 @@ conductor, which is the thing DESIGN.md 6.1 asks to have measured.
 """
 import sys
 
-sys.path.insert(0, "~/dev/ce-workshop/ce-cad")
+sys.path.insert(0, "ce-cad")
 
 from cespice import Circuit                                  # noqa: E402
 

@@ -18,7 +18,7 @@ slab, which has no components.
 import json, struct
 import numpy as np
 
-ROOT = "~/dev/ce-workshop/ce-designs/microduck"
+ROOT = "ce-designs/microduck"
 PL = json.load(open(f"{ROOT}/spec/mesh-placements.json"))
 
 

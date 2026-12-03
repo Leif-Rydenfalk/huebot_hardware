@@ -35,7 +35,7 @@ carried over unchanged from `../STATUS.md` section 2.
    marginal, and it is the only number behind the converter choice that is
    still a vendor recommendation rather than a measurement.
 3. **The Radxa header's pitch** (`../STATUS.md` B5). One caliper across pins
-   1 and 3, one minute, on the board Leif already has. If it is 2.0 mm the
+   1 and 3, one minute, on the board the operator already has. If it is 2.0 mm the
    whole hat is scrap. Pollen's own HAT mounts a 2.54 mm socket
    (`../../SIMPLE-2026-09-24/POLLEN-HAT-CHECK.md`), which is strong evidence
    but is not the caliper.

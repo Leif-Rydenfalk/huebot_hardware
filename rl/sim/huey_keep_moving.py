@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """huey_keep_moving.py -- run Huey in segments, forever, and only speak when something happens.
 
-Leif wants constant movement. A single long run is the wrong shape for that: the bus stalls for
+The operator wants constant movement. A single long run is the wrong shape for that: the bus stalls for
 45-70 s several times an hour, and a run that dies at minute three leaves the robot still until a
 person notices. Segments restart themselves, and each one is short enough that a lost segment costs
 minutes rather than a night.
@@ -36,8 +36,6 @@ segment is a watcher nobody reads.
 
     python3 sim/huey_keep_moving.py                 # forever, 10 minute segments
     python3 sim/huey_keep_moving.py --segments 2 --segment 60   # a short rehearsal
-
-Signed: huebot-team.
 """
 import argparse
 import json
@@ -46,13 +44,13 @@ import subprocess
 import sys
 import time
 
-BOARD = "192.168.1.115"
+BOARD = "192.0.2.10"
 LEG = "/home/arduino/microduck-leg"
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), "out", "huey-alive")
 PROOF = os.path.join(OUT, "keep-moving")
-CAM = os.path.expanduser("~/dev/servo-bus-control/tools/mac_cam.sh")
-REC = os.path.expanduser("~/dev/servo-bus-control/tools/mac_rec.sh")
+CAM = os.path.expanduser("servo-bus-control/tools/mac_cam.sh")
+REC = os.path.expanduser("servo-bus-control/tools/mac_rec.sh")
 
 
 def board(cmd, timeout=900):
@@ -90,7 +88,7 @@ def open_band(sid):
     the daemon answering, not the robot. A joint outside the map has nothing to protect it from.
     """
     import urllib.request
-    req = urllib.request.Request("http://192.168.1.115:8938/api/limits/band",
+    req = urllib.request.Request("http://192.0.2.10:8938/api/limits/band",
                                  data=json.dumps({"id": sid, "min": 0, "max": 4095}).encode(),
                                  headers={"Content-Type": "application/json"})
     try:

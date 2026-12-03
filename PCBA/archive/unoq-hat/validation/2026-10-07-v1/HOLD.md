@@ -1,6 +1,6 @@
 # Huey UNO Q Rev B manufacturing hold
 
-Do not send Rev B for fabrication or assembly. Leif explicitly stopped manufacturing on 7 October 2026 pending exact fit and electrical compatibility with Huey’s own UNO Q.
+Do not send Rev B for fabrication or assembly. The operator explicitly stopped manufacturing on 7 October 2026 pending exact fit and electrical compatibility with Huey’s own UNO Q.
 
 The read-only live inventory reports Arduino UnoQ, 3755164 kB usable RAM and 31268536320 bytes eMMC. This matches the ABX00173 4 GB / 32 GB variant. PCB revision is not exposed by the inspected device tree. The later SMBIOS board version 1.0 was proved hardcoded in the exact running bootloader; neither it nor processor revision1.0 establishes PCB revision.
 
@@ -12,8 +12,6 @@ All 120 header contacts and 49 external port contacts are recorded in [audit.jso
 
 Work continues on a separately versioned corrected candidate. The previous RFQ and review ZIP remain preserved evidence and are not approved manufacturing inputs. Acceptance requires the exact controller interface, selected mating connectors, power-domain and USB checks, complete schematic/PCB parity and ERC/DRC, a firmware binding for PD8/PD9 USART3, and physical mate/continuity evidence. No hardware has been modified or powered by this audit.
 
-Source receipt: current Codex thread 01a11501-a167-78a1-b804-803b8b7ff6b3. Work task w_2dd403a5f80d. Fresh activity map consumed this turn; no duplicate hardware owner or heavy job started.
 
-Signed: huebot-team.
 
 [Full audit and official CAD downloads](REPORT.md).

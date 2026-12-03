@@ -5,7 +5,6 @@ Limits: Arduino ABX00162-ABX00173 datasheet section 3.1 (3 A source);
 Greenconn GPEC208-214 catalog page 24 (family 1 A/contact);
 TI TPS62933 SLUSEA4D (3 A converter). Exact connector suffix qualification,
 sharing, temperature derating and transient response remain unverified.
-Signed: huebot-team.
 """
 import hashlib
 import json
@@ -52,7 +51,7 @@ def main():
     assert inspect({})["verdict"] == "CANNOT DETERMINE"
     assert inspect({"V5": {"L1.2", "J2.54"}})["contact_budget_shortfall_A"] == 2.0
     result["netlist_sha256"] = hashlib.sha256(SOURCE.read_bytes()).hexdigest()
-    result["author"] = "huebot-team"
+    result["author"] = "the project team"
     (ROOT / "out/power-checks.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
     return 1

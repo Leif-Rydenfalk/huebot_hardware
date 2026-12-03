@@ -2,11 +2,11 @@
   "$cespice": 1,
   "kind": "measurements",
   "record": {
-    "source": "~/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/sim/spice-servo-bus.py",
+    "source": "ce-designs/microduck/electronics/robot-hat-revb/sim/spice-servo-bus.py",
     "example": "sim",
     "generated": "2026-09-18T11:33:03+08:00",
     "ngspice": "ngspice-47  (ngspice-47 : Circuit level simulation program)",
-    "outdir": "~/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/sim/out/spice-servo-bus",
+    "outdir": "ce-designs/microduck/electronics/robot-hat-revb/sim/out/spice-servo-bus",
     "scenarios": [
       {
         "circuit": "driver-voh-check",

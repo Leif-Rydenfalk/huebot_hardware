@@ -1,6 +1,6 @@
 # Huey HAT rev B: schematic and UNO Q fit
 
-Date: 2026-10-07. Author: huebot-team.
+Date: 2026-10-07. Author: the project team.
 
 The supplied RFQ ZIP omitted the schematic and fit drawings. Its five files are
 byte-identical to the existing rev B release: BOM, placement CSV, Gerber ZIP,
@@ -100,9 +100,8 @@ Sources: [manifest](manifest.json), [recorded fit results](recorded-fit-checks.j
 [recorded release checks](recorded-release-checks.json), and
 [Arduino UNO Q datasheet](https://docs.arduino.cc/resources/datasheets/ABX00162-ABX00173-datasheet.pdf).
 The upstream fit study is `electronics/unoq-hat/FIT-UNOQ-2026-10-06.md`.
-Portable owner: `ce-ref://repo/83deadf00a134ab8a49b5ae1eacaf64b45450a8b720dd049cf00e54bb81f59b4/electronics/unoq-hat/`.
 
 Coordination checkpoint: ecosystem-map-20260908-v1 read; live map and wake
 consumed October 7, 2026, with remote coverage CANNOT DETERMINE. Usage and
 coordination inbox read; no duplicate worker launched. Original RFQ preserved.
-No external disclosure or hardware operation performed. Signed: huebot-team.
+No external disclosure or hardware operation performed.

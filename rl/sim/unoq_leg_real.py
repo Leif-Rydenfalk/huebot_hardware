@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """unoq_leg_real.py -- the Microduck walking policy on the real UNO Q, driving the real left leg.
 
-Goal microduck-assembly-86 (Leif 2026-10-03 16:32: "Could you actually run the Microduck code on the
-Arduino? ... I also hook up the left leg so you ... actually run it walking in real life").
-Task: ~/dev/assembly-guide/agent/unoq-left-leg-real-task.md. Written by huebot-team.
+
+Task: assembly-guide/agent/unoq-left-leg-real-task.md.
 
 Sim-in-the-loop, 50 Hz. Every tick, on the UNO Q's Linux side:
   1. obs(61) is built by sim/run_policy.Runner from a MuJoCo duck (trunk, IMU, right leg, head);
@@ -17,10 +16,10 @@ Sim-in-the-loop, 50 Hz. Every tick, on the UNO Q's Linux side:
 Subcommands (real-bus ones run ON THE BOARD; `remote` runs them there from the Mac):
     dry         fake servos on a fake bus, same packets, same loop, on this machine.  No hardware.
     scan        PING every id 0..253 at 1 Mbit/s, read model/position/voltage/temp/return delay.  No motion.
-    calib       torque off; Leif holds the leg in the STAND pose; reads every mapped servo's zero.  No motion.
+    calib       torque off; the operator holds the leg in the STAND pose; reads every mapped servo's zero.  No motion.
     delay0      write return-delay (reg 7) = 0 on every mapped servo, EEPROM unlock/lock, read back.  No motion.
     timing      on-board timing: N policy inferences + obs build + read-only bus_batch round trips.  No motion.
-    run         the staged powered run (25 % 10 s, 50 % 10 s, 100 % 20 s). Refuses without Leif's ticked GO.
+    run         the staged powered run (25 % 10 s, 50 % 10 s, 100 % 20 s). Refuses without the operator's ticked GO.
     prep        (Mac) build the aarch64 python dir ahead of time (no board needed).
     deploy      (Mac) build the aarch64 python dir + the compiled MuJoCo model, push everything to the board.
     remote ...  (Mac) run a subcommand on the board over adb, stop the servo-bus-control daemon first
@@ -31,8 +30,8 @@ Subcommands (real-bus ones run ON THE BOARD; `remote` runs them there from the M
     $PY sim/unoq_leg_real.py deploy                           # board on USB
     $PY sim/unoq_leg_real.py remote scan
     $PY sim/unoq_leg_real.py remote timing
-    $PY sim/unoq_leg_real.py remote calib                     # Leif holds the leg in STAND
-    $PY sim/unoq_leg_real.py remote run --go docs/UNOQ-LEFT-LEG-SAFETY-LEIF-2026-10-03.md
+    $PY sim/unoq_leg_real.py remote calib                     # the operator holds the leg in STAND
+    $PY sim/unoq_leg_real.py remote run --go docs/UNOQ-LEFT-LEG-SAFETY-OPERATOR-2026-10-03.md
 
 Calibration lives in sim/unoq_leg_calib.json. An id or zero that is null there was not measured; the joint
 then runs in simulation only. Nothing is guessed: `run` refuses until at least one joint has id + zero.
@@ -197,7 +196,7 @@ RAIL_EVERY = 250        # ticks between "rail ..." lines, 5 s at 50 Hz
 # HD-1910 datasheet range is 4.8-8.4 V. Two 6.4 V LiFePO4 packs in series read about 13 V and would cook
 # every servo on the bus, so this stop fires on ONE fresh read, cannot be switched off by --no-stops or
 # --touch, and is checked read-only before anything is torqued (2026-10-04, .34 relaying .36's advice to
-# Leif to put two packs in series).
+# The operator to put two packs in series).
 V_MAX = 8.4
 STALL_LOAD, STALL_S, STALL_CAP = 900, 1.0, 60   # load of 1000 for this long -> torque limit down, then off
 TRACK_MAX_RAD, TRACK_MAX_S = 0.6, 0.5
@@ -216,7 +215,7 @@ READ_WAIT_US = 3000   # How long the daemon is asked to keep the read window ope
 # the slow end of its spread), and a different "faulty" servo blamed each run, because it was never
 # a servo, it was a POSITION IN THE CHAIN. Whoever was late in the order fell off the end.
 #
-# Found by huebot-team, who measured the bus from the daemon side during the
+# Found by the project team, who measured the bus from the daemon side during the
 # same run and found it clean: every servo read every 20.1 ms, 98.9% clean, WHILE MOVING -- including
 # servo 23, which read at 47.3/s throughout the second its 1.0 s "silence" killed one of these runs.
 # It was answering them the whole time it was not answering us.
@@ -236,7 +235,7 @@ READ_WAIT_US = 3000   # How long the daemon is asked to keep the read window ope
 # every tick carries fresh goals, at rest it carries the same ones. That is the next thing to test.
 #
 # Keep this as a named constant: the value is now a measurement with a date, not a leftover literal.
-RUN_SPEED = 0        # 0 = no cap (Leif 18:14 "full speed"; supply drew 0.3 A max on the capped run). Was 3000 steps/s. 0 (no cap) + acc 0 let three servos punch together and pulled the
+RUN_SPEED = 0        # 0 = no cap (; supply drew 0.3 A max on the capped run). Was 3000 steps/s. 0 (no cap) + acc 0 let three servos punch together and pulled the
                      # 5 A supply to 4.4 V on run leg_real_1 (2026-10-03 10:12Z)
 RUN_ACC = 0          # 0 = servo maximum. Was 100 (x100 steps/s^2) after run leg_real_1's 4.4 V register reading
 BOARD_DIR = "/home/arduino/microduck-leg"
@@ -263,7 +262,7 @@ def smag16(v):
     -32584. The word it actually reported was 0x80B8. The comment beside one of those masks said it
     "writes back the EXACT raw word the servo just reported", which is the bug written down as the
     fix. Measured 2026-10-05 on servo 112; the same convention was measured on reg 31 by
-    huebot-team the same night.
+    the project team the same night.
     """
     v = int(v)
     return v if v >= 0 else (0x8000 | (-v & 0x7FFF))
@@ -626,7 +625,7 @@ class LegBus:
             out.append((len(p) if ECHO else 0, p))
         return out
 
-    TEL_EVERY = 25   # ticks between volt/temp/status/current reads (2 per second at 50 Hz; 10 made the walk uneven, Leif 23:33)
+    TEL_EVERY = 25   # ticks between volt/temp/status/current reads (2 per second at 50 Hz; 10 made the walk uneven)
 
     def tick(self, goals=None, speed=None, fast=True):
         """ONE bus_batch. Bytes are what costs (~0.08 ms each over the Linux->MCU bridge, measured 2026-10-03):
@@ -690,7 +689,7 @@ class LegBus:
             p = packet(0xFE, 0x82, [56, 6] + list(self.ids))       # position, speed, load (load = the torque sensor)
             frames.append((len(self.ids) * 12 + (len(p) if ECHO else 0), p))
             if want_tel:
-                # 62 volt, 63 temp, 64 -, 65 status, 66 moving, 67-68 -, 69-70 current (LED matrix, Leif 22:26 "servo current")
+                # 62 volt, 63 temp, 64 -, 65 status, 66 moving, 67-68 -, 69-70 current (LED matrix, )
                 p2 = packet(0xFE, 0x82, [62, 9] + list(self.ids))
                 frames.append((len(self.ids) * 15 + (len(p2) if ECHO else 0), p2))
         else:
@@ -780,7 +779,7 @@ class LegBus:
             # It snapped back towards where it was, so the jumped-to value was corrupt. Fall through:
             # self.last[i] is still the pre-jump position, so t is judged against that.
             self.ghosts += 1
-            # A RATE, not a lifetime total. Measured 2026-10-05 04:29: aliveleif6 ran 13.12 s and
+            # A RATE, not a lifetime total. Measured 2026-10-05 04:29: aliverun6 ran 13.12 s and
             # ended on "13 corrupt reads, over the budget of 12" -- about one per second, on a bus
             # that was otherwise working, with the robot still being driven. A cumulative budget on
             # a loop that is meant to run forever is not a fault detector, it is a countdown: any
@@ -975,7 +974,7 @@ class LegMap:
                 out[c["id"]] = int(c["zero_count"])
                 continue
             v = round(c["zero_count"] + c["sign"] * (q5[i] - self.q0(i, c)) * self.k)
-            lo, hi = c.get("hand_range_counts") or (0, 4095)   # measured by Leif's torque-off turn; never wider
+            lo, hi = c.get("hand_range_counts") or (0, 4095)   # measured by the operator's torque-off turn; never wider
             s0 = self.start.get(c["id"])          # where the joint really was at torque-on: the ramp may start there
             if s0 is not None:
                 lo, hi = min(lo, s0 + self.MARGIN), max(hi, s0 - self.MARGIN)
@@ -1048,7 +1047,7 @@ def load_policy(path):
 DARK_SECONDS = 1.0       # one servo quiet while the others answer: that servo is unreadable
 QUIET_SECONDS = 60.0     # every servo quiet at once: the bus, and it is bounded, not forgiven
 WARM_QUIET_SECONDS = 5.0  # ...unless a servo was ALREADY warm when the bus went quiet
-WARM_C = 45              # Leif's own resume threshold (2026-10-05, "resume under 45"), not a number of mine
+WARM_C = 45              # the operator's own resume threshold (2026-10-05, "resume under 45"), not a number of mine
 
 
 class Silence:
@@ -1057,7 +1056,7 @@ class Silence:
     MISS_MAX used to be counted per TICK: any tick in which ANY servo of the set was missing bumped
     one shared counter, and three such ticks in a row dropped torque on all fourteen joints.
 
-    Measured on a live run, 2026-10-05 03:42 (out/huey-alive/aliveleif3_ticks.jsonl, 209 ticks):
+    Measured on a live run, 2026-10-05 03:42 (out/huey-alive/aliverun3_ticks.jsonl, 209 ticks):
     the seven mapped servos answered 202, 203, 204, 204, 205, 207 and 208 ticks each -- 97 to 99
     per cent -- and NOT ONE ever went dark. The run still died at t=4.18 s, because at t=4.10 all
     seven went quiet in the same tick. The daemon's own counters for that moment: stalls 1,
@@ -1114,7 +1113,7 @@ class Silence:
 
         So the budget does not rest on a rate at all. It rests on the last temperature actually
         READ: with everything comfortably cool there is room to wait out a stall, and with anything
-        already warm there is not, and the cut-off is Leif's own resume threshold rather than a
+        already warm there is not, and the cut-off is the operator's own resume threshold rather than a
         number invented here. The full 60 s is still UNMEASURED and is marked so; .34.5 has offered
         to measure the stall rise rate on a spare servo at cap 1000, and when that number exists it
         replaces this paragraph.
@@ -1381,7 +1380,7 @@ def run_loop(args, tr, calib, stages, name):
                     hw[h] = stand[h]
             goals = lm.to_counts(hw)
             if getattr(args, "soft", None):
-                for i in goals:                            # Leif 18:49: soft muscle on top of Pollen's motion
+                for i in goals:                            # soft muscle on top of Pollen's motion
                     goals[i] = int(round(goals[i] + soft_off[i]))
             try:
                 tel, bus_ms = bus.tick(goals, speed=(args.speed if args.speed is not None else RUN_SPEED) if tick == 0 else None)
@@ -1393,7 +1392,7 @@ def run_loop(args, tr, calib, stages, name):
                 # written, and the caller's STOP ALL dropped Huey where he stood. Measured
                 # 2026-10-05 03:17:36, velstand at cap 1000: "daemon refused the batch: no reply:
                 # HTTPError 504" at t=19 s of 30, and he went limp on camera. That is most of what
-                # Leif means by "why is it just passing out again" (02:22).
+                # Request. (02:22).
                 #
                 # So it becomes a stop with a reason, and it is marked as a CONTACT stop. The
                 # difference matters at the teardown: heat, voltage and over-current mean the robot
@@ -1404,7 +1403,7 @@ def run_loop(args, tr, calib, stages, name):
                 stop["why"] = "lost contact with the daemon: %s" % e
                 stop["kind"] = "contact"
                 break
-            mx_send(bus)   # the LED matrix rides in this tick's slack: one process talks to the MCU (Leif 23:33)
+            mx_send(bus)   # the LED matrix rides in this tick's slack: one process talks to the MCU
             td = time.perf_counter()
             for _ in range(DECIMATION):
                 mujoco.mj_step(model, data)
@@ -1496,7 +1495,7 @@ def run_loop(args, tr, calib, stages, name):
             # fresh read above V_MAX ends the run. There is no amount of walking worth 16 burnt servos.
             if fresh and row["volt_max"] is not None and row["volt_max"] > V_MAX:
                 stop["why"] = "over-voltage %.1f V > %.1f V on the servo bus" % (row["volt_max"], V_MAX)
-            elif args.no_stops and stop["why"] is None:    # Leif 18:19 "stop with the security stuff ... temporarily"
+            elif args.no_stops and stop["why"] is None:
                 bus.jump = None
                 if row["temp_max"] is not None and row["temp_max"] >= TEMP_MAX:
                     stop["why"] = "servo at %d C" % row["temp_max"]
@@ -1526,7 +1525,7 @@ def run_loop(args, tr, calib, stages, name):
                 stop["why"] = "STOP file"
             elif track_bad >= TRACK_MAX_S and not args.touch:
                 stop["why"] = "tracking error %.2f rad for %.1f s" % (err, track_bad)
-            if time.perf_counter() - live_t[0] >= 0.04:   # in the slack BEFORE the sleep, never after it (Leif 23:33): live.json for the LED matrix, every tick up to 25/s (Leif 22:42 "real time")
+            if time.perf_counter() - live_t[0] >= 0.04:   # in the slack BEFORE the sleep, never after it: live.json for the LED matrix, every tick up to 25/s
                 live_t[0] = time.perf_counter()
                 live_write({"state": "walking", "name": name, "t": row["t"], "amp": amp, "time_s": time.time(),
                             "stage_s": secs, "stage_t": round(time.perf_counter() - s_t0, 2), "tick": tick,
@@ -1545,7 +1544,7 @@ def run_loop(args, tr, calib, stages, name):
                             "volt_min": row["volt_min"], "temp_max": row["temp_max"],
                             "joints": list(JOINTS), "stop_why": stop["why"]})
             tick += 1
-            _sleep_to(tstart + tick * CTRL_DT / args.time_scale)   # time_scale 0.1 = slow motion (Leif 18:46 'like 10% speed')
+            _sleep_to(tstart + tick * CTRL_DT / args.time_scale)   # time_scale 0.1 = slow motion
             row["loop_ms"] = (time.perf_counter() - ta) * 1e3
             rows.append(row)
             if stop["why"]:
@@ -1558,8 +1557,7 @@ def run_loop(args, tr, calib, stages, name):
         for i in lm.ids:
             bus.write_reg(i, 48, [1000 & 0xFF, 1000 >> 8])
     # A run that finished its stages used to go limp, and on camera that reads exactly like passing
-    # out: he holds a pose, the clock runs out, and he drops. Leif 2026-10-05 02:22: "Why is it just
-    # passing out again?" -- half of those were daemon 504s, but the other half were this, the normal
+    # out: he holds a pose, the clock runs out, and he drops. -- half of those were daemon 504s, but the other half were this, the normal
     # ending. So a CLEAN end can pin the last pose instead. Only a clean end: every stop reason there
     # is -- heat, voltage, missed reads, stall, Ctrl-C, SIGTERM, STOP ALL -- still goes limp, because
     # the whole point of those is to stop holding. Opt-in (--end hold), because torque left on is
@@ -1671,7 +1669,7 @@ def write_log(name, args, rows, events, stages, lm, calib):
                     "min/max across %d sampled ticks of %d" % (len(vs), len(rows))}
     print("rail: samples %d, min %s V, max %s V, p05 %s V -- %s"
           % (rail["samples"], rail["min_v"], rail["max_v"], rail["p05_v"], rail["note"]), flush=True)
-    s = {"name": name, "written_by": "huebot-team", "goal": "microduck-assembly-86",
+    s = {"name": name, "written_by": "the project team", "goal": "microduck-assembly-86",
          "host": os.uname().nodename, "machine": os.uname().machine, "transport": args.cmd,
          "policy": os.path.relpath(POLICY, ROOT), "obs_left": args.obs_left, "vx": args.vx,
          "period_ms": period, "ticks": len(rows), "stages": stages, "events": events,
@@ -1753,12 +1751,12 @@ def cmd_scan(args):
 
 
 def cmd_calib(args):
-    """Torque off. Leif holds (or jigs) the leg in the STAND pose. Every mapped id: 20 reads, median = zero_count."""
+    """Torque off. The operator holds (or jigs) the leg in the STAND pose. Every mapped id: 20 reads, median = zero_count."""
     cal = load_calib()
     if args.ids:
         for j, sid in zip(JOINTS, args.ids.split(",")):
             if sid.strip() not in ("", "-"):
-                cal["joints"][j].update(id=int(sid), id_source="calib --ids %s, %s, from scan.json + Leif" % (args.ids, time.strftime("%Y-%m-%d %H:%M")))
+                cal["joints"][j].update(id=int(sid), id_source="calib --ids %s, %s, from scan.json + the operator" % (args.ids, time.strftime("%Y-%m-%d %H:%M")))
     ids = [c["id"] for c in cal["joints"].values() if c["id"] is not None]
     if not ids:
         raise SystemExit("no ids mapped: calib --ids <hip_yaw,hip_roll,hip_pitch,knee,ankle> (use - for a missing servo)")
@@ -1845,7 +1843,7 @@ def cmd_timing(args):
 def cmd_run(args):
     ok, why = go_ticked(args.go)
     if not ok:
-        raise SystemExit("REFUSED: %s. Leif ticks GO in the safety checklist first." % why)
+        raise SystemExit("REFUSED: %s. The operator ticks GO in the safety checklist first." % why)
     print(why)
     run_loop(args, RouterTransport(), load_calib(), parse_stages(args.stages), args.name or time.strftime("leg_%Y%m%d_%H%M%S"))
 
@@ -1952,22 +1950,22 @@ def main():
     ap.add_argument("--hold-cap", type=int, default=400,
                     help="servo torque limit 0..1000 while holding the last pose after --end hold")
     ap.add_argument("--soft", type=int, default=None, help="soft muscle on top of the policy: servo torque limit 0..1000 "
-                    "(e.g. 280) + hand-following offset that relaxes back (Leif 18:49)")
+                    "(e.g. 280) + hand-following offset that relaxes back")
     ap.add_argument("--soft-follow", type=float, default=0.25, help="how much the goal follows a push per tick (lower = pushes back more)")
     ap.add_argument("--time-scale", type=float, default=1.0, help="wall-clock speed of the policy: 0.1 = 10 %% (slow motion; "
                     "the simulated duck keeps its own 20 ms steps)")
     ap.add_argument("--speed", type=int, default=None, help="servo speed cap, steps/s (default RUN_SPEED = no cap)")
     ap.add_argument("--acc", type=int, default=None, help="servo acceleration register (x100 steps/s^2), default RUN_ACC")
-    ap.add_argument("--no-stops", action="store_true", help="Leif 18:19: no voltage/tracking/miss/jump stops for this run; "
+    ap.add_argument("--no-stops", action="store_true", help="no voltage/tracking/miss/jump stops for this run; "
                     "the 55 C stop, the STOP file and torque-off at the end stay")
-    ap.add_argument("--touch", action="store_true", help="Leif 18:19 'touch it while it runs': no tracking stop, voltage "
+    ap.add_argument("--touch", action="store_true", help="no tracking stop, voltage "
                     "stop only below 4.5 V on 3 fresh reads in a row (~1.5 s); temperature, jump and STOP stay on")
     ap.add_argument("--ghost-max", type=int, default=None,
                     help="confirmed corrupt reads allowed before the run stops (default %d). A read that jumps "
                          "further than a servo can drive is held as a question, not a verdict: if the NEXT read "
                          "agrees, the limb really moved that fast (gravity does this) and the run carries on; "
                          "only a snap-back counts here." % LegBus.GHOST_MAX)
-    ap.add_argument("--go", default=None, help="safety checklist .md whose '- [x] **GO**' line Leif ticked")
+    ap.add_argument("--go", default=None, help="safety checklist .md whose '- [x] **GO**' line the operator ticked")
     ap.add_argument("--ids", default=None, help="calib: servo ids hip_yaw,hip_roll,hip_pitch,knee,ankle (- = none)")
     ap.add_argument("--n", type=int, default=3000, help="timing: inferences")
     ap.add_argument("--bus", default=None, help="timing: also time read-only bus_batch (ids if no calib)")

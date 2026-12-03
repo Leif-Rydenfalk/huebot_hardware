@@ -6,7 +6,7 @@
 fig1-tracking.png   goal vs measured angle, hip / knee / ankle, 6 s of run leg_full_30s (100 %, no speed cap)
 fig2-loop.png       per-tick robot loop (obs + inference + bus) and its parts, run leg_full_30s, against 20 ms
 fig3-temp-volt.png  servo temperature and lowest servo voltage over the touch runs (60 s and 100 s)
-Every PNG is read back and refused if blank. Written by huebot-team.
+Every PNG is read back and refused if blank.
 """
 import json
 import os
@@ -107,7 +107,7 @@ def fig_temp_volt():
     axs[0].legend(fontsize=8, frameon=False)
     for ax in axs:
         style(ax)
-    fig.suptitle("Temperature and supply voltage while Leif touched the running leg", color=INK, fontsize=11)
+    fig.suptitle("Temperature and supply voltage while the operator touched the running leg", color=INK, fontsize=11)
     save(fig, "fig3-temp-volt.png")
 
 

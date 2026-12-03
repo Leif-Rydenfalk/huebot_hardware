@@ -1,9 +1,6 @@
 """huey_brain.py -- the always-on behaviour loop. One state machine, several neural nets.
 
-Leif, 2026-10-05 02:27: "He should balance, he should be intelligent. He should walk around, move
-around. Why is he limp all the time? It should act like an animal. Constantly run neural
-simulations... Merge multiple neural sim together." and "I want to see constant movement. I want to
-see it run around and do stuff, not just be lying there."
+Requirement (2026-10-05): constant, intelligent movement; it balances, walks and gets up on its own.
 
 WHAT THIS FILE IS. It decides, every 20 ms, WHICH trained net drives the servos and WHAT it is
 asked for. It holds no MuJoCo, no servo bus and no ONNX session, so the identical decisions run in
@@ -69,7 +66,7 @@ HEAD_KEYS = ("neck_pitch", "head_pitch", "head_yaw", "head_roll")
 @dataclass
 class Config:
     # --- what counts as down, wobbly, up -----------------------------------------------------
-    fallen_tilt_deg: float = 45.0     # Leif's brief. tilt = max(|roll|, |pitch|)
+    fallen_tilt_deg: float = 45.0     # the operator's brief. tilt = max(|roll|, |pitch|)
     fall_confirm_s: float = 0.25      # a single noisy IMU sample is not a fall
     wobble_tilt_deg: float = 25.0     # stop wandering and balance
     wobble_confirm_s: float = 0.20

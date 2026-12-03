@@ -20,8 +20,6 @@ called against a stub self. That is on purpose -- they run on this Mac, not only
 
     python3 sim/test_foreign_pose.py            # run them
     python3 sim/test_foreign_pose.py --bite     # break each guard on purpose; every one must go red
-
-Signed: huebot-team.
 """
 import os
 import sys

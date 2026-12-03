@@ -1,5 +1,5 @@
 """Swing ID 1 between A and A+1024 (90 deg) until the stop file exists or a limit trips.
-Stop: touch /tmp/microduck-swing.stop  (torque goes off at the end). Signed: huebot-team."""
+Stop: touch /tmp/microduck-swing.stop  (torque goes off at the end)."""
 import os, sys, time; sys.argv = ["x", "none"]
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bus.py")).read().replace("\nmain()", ""))
 STOP = "/tmp/microduck-swing.stop"; A, B = 1449, 2473; TEMP_MAX, V_MIN = 55, 60

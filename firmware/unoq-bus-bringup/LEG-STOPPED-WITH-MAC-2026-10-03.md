@@ -1,6 +1,6 @@
 # The leg stopped when the Mac crashed (2026-10-03 19:28 CST)
 
-huebot-team. Leif 19:36: "why did the leg stop when my cinpyer stopped? the leg should be independent."
+Question: why did the leg stop when the computer stopped? It should run independently.
 
 ## What happened (measured)
 - Mac: kernel panic 19:30:21, `watchdog timeout: no checkins from watchdogd in 93 seconds`

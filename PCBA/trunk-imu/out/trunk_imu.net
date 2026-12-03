@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "~/dev/ce-workshop/ce-designs/microduck/electronics/trunk-imu/out/trunk_imu.kicad_sch")
+		(source "ce-designs/microduck/electronics/trunk-imu/out/trunk_imu.kicad_sch")
 		(date "2026-10-04T23:30:05")
 		(tool "Eeschema 10.0.6")
 		(sheet
@@ -789,7 +789,7 @@
 		)
 		(library
 			(logical "local")
-			(uri "~/dev/ce-workshop/ce-designs/microduck/electronics/trunk-imu/out/local.kicad_sym")
+			(uri "ce-designs/microduck/electronics/trunk-imu/out/local.kicad_sym")
 		)
 	)
 	(nets

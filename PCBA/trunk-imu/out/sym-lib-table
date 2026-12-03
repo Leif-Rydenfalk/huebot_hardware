@@ -31,7 +31,7 @@
 	(lib
 		(name "local")
 		(type "KiCad")
-		(uri "~/dev/ce-workshop/ce-designs/microduck/electronics/trunk-imu/out/local.kicad_sym")
+		(uri "ce-designs/microduck/electronics/trunk-imu/out/local.kicad_sym")
 		(options "")
 		(descr "written by ce-pcb bin/sch")
 	)

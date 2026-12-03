@@ -1,7 +1,7 @@
 # UNO Q hat: how to order it
 
 Everything a buyer needs is in `unoq_hat-order-jlcpcb-2026-10-03.zip`. Checked 2026-10-03 15:33 by
-huebot-team: KiCad ERC 0 errors, DRC 0 violations / 0 unconnected / 0 parity, JLC 4-layer rules.
+the project team: KiCad ERC 0 errors, DRC 0 violations / 0 unconnected / 0 parity, JLC 4-layer rules.
 
 ## In the zip
 
@@ -23,5 +23,5 @@ huebot-team: KiCad ERC 0 errors, DRC 0 violations / 0 unconnected / 0 parity, JL
 4. Assembled boards: switch on **PCB Assembly**, upload the BOM and CPL files, check each part is found,
    then pay. Needs a JLC account login; not quoted yet.
 
-Questions about the board: huebot-team (Foreman app) or the design doc
+Questions about the board: the project team (project chat) or the design doc
 `docs/UNO-Q-HAT-KICAD-VERIFY-2026-10-03.md` in ce-designs/microduck.

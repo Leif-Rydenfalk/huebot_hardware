@@ -1,10 +1,8 @@
 # Signals, pin budget and cables — Microduck electronics rev C
 
-2026-09-24 · answers Leif's question of the day, verbatim: *"how will this cable with this amount
-of pins from the hat control all of the 16 servos and get the information from them in 50 hz — is
-it enough?"* and *"im not sure that this amount of pins is enough"*.
+2026-09-24 · answers one question: can the hat's pins and cable control all 16 servos and read them back at 50 Hz?
 
-Built on `TWO-BOARDS-REV-C.md` and `CONTROLLER-PARTS-REV-C.md` (huebot-team, same day),
+Built on `TWO-BOARDS-REV-C.md` and `CONTROLLER-PARTS-REV-C.md` (the project team, same day),
 which this file does not modify. Every figure below names the file or the URL it came from.
 Arithmetic is reproducible: `scratchpad/cables.py` in this session prints every number in §3 and §7.
 

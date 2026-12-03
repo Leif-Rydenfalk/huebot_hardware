@@ -3,7 +3,6 @@
 
 TI SN74LVC1G125 SCES223U sections 5.3, 5.5, 7.3.2 and 7.3.3;
 TI SN74LVC1G126 SCES224S; Feetech HD-1910-C001 A/0 p7.
-Signed: huebot-team.
 """
 import hashlib
 import json
@@ -114,7 +113,7 @@ def main():
     if result.get("backfeed_cases"):
         assert 5.30 < result["backfeed_cases"][1]["calculated_into_rail_mA"] < 5.31
     result["netlist_sha256"] = hashlib.sha256(SOURCE.read_bytes()).hexdigest()
-    result["author"] = "huebot-team"
+    result["author"] = "the project team"
     (ROOT / "out/servo-interface-checks.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
     return 1

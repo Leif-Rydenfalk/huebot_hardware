@@ -4,7 +4,7 @@
   "text": "Use third-party converted smart servos at every joint",
   "value": 1,
   "unit": "bool",
-  "source_or_assumption": "Leif's ask, verbatim"
+  "source_or_assumption": "the operator's ask, verbatim"
  },
  {
   "id": "R2",
@@ -18,7 +18,7 @@
   "text": "Joint count: 5 per leg (hip yaw, hip roll, hip pitch, knee, ankle) plus neck pitch and head yaw, so the Microduck policy structure carries over",
   "value": 12,
   "unit": "servos",
-  "source_or_assumption": "Assumption, proposed. The existing concept B uses 6 SG90; Leif must choose (see human_needed)"
+  "source_or_assumption": "Assumption, proposed. The existing concept B uses 6 SG90; the operator must choose (see human_needed)"
  },
  {
   "id": "R4",
@@ -78,7 +78,7 @@
  },
  {
   "id": "R12",
-  "text": "No published price and no 'open source' wording until Leif decides",
+  "text": "No published price and no 'open source' wording until the operator decides",
   "value": 0,
   "unit": "bool",
   "source_or_assumption": "microduck-ce/PRODUCTION-PLAN.md rules"

@@ -12,8 +12,8 @@ import json, os, sys, time
 import numpy as np
 import Mesh
 
-R = "~/dev/ce-workshop/ce-designs/microduck"
-sys.path.insert(0, "~/dev/ce-workshop/ce-cad")
+R = "ce-designs/microduck"
+sys.path.insert(0, "ce-cad")
 from cecad.route import Occupancy
 
 CELL = 1.0

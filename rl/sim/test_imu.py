@@ -10,7 +10,7 @@ does, so a test here is a test of the arithmetic a real sample goes through.
 
 Why these particular cases: a level robot and a dead sensor must never produce the same answer, because
 the policy that reads this decides which way up Huey is. Every refusal below exists to keep those two
-apart. Signed: huebot-team.
+apart.
 """
 import argparse
 import json
@@ -30,7 +30,7 @@ import imu as I  # noqa: E402
 G, DPS = 8192.0, 65.5     # LSB per g and LSB per deg/s, the scales the sketch is configured to
 # The one command that stands Huey up and balances him. It lives in the daemon's repo, next to the tools it
 # chains, and it is tested from here because the gate it has to carry is this module's measurement.
-BALANCE = os.path.expanduser("~/dev/servo-bus-control/tools/huey_balance.sh")
+BALANCE = os.path.expanduser("servo-bus-control/tools/huey_balance.sh")
 
 
 def _run_cmd(fn, args, src):
@@ -101,7 +101,7 @@ class Maths(unittest.TestCase):
         self.assertAlmostEqual(roll, 0.0, places=1)
 
     def test_tilting_nose_down_is_positive_pitch(self):
-        """The other half, and the one a person acts on: HOW-TO-START-HUEY step 4 has Leif tilt Huey and
+        """The other half, and the one a person acts on: HOW-TO-START-HUEY step 4 has the operator tilt Huey and
         believe these two numbers."""
         _, g = I.convert(sample(ax=-math.sin(math.radians(30)), az=math.cos(math.radians(30))))
         roll, pitch = I.roll_pitch_deg(g)
@@ -320,8 +320,7 @@ class Gate(unittest.TestCase):
 
 
     def test_a_low_supply_slows_the_run_and_does_not_refuse_it(self):
-        """Leif, 2026-10-05 00:53: "it should run even when the voltage is low. It should just run
-        slower." A sag used to be a refusal, which is why he said it. The refusal that stays is an
+        """A sag used to be a refusal (changed 2026-10-05). The refusal that stays is an
         UNREADABLE voltage, because an unread voltage is not a low one, it is an unknown one and
         nothing downstream can slow down for it."""
         sh = open(BALANCE).read()
@@ -500,7 +499,7 @@ class FakeClock:
 
 
 class Arm(unittest.TestCase):
-    """`arm` fires by itself on the one hold Leif gives us, so the thing it must never do is fire on the
+    """`arm` fires by itself on the one hold the operator gives us, so the thing it must never do is fire on the
     wrong hold."""
 
     def ns(self, **kw):

@@ -56,7 +56,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EVID = os.path.join(REPO, "out", "sim-evidence")
 FEA = os.path.join(EVID, "fea")
 os.makedirs(FEA, exist_ok=True)
-os.environ.setdefault("CE_TRIAD_ROOT", REPO + os.pathsep + os.path.expanduser("~/dev/ce-workshop"))
+os.environ.setdefault("CE_TRIAD_ROOT", REPO + os.pathsep + os.path.expanduser("ce-workshop"))
 FORCE = "--force" in sys.argv
 MATERIALS_ONLY = "--materials-only" in sys.argv
 ONLY = [a for a in sys.argv[1:] if not a.startswith("--")]

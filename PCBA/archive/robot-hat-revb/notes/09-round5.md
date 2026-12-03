@@ -232,7 +232,7 @@ named net by net in R17's table; about 73 mm is the router. The two small
 pieces are 5.97 mm2 strips between the header's pin rows, cut off by the SDA
 and SCL lanes that run there on purpose, and each holds a through-hole ground
 pad. **A 4-layer board turns both rows green together and nothing else on this
-floorplan will.** That is the decision skeptic S2 named and Leif has not made.
+floorplan will.** That is the decision skeptic S2 named and the operator has not made.
 
 **2. Four nets detour more than 2x their pads' minimum spanning tree.**
 Measured: `MICBIAS` 40.3 mm for 12.6 (3.19x), `HAT_1V8` 39.1 for 14.0 (2.80x),

@@ -1,9 +1,6 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
 """getup_probe.py -- does a policy get the duck up off the GROUND, and what would that cost a real servo?
 
-Leif, 2026-10-05 01:00: "Just run the neural network. These are pre-trained movements. Run the standard
-neural networks and just make a stand up using the official software."
-
 run_policy.py can only start from a keyframe in sim/common.py KEYFRAMES (STAND, SIT, FOLD, INIT), and all
 four are upright crouches. Huey is lying on his SIDE on a concrete floor. This probe puts the duck in the
 five poses a fallen duck is actually in, lets it settle under gravity, then runs a policy and measures
@@ -22,7 +19,7 @@ says the POLICY knows how to get up on our geometry. It does not say our HD-1910
 supply can follow it. Read --detail's peak_joint_vel_rpm against the HD-1910's 73/92/113 rpm no-load
 (research/hd1910-servo-2026-09-17/README.md:60) before anyone powers a leg.
 
-Measured 2026-10-05 by huebot-team, robot ours_allcollisions, uncapped / at
+Measured 2026-10-05 by the project team, robot ours_allcollisions, uncapped / at
 --vel-cap-rpm 92 (the HD-1910 no-load figure at 6.0 V):
     velstand (Pollen HF, Apache-2.0)  5/5 / 5/5, up in 0.30-0.66 s capped   <- the one to run
     stand = BEST_alpha_stand          5/5 / 5/5, up in 1.32-2.24 s capped

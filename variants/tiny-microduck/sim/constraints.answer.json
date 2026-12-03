@@ -8,8 +8,8 @@
  },
  "holds": [
   {
-   "id": "leif_thomas_servos",
-   "says": "Leif: use third-party converted small servos (drop this line to compare the reference servos)",
+   "id": "third_party_servos",
+   "says": "Requirement: use third-party converted small servos (drop this line to compare the reference servos)",
    "ok": true,
    "lhs": 1,
    "cmp": ">=",

@@ -162,7 +162,7 @@ def pinch_copper(b):
     fanout() and run() so both route around it. Every point is derived from
     pad positions; nothing is typed.
 
-    Measured 2026-10-03 (huebot-team) after the fanout fix, DRC on
+    Measured 2026-10-03 (the project team) after the fanout fix, DRC on
     out/unoq_hat.kicad_pcb: U1.2 (GND) and U1.3 (+1V8) unconnected, J3.19 (GND)
     unconnected, and bond() found no legal via for J3.19 even at 3 mm.
 
@@ -386,7 +386,7 @@ def build(place_only=False, do_fab=True):
     if os.environ.get("HAT_REPAIR"):
         plan.repair(radius=3.0, rounds=3)
     stage('repair %s' % ('done' if os.environ.get('HAT_REPAIR') else 'skipped'))
-    # 2026-10-03 (huebot-team): after the fanout fix, DRC left J3.19 and
+    # 2026-10-03 (the project team): after the fanout fix, DRC left J3.19 and
     # U1.2 as the only GND pads with no path to the plane; bond() at 1.5 mm had
     # no legal via spot next to the 0.5 mm FFC comb or the SOT-583.
     bonded["GND-wide"] = plan.bond("GND", max_mm=3.0, width=0.15,

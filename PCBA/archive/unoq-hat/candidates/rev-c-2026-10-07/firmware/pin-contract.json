@@ -44,5 +44,5 @@
     }
   },
   "servo_uart": "USART3 / Serial3 requires custom pinctrl; installed defaultPB10/PB11 is wrong for HAT",
-  "author": "huebot-team"
+  "author": "the project team"
 }

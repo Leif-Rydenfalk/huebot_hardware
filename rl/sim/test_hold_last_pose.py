@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tests for hold_last_pose: a run that ends cleanly pins the pose instead of dropping the robot.
 
-Leif 2026-10-05 02:22, watching Huey on the floor: "Why is it just passing out again?" Some of those
+Reported 2026-10-05. Some of those
 were daemon timeouts. The rest were the normal ending -- the stages finished, the runner torqued off,
 and on camera a robot going limp because it succeeded looks exactly like a robot going limp because
 it failed.
@@ -16,8 +16,6 @@ What has to be true, and what each test here breaks on purpose (run with --bite)
 
     python3 sim/test_hold_last_pose.py
     python3 sim/test_hold_last_pose.py --bite      # break all five, every test must go red
-
-Signed: huebot-team.
 """
 import os
 import sys

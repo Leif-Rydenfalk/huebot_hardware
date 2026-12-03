@@ -13,5 +13,5 @@
   "limits": "Not a Zephyr schema check, loader build, sketch link or hardware test. Upstream pin sources are not pinned to the installed loader revision.",
   "baseline_sha256": "e25f0f0e7ab441488505baca17c470fa1ec549294076d17318c53e5414ef759d",
   "overlay_sha256": "f2e5426ca336b8198236edabb970978d0fc7a94dfb325063b12ad9964c6ef9e2",
-  "author": "huebot-team"
+  "author": "the project team"
 }

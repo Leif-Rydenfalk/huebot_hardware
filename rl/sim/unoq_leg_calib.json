@@ -16,7 +16,7 @@
     550,
     993
    ],
-   "range_source": "DERIVED from servo-bus-control evidence/home-20261004-204953.jsonl (the home sweep, 2026-10-04 20:49), re-analysed 2026-10-05 by huebot-team from the raw per-tick goal/pos/load rows rather than from a summary. NEITHER end is a confirmed hard stop: the low end shows load 300, not the 700 of a pinned servo, and the high end was never pushed. 993 is 41 counts above the saved EEPROM ceiling of 952. NOT a both-ends stop measurement: in that whole file no HIGH end of any servo was ever pushed past its position (every one shows the goal 32 counts BELOW pos, i.e. the sweep had already turned around), so the high figure is the furthest the joint was DRIVEN, not a stop it was held against. This replaces the previous value read off EEPROM regs 9/11, which was NARROWER than the travel the servo demonstrably has."
+   "range_source": "DERIVED from servo-bus-control evidence/home-20261004-204953.jsonl (the home sweep, 2026-10-04 20:49), re-analysed 2026-10-05 by the project team from the raw per-tick goal/pos/load rows rather than from a summary. NEITHER end is a confirmed hard stop: the low end shows load 300, not the 700 of a pinned servo, and the high end was never pushed. 993 is 41 counts above the saved EEPROM ceiling of 952. NOT a both-ends stop measurement: in that whole file no HIGH end of any servo was ever pushed past its position (every one shows the goal 32 counts BELOW pos, i.e. the sweep had already turned around), so the high figure is the furthest the joint was DRIVEN, not a stop it was held against. This replaces the previous value read off EEPROM regs 9/11, which was NARROWER than the travel the servo demonstrably has."
   },
   "left_hip_roll": {
    "id": 21,
@@ -29,7 +29,7 @@
     916,
     1528
    ],
-   "range_source": "DERIVED from servo-bus-control evidence/home-20261004-204953.jsonl (the home sweep, 2026-10-04 20:49), re-analysed 2026-10-05 by huebot-team from the raw per-tick goal/pos/load rows rather than from a summary. low end 916 IS a confirmed hard stop: goal 598 counts past it with load pinned at 700 for 15 ticks. High end 1528 is 34 counts ABOVE the saved EEPROM ceiling of 1494, so that ceiling is not a stop. NOT a both-ends stop measurement: in that whole file no HIGH end of any servo was ever pushed past its position (every one shows the goal 32 counts BELOW pos, i.e. the sweep had already turned around), so the high figure is the furthest the joint was DRIVEN, not a stop it was held against. This replaces the previous value read off EEPROM regs 9/11, which was NARROWER than the travel the servo demonstrably has."
+   "range_source": "DERIVED from servo-bus-control evidence/home-20261004-204953.jsonl (the home sweep, 2026-10-04 20:49), re-analysed 2026-10-05 by the project team from the raw per-tick goal/pos/load rows rather than from a summary. low end 916 IS a confirmed hard stop: goal 598 counts past it with load pinned at 700 for 15 ticks. High end 1528 is 34 counts ABOVE the saved EEPROM ceiling of 1494, so that ceiling is not a stop. NOT a both-ends stop measurement: in that whole file no HIGH end of any servo was ever pushed past its position (every one shows the goal 32 counts BELOW pos, i.e. the sweep had already turned around), so the high figure is the furthest the joint was DRIVEN, not a stop it was held against. This replaces the previous value read off EEPROM regs 9/11, which was NARROWER than the travel the servo demonstrably has."
   },
   "left_hip_pitch": {
    "id": 22,
@@ -37,7 +37,7 @@
    "zero_count": 1259,
    "zero_pose": "INIT",
    "id_source": "servo-bus-control registry (/api/state bus.registry) + microduck docs/SERVO-IDS.md; 121 = right_hip_yaw by elimination, the tenth leg servo with the other nine named",
-   "zero_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source); replaces a STAND zero taken from a hand-held pose that was +30.0 deg from DEFAULT_POSE on this joint",
+   "zero_source": "Joints set by hand to the zero position, 2026-10-03 18:07 CST; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source); replaces a STAND zero taken from a hand-held pose that was +30.0 deg from DEFAULT_POSE on this joint",
    "hand_range_counts": [
     686,
     3618
@@ -51,11 +51,11 @@
     "delta_counts": 640,
     "deg_at_stand": -56.2,
     "why": "flat foot: +1*hip_pitch -1*knee +1*ankle = -0.192 rad (-11.0 deg), the closest of 8 sign combinations; next best 11.0 deg",
-    "init_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
+    "init_source": "Joints set by hand to the zero position, 2026-10-03 18:07 CST; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
     "stand_source": {
      "file": "tmp/pose-stand.json",
      "t": "2026-10-04 21:09:07",
-     "who": "huebot-team"
+     "who": "the project team"
     },
     "assumes": "the INIT pose really was 0 rad on these joints and the hand-held stand really had the foot flat"
    }
@@ -66,7 +66,7 @@
    "zero_count": 1195,
    "zero_pose": "INIT",
    "id_source": "servo-bus-control registry (/api/state bus.registry) + microduck docs/SERVO-IDS.md; 121 = right_hip_yaw by elimination, the tenth leg servo with the other nine named",
-   "zero_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source); replaces a STAND zero taken from a hand-held pose that was +26.4 deg from DEFAULT_POSE on this joint",
+   "zero_source": "Joints set by hand to the zero position, 2026-10-03 18:07 CST; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source); replaces a STAND zero taken from a hand-held pose that was +26.4 deg from DEFAULT_POSE on this joint",
    "hand_range_counts": [
     34,
     2660
@@ -80,11 +80,11 @@
     "delta_counts": 297,
     "deg_at_stand": 26.1,
     "why": "flat foot: +1*hip_pitch -1*knee +1*ankle = -0.192 rad (-11.0 deg), the closest of 8 sign combinations; next best 11.0 deg",
-    "init_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
+    "init_source": "Joints set by hand to the zero position, 2026-10-03 18:07 CST; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
     "stand_source": {
      "file": "tmp/pose-stand.json",
      "t": "2026-10-04 21:09:07",
-     "who": "huebot-team"
+     "who": "the project team"
     },
     "assumes": "the INIT pose really was 0 rad on these joints and the hand-held stand really had the foot flat"
    }
@@ -95,7 +95,7 @@
    "zero_count": 1229,
    "zero_pose": "INIT",
    "id_source": "servo-bus-control registry (/api/state bus.registry) + microduck docs/SERVO-IDS.md; 121 = right_hip_yaw by elimination, the tenth leg servo with the other nine named",
-   "zero_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source); replaces a STAND zero taken from a hand-held pose that was +45.4 deg from DEFAULT_POSE on this joint",
+   "zero_source": "Joints set by hand to the zero position, 2026-10-03 18:07 CST; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source); replaces a STAND zero taken from a hand-held pose that was +45.4 deg from DEFAULT_POSE on this joint",
    "hand_range_counts": [
     516,
     3448
@@ -109,11 +109,11 @@
     "delta_counts": 812,
     "deg_at_stand": 71.4,
     "why": "flat foot: +1*hip_pitch -1*knee +1*ankle = -0.192 rad (-11.0 deg), the closest of 8 sign combinations; next best 11.0 deg",
-    "init_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
+    "init_source": "Joints set by hand to the zero position, 2026-10-03 18:07 CST; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
     "stand_source": {
      "file": "tmp/pose-stand.json",
      "t": "2026-10-04 21:09:07",
-     "who": "huebot-team"
+     "who": "the project team"
     },
     "assumes": "the INIT pose really was 0 rad on these joints and the hand-held stand really had the foot flat"
    }
@@ -155,15 +155,15 @@
    "sign": 1,
    "zero_count": 1058,
    "zero_pose": "INIT",
-   "id_source": "bus scan + elimination: 11 roll, 14 ankle, 13 knee by camera, 112 hip pitch by camera; 121 is what is left (huebot-team 2026-10-05)",
+   "id_source": "bus scan + elimination: 11 roll, 14 ankle, 13 knee by camera, 112 hip pitch by camera; 121 is what is left (the project team 2026-10-05)",
    "zero_source": "ASSUMED-FIT 2026-10-05 00:56, NOT measured on this joint. Chosen so the MJCF policy window [-30.0, 25.0] deg lands inside the joint's own measured travel 653..1407 counts with a 40-count margin. Previous zero 1346 came from 'centre of the two measured mechanical stops 1302 and 1391, b' and put the window at 1005..1630, which is outside that travel. Verdict NEEDS A ZERO; arithmetic from sim/fit_zero.py.",
    "hand_range_counts": [
     653,
     1407
    ],
-   "range_source": "MEASURED by sim/find_stops.py 2026-10-05, TWO POSES, cap 300, by huebot-team. Pose A (legs at home): stops 653..1407, span 754 counts, 66.3 deg. Pose B (both hip pitches -45 deg, right hip roll -25): stops 913..1408, span 495, 43.5 deg. The HIGH stop repeats at 1407/1408 in both poses and is the joint's own mechanical limit. The LOW stop moves 653 -> 913 with the body, so it is the BODY blocking the limb, not the joint ending. The range recorded is the most permissive low end observed with the repeatable high end. This REPLACES 'stops 1302 and 1391, both pinned at the torque limit in two different poses' (89 counts, 7.8 deg), which this measurement refutes: 1302 is 389 counts above the low stop found here and is itself a body block, the same mistake refused on the knee earlier the same night. The 2026-10-04 20:49 home sweep independently reached 175..1465. WATCH: because the low end depends on the body's pose, a get-up can drive this joint into the body rather than into a stop. The run report's clipped{} will not show that -- a body block is not a clip -- so watch servo 121's temperature and load.",
+   "range_source": "MEASURED by sim/find_stops.py 2026-10-05, TWO POSES, cap 300, by the project team. Pose A (legs at home): stops 653..1407, span 754 counts, 66.3 deg. Pose B (both hip pitches -45 deg, right hip roll -25): stops 913..1408, span 495, 43.5 deg. The HIGH stop repeats at 1407/1408 in both poses and is the joint's own mechanical limit. The LOW stop moves 653 -> 913 with the body, so it is the BODY blocking the limb, not the joint ending. The range recorded is the most permissive low end observed with the repeatable high end. This REPLACES 'stops 1302 and 1391, both pinned at the torque limit in two different poses' (89 counts, 7.8 deg), which this measurement refutes: 1302 is 389 counts above the low stop found here and is itself a body block, the same mistake refused on the knee earlier the same night. The 2026-10-04 20:49 home sweep independently reached 175..1465. WATCH: because the low end depends on the body's pose, a get-up can drive this joint into the body rather than into a stop. The run report's clipped{} will not show that -- a body block is not a clip -- so watch servo 121's temperature and load.",
    "hold": false,
-   "hold_source": "un-held 2026-10-05 by huebot-team on .34's instruction to measure which data set is current. It was held because 89 counts of travel is not enough to drive; the 89 counts were a body block, measured twice."
+   "hold_source": "un-held 2026-10-05 by the project team on .34's instruction to measure which data set is current. It was held because 89 counts of travel is not enough to drive; the 89 counts were a body block, measured twice."
   },
   "right_hip_roll": {
    "id": 11,
@@ -171,7 +171,7 @@
    "zero_count": 817,
    "zero_pose": "STAND",
    "id_source": "servo-bus-control registry (/api/state bus.registry) + microduck docs/SERVO-IDS.md; 121 = right_hip_yaw by elimination, the tenth leg servo with the other nine named",
-   "zero_source": "count read off servo 11 while Huey was held in the stand pose, 2026-10-04 16:22:52, by huebot-team (stand); still to 4 counts",
+   "zero_source": "count read off servo 11 while Huey was held in the stand pose, 2026-10-04 16:22:52, by the project team (stand); still to 4 counts",
    "hand_range_counts": [
     34,
     2107
@@ -216,8 +216,8 @@
    "sign": -1,
    "zero_count": 1248,
    "zero_pose": "INIT",
-   "id_source": "camera: jogged +800 counts, the frames show that limb folding the shank UP off the tile (huebot-team 2026-10-05 05:06)",
-   "zero_source": "DERIVED, NOT MEASURED, 2026-10-05 by huebot-team. The zero measured on 2026-10-03 18:07 (Leif: 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts -- the same session that gave left_knee its trusted zero) was 2963, and it is self-consistent in that frame: sign -1 with DEFAULT_POSE +0.00494 rad gives 2963 - 3.2 = 2960, which is the recorded count_at_default_pose. It was discarded on 2026-10-05 00:2x for being outside this servo's reachable range. That check was not comparing like with like: servo 13 carries position-correction reg 31 = -1042 while every other servo on this robot reads 0, so its count frame is shifted by 1042 and 2963 was recorded in the UNSHIFTED one. 2963 - 1042 = 1921, which sits inside the travel measured today by sim/find_stops.py at cap 300: low stop 45, high stop 2409, span 2364 counts (207.8 deg), BOTH ends inside the count space -- which is exactly the condition the withholding note said had to be met ('the lower stop is past the end of the count space, so no midpoint exists until the position-correction offset is shifted'). The shift was applied and the zero was never re-derived. NOT CONFIRMED: the mirror cross-check against left_knee puts the zero at 1248 instead, 59 deg away, but that rests on left_knee's EEPROM low stop of 34, which today's sweep of servo 23 did NOT reach -- it stopped after 1534 counts, on the body or the floor. So one derivation is self-consistent and one cross-check is unresolved, and this zero is marked derived until the robot or a camera settles it. | SECOND CANDIDATE 1248 under test 2026-10-05: the MIRROR placement, zero sitting the same 1161 counts from the measured high stop 2409 as left_knee zero 1195 sits from its low stop 34. Chosen because 1921 leaves this knee only 42.9 deg of flex one way and 155 the other, which a mirrored pair should not show.",
+   "id_source": "camera: jogged +800 counts, the frames show that limb folding the shank UP off the tile (the project team 2026-10-05 05:06)",
+   "zero_source": "DERIVED, NOT MEASURED, 2026-10-05 by the project team. The zero measured on 2026-10-03 18:07 (Request.; torque off, median of 40 reads, spread 0 counts -- the same session that gave left_knee its trusted zero) was 2963, and it is self-consistent in that frame: sign -1 with DEFAULT_POSE +0.00494 rad gives 2963 - 3.2 = 2960, which is the recorded count_at_default_pose. It was discarded on 2026-10-05 00:2x for being outside this servo's reachable range. That check was not comparing like with like: servo 13 carries position-correction reg 31 = -1042 while every other servo on this robot reads 0, so its count frame is shifted by 1042 and 2963 was recorded in the UNSHIFTED one. 2963 - 1042 = 1921, which sits inside the travel measured today by sim/find_stops.py at cap 300: low stop 45, high stop 2409, span 2364 counts (207.8 deg), BOTH ends inside the count space -- which is exactly the condition the withholding note said had to be met ('the lower stop is past the end of the count space, so no midpoint exists until the position-correction offset is shifted'). The shift was applied and the zero was never re-derived. NOT CONFIRMED: the mirror cross-check against left_knee puts the zero at 1248 instead, 59 deg away, but that rests on left_knee's EEPROM low stop of 34, which today's sweep of servo 23 did NOT reach -- it stopped after 1534 counts, on the body or the floor. So one derivation is self-consistent and one cross-check is unresolved, and this zero is marked derived until the robot or a camera settles it. | SECOND CANDIDATE 1248 under test 2026-10-05: the MIRROR placement, zero sitting the same 1161 counts from the measured high stop 2409 as left_knee zero 1195 sits from its low stop 34. Chosen because 1921 leaves this knee only 42.9 deg of flex one way and 155 the other, which a mirrored pair should not show.",
    "hand_range_counts": [
     150,
     2300
@@ -278,9 +278,9 @@
   "stand_pose": {
    "file": "tmp/pose-stand.json",
    "t": "2026-10-04 21:09:07",
-   "who": "huebot-team"
+   "who": "the project team"
   },
-  "init_pose": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
+  "init_pose": "Joints set by hand to the zero position, 2026-10-03 18:07 CST; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
   "sides": {
    "left": {
     "signs": [
@@ -442,7 +442,7 @@
    "zero_count": 442,
    "zero_pose": "STAND",
    "id_source": "servo-bus-control registry (/api/state bus.registry) + microduck docs/SERVO-IDS.md; 121 = right_hip_yaw by elimination, the tenth leg servo with the other nine named",
-   "zero_source": "count read off servo 121 while Huey was held in the stand pose, 2026-10-04 16:22:52, by huebot-team (stand); still to 1 counts",
+   "zero_source": "count read off servo 121 while Huey was held in the stand pose, 2026-10-04 16:22:52, by the project team (stand); still to 1 counts",
    "hand_range_counts": [
     221,
     1430

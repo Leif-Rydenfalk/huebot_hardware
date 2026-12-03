@@ -1,6 +1,5 @@
 """Move the mapped leg joints slowly (300 steps/s) to their calib zero_count and hold with torque until the STOP file,
-600 s, or any servo >= 55 C; then torque off (read back). Leif 18:27: 'put it to zero and let me correct your assumptions'.
-Signed: huebot-team."""
+600 s, or any servo >= 55 C; then torque off (read back). """
 import json, os, sys, time; sys.path.insert(0, 'sim'); sys.argv = ['x']
 import unoq_leg_real as u
 cal = u.load_calib(); J = {c['id']: c['zero_count'] for c in cal['joints'].values() if c.get('id') and c.get('zero_count') is not None}

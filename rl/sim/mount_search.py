@@ -6,7 +6,7 @@ read the raw MPU-6050 chip frame as the body frame in every run Huey has ever do
 measurements that would settle it -- `imu.py learn` (level) and `imu.py yaw` (nose down) -- both need
 the body held in a known attitude, and the design cannot answer it either: no CAD file states the
 chip's orientation, and the only record of it anywhere is an INSTRUCTION nobody wrote the answer to
-(`docs/IMU-MPU6050-WIRING-LEIF-2026-10-04.md:37`). See
+(`docs/IMU-MPU6050-WIRING-OPERATOR-2026-10-04.md:37`). See
 `docs/IMU-MOUNT-NEVER-MEASURED-2026-10-05.md`.
 
 So: enumerate candidate rotations, and score them by what the ROBOT does, which needs nobody.

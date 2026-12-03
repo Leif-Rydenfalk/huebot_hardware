@@ -36,5 +36,5 @@
   ],
   "installed_usart3_route": "PB10/PB11; incompatible with candidate PD8/PD9",
   "firmware_compatibility": "FAIL pending dedicated target and loader",
-  "author": "huebot-team"
+  "author": "the project team"
 }

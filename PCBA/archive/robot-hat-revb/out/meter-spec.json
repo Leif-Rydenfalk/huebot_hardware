@@ -198,7 +198,7 @@
    "H3",
    "H4"
   ],
-  "fab_drawing": "~/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/out/assembly-top.svg",
+  "fab_drawing": "ce-designs/microduck/electronics/robot-hat-revb/out/assembly-top.svg",
   "why": "JLCPCB capability page, fetched to ce-pcb/data/pages/jlcpcb-capabilities.txt: \"Minimum text height 40 mil (1.0mm)\""
  },
  "planes": [

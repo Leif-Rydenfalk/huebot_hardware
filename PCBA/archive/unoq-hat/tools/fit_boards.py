@@ -8,7 +8,7 @@ import pcbnew
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MM = 1e6
 SRC = {"hat": os.path.join(HERE, "out", "unoq_hat.kicad_pcb"),
-       "huey_open": os.path.expanduser("~/dev/huey-open/electronics/hat/kicad/unoq_hat.kicad_pcb"),
+       "huey_open": os.path.expanduser("huey-open/electronics/hat/kicad/unoq_hat.kicad_pcb"),
        "carrier": os.path.join(HERE, "ref", "mediacarrier.kicad_pcb")}
 
 def read(path):

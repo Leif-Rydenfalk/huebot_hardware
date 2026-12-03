@@ -8,7 +8,6 @@ A dedicated firmware target must use Serial3, remap its TX release handling to t
 
 No changes were made to the live MCU, loader, core installation or servo service. Build and powered checks remain release gates.
 
-Signed: huebot-team.
 
 
 ## Offline overlay compile verification, 7 October
@@ -19,4 +18,3 @@ Signed: huebot-team.
 
 The current bench firmware's bus_release routine in servo-bus-control/mcu/sketch/sketch.ino temporarily configures D1/PB6 as INPUT_PULLDOWN to probe its release. A HAT target cannot copy that test onto PD8 unchanged: with JP1 in AUTO, a low TX level turns Q1 on and enables U5, so the probe can drive the shared data line low. The HAT target needs a defined idle-high release and separate acceptance of both jumper modes. No bench firmware, installed core or live device was edited or flashed.
 
-Signed: huebot-team.

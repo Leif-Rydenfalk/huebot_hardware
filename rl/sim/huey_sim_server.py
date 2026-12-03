@@ -26,7 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import common  # noqa: E402
 
-# policy joint -> HD-1910 bus ID. Source: ~/dev/servo-bus-control/registry/servo-ids.json (2026-10-04 seed).
+# policy joint -> HD-1910 bus ID. Source: servo-bus-control/registry/servo-ids.json (2026-10-04 seed).
 # None = no servo with that joint on the bus yet. 112 is the temporary ID of the right hip pitch.
 JOINT_IDS = {
     "left_hip_yaw": None, "left_hip_roll": 21, "left_hip_pitch": 22, "left_knee": 23, "left_ankle": 24,

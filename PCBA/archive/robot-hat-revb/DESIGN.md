@@ -341,7 +341,7 @@ Sources, cited by tag:
 > 18.9 mm need (a 4.5x detour) because the router would rather walk round the
 > board than pay for a barrel. The price is back at 40.
 >
-> **The decision this forces is Leif's, and it is the same one skeptic S2
+> **The decision this forces is the operator's, and it is the same one skeptic S2
 > named:** a 4-layer board turns this row and the `pour_islands` row green
 > together, and nothing else on this floorplan will.
 
@@ -376,7 +376,7 @@ end. Rev B gives the left end to power and pays in cable length:
 - **Rejected alternative.** Module mid-board with V5 along the bottom and left edges: about
   51 mm of V5, 16.7 milliohm, 46 mV at 2.75 A. The connectors could then sit near their cable
   points, but the left zone would be about 86 % courtyard.
-- **Owner.** This is a product choice for Leif, listed in section 7. Wiring re-derives
+- **Owner.** This is a product choice for the operator, listed in section 7. Wiring re-derives
   `dxl-hat-id34` and the speaker cable from these positions.
 
 ---
@@ -783,8 +783,8 @@ run yet.
 
 | item | owner |
 |---|---|
-| R18: accept 25.5 mm (servo) and 25.1 mm (speaker) of extra cable, or move the module mid-board and take 46 mV of 5 V drop | Leif, product choice |
-| codec alone into the speaker, or PUB's PAM8406D amplifier | Leif, after a loudness test on rev A parts or a bench codec |
+| R18: accept 25.5 mm (servo) and 25.1 mm (speaker) of extra cable, or move the module mid-board and take 46 mV of 5 V drop | the operator, product choice |
+| codec alone into the speaker, or PUB's PAM8406D amplifier | the operator, after a loudness test on rev A parts or a bench codec |
 | netlist update (R2) and an electrical record for `feetech-hd-1910-c001` | netlist lane |
 | meter, route plan and placer in ce-pcb (N03) | tooling lane; every layout row is CANNOT DETERMINE until they exist |
 | JLCPCB rules re-read before ordering (profile confirmed 2026-08-20) | whoever orders |

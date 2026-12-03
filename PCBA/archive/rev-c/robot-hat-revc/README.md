@@ -18,7 +18,7 @@ ce-spice/bin/spice run sim/power-revc.py                           power check
 |---|---|
 | `board.py` | the board. Outline, parts, the net table, the net classes, the hand-laid power copper, the four planes, the router, DRC, the layout meter and the fab files |
 | `NECK-CONTRACT.md` | **read this first if you are drawing the trunk board.** The neck pinout is unchanged; the connector family and the wire gauge are not |
-| `VERDICTS.md` | the fifteen rows Leif asked for, answered on this route, each with the file that measures it |
+| `VERDICTS.md` | the fifteen rows the operator asked for, answered on this route, each with the file that measures it |
 | `sim/power-revc.py` | the power path from pack to servo terminal, and the row 8 / 9 / 11 limits, as a cespice deck |
 | `tools/lcsc.py` | live LCSC part check; `out/lcsc.json` holds stock, the price ladder and the fetch time of every line |
 | `tools/place_check.py` | courtyard overlaps, hole rooms and edge clearance in pure Python, before KiCad starts |

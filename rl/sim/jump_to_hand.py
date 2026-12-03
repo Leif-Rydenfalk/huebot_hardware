@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
 """jump_to_hand.py: can Huey jump off a desk into a hand, and across how big a gap?
 
-Leif 2026-10-10 13:56 CST: "He wants it to jump into his hands. So I will place it on the desk and then make it jump
-forward. So I can make it press a button and play the animation of it jumping into his hand. I want you to simulate
-this and create the simulation."
-
 Scene: Pollen's Microduck (robot_allcollisions, the model the networks were trained on, servo class chosen_actuator:
 kp 0.55, 0.96 N m) standing on a desk whose front edge is EDGE_MARGIN in front of its toes. A hand (a 10 x 9 cm plate,
 1.5 cm thick, top HAND_DROP below the desk top) waits GAP beyond the edge. Under everything a floor 0.75 m down.
@@ -282,7 +278,7 @@ def main():
                "hand": {"size_m": HAND, "drop_below_desk_m": HAND_DROP}, "samples_per_gap": args.samples,
                "seed": args.seed, "largest_gap_m": max(crossed) if crossed else None, "rows": rows,
                "wall_s": round(time.time() - t0, 1),
-               "generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "by": "huebot-team"}
+               "generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "by": "the project team"}
     summary["robust_k"] = args.robust_k
     name = "summary.json" if not args.robust_k else "summary_robust.json"
     with open(os.path.join(OUT, name), "w") as f:

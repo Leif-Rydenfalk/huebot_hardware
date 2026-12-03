@@ -33,7 +33,7 @@ THE SKEPTIC'S DEMANDS (notes/04-skeptic.md) AND WHAT THIS BOARD DOES WITH THEM
       y 0.45-21.35, where the room grid gives 12 mm or more. The height check
       is connplace room(); --self-test puts U1 back at DESIGN.md's position
       and it FAILs. The choice between option 1 and an on-board buck stays
-      Leif's (README "Decisions").
+      the operator's (README "Decisions").
   S3  Socket height: CANNOT DETERMINE. The THT 2x20 land is kept because it
       takes any 2.54 mm socket height; PUB's SMD land (C2685112) puts its outer
       pads 0.19 mm from our 30.0 mm board edge. Part number open.
@@ -2698,7 +2698,7 @@ def write_order_notes(m, summary, drc=None):
         "BOM-NOTES.txt beside this file says which lines can be ordered.",
         "",
         "Open before any order, each one a reason on its own:",
-        "  1. U1 placement is skeptic S2 option 1. Leif has not chosen between",
+        "  1. U1 placement is skeptic S2 option 1. The operator has not chosen between",
         "     the D30V30F5 in the middle and an on-board buck under the shelf.",
         "  2. J1 socket part number and height (S3). The land takes any",
         "     2.54 mm THT socket; the stack must equal 7.3 mm.",

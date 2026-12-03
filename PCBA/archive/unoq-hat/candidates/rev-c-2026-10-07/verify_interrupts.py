@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Verify candidate exported nets against the reviewed Arduino MCU endpoints.
 Scope: three interrupt connections; never overall manufacture acceptance.
-Signed: huebot-team.
 """
 import copy
 import json
@@ -30,7 +29,7 @@ def main():
     wrong["EXP_INT"].add("J2.39")
     negative = problems(wrong)
     assert len(negative) >= 2, "Checker did not detect restored RevB fault"
-    result = {"scope": "Candidate schematic interrupt endpoints only", "verdict": "FAIL" if errors else "PASS", "errors": errors, "negative_control": negative, "source": "KiCad exported netlist.xml", "overall_manufacturing": "HOLD", "author": "huebot-team"}
+    result = {"scope": "Candidate schematic interrupt endpoints only", "verdict": "FAIL" if errors else "PASS", "errors": errors, "negative_control": negative, "source": "KiCad exported netlist.xml", "overall_manufacturing": "HOLD", "author": "the project team"}
     (ROOT / "out/interrupt-checks.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
     return bool(errors)

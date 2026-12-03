@@ -1,4 +1,4 @@
-"""Wait until exactly one servo answers ID 1 cleanly on 20 position reads in a row (Leif unplugged the others). No motion."""
+"""Wait until exactly one servo answers ID 1 cleanly on 20 position reads in a row (the operator unplugged the others). No motion."""
 import sys, time; sys.argv = ["x", "none"]
 exec(open("bus.py").read().replace("\nmain()", ""))
 b = Bus(); b.call("bus_begin", 1000000); t0 = time.time()

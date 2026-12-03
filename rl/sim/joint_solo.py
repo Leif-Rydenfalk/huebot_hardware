@@ -32,13 +32,13 @@ and `--purge <dir> --why "..."` deletes them with the reason recorded.
 
     python3 sim/joint_solo.py --selftest                      # no board, no camera
     python3 sim/joint_solo.py --joint right_knee --dry-run    # the plan, nothing driven
-    no_proxy='*' SERVO_BUS_URL=http://192.168.1.115:8938 \
+    no_proxy='*' SERVO_BUS_URL=http://192.0.2.10:8938 \
         python3 sim/joint_solo.py --joint right_knee --deg 6 --cap 150
-    python3 sim/joint_solo.py --purge out/joint-solo/20261005-1200-right_knee --why "Leif in frame 2"
+    python3 sim/joint_solo.py --purge out/joint-solo/20261005-1200-right_knee --why "the operator in frame 2"
 
 Exit 0 measured, 1 the joint did not follow, 2 CANNOT DETERMINE, 3 REFUSED before anything moved.
 
-Signed huebot-team.
+Signed the project team.
 """
 import argparse
 import json
@@ -55,8 +55,8 @@ sys.path.insert(0, HERE)
 
 OUT = os.path.join(ROOT, "out", "joint-solo")
 LEDGER = os.path.join(OUT, "LEDGER.jsonl")
-MAC_CAM = os.path.expanduser("~/dev/servo-bus-control/tools/mac_cam.sh")
-DAEMON = os.environ.get("SERVO_BUS_URL", "http://192.168.1.115:8938")
+MAC_CAM = os.path.expanduser("servo-bus-control/tools/mac_cam.sh")
+DAEMON = os.environ.get("SERVO_BUS_URL", "http://192.0.2.10:8938")
 _OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 
 CAP_MAX = 250        # the highest torque limit this tool will ever ask for. A solo joint carries one
@@ -230,7 +230,7 @@ def verdict_of(commanded, moved):
 
 # ---- one run ---------------------------------------------------------------------------------------
 def run(joint, calib, state, health, bus, camera, deg=6.0, settle=1.2, outdir=None,
-        me="huebot-team", sleep=time.sleep, now=time.time, diff=None):
+        me="the project team", sleep=time.sleep, now=time.time, diff=None):
     """One joint, one there-and-back move, two frames, one record. Never raises past the torque-off."""
     c = (calib.get("joints") or {}).get(joint) or {}
     rec = {
@@ -535,13 +535,13 @@ def selftest():
         ck("review refuses a verdict off the list", j is None and "must be one of" in (err or ""), str(err))
         j, err = review(td, "MOVED", "", "me")
         ck("review refuses a verdict with no description", j is None and "not a review" in (err or ""), str(err))
-        j, err = review(td, "NOT RESOLVABLE", "before and after look identical", "huebot-team")
+        j, err = review(td, "NOT RESOLVABLE", "before and after look identical", "the project team")
         ck("review writes the verdict", err is None and j["camera_verdict"] == "NOT RESOLVABLE", str(err))
         ck("review keeps what was seen", j["camera_note"] == "before and after look identical")
-        ck("review records who and when", j["reviews"][0]["who"] == "huebot-team" and j["reviews"][0]["t"])
+        ck("review records who and when", j["reviews"][0]["who"] == "the project team" and j["reviews"][0]["t"])
         ck("review records which frames were there",
            j["reviews"][0]["frames_present"] == ["01-before.jpg"], str(j["reviews"][0]["frames_present"]))
-        j2, _ = review(td, "MOVED", "the right knee visibly bent", "huebot-team")
+        j2, _ = review(td, "MOVED", "the right knee visibly bent", "the project team")
         ck("a second review appends, never overwrites", len(j2["reviews"]) == 2, len(j2["reviews"]))
         ck("the latest review is the verdict", j2["camera_verdict"] == "MOVED")
         ck("it survives a reload", json.load(open(os.path.join(td, "result.json")))["camera_verdict"] == "MOVED")
@@ -566,7 +566,7 @@ def main():
     ap.add_argument("--saw", default="", help="what you actually saw in the frames, for --review")
     ap.add_argument("--purge", help="a run directory whose frames to delete")
     ap.add_argument("--why", default="", help="the reason for --purge, recorded")
-    ap.add_argument("--me", default="huebot-team")
+    ap.add_argument("--me", default="the project team")
     a = ap.parse_args()
 
     if a.selftest:

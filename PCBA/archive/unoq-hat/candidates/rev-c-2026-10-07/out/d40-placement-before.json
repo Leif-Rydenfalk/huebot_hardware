@@ -149,5 +149,5 @@
     }
   ],
   "limits": "No board saved or routed. Copper hits are conservative candidates, not measured clearance violations. Zones need refill and final candidate requires complete DRC and enclosure clearance.",
-  "author": "huebot-team"
+  "author": "the project team"
 }

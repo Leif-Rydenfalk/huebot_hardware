@@ -1,10 +1,6 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
 """leg_sweep.py — THE LEGS MOVING AROUND, measured.
 
-Leif, 2026-09-02: "show me renders of the mechanics like our cad system walking,
-zoom in on joints as they move and the head kmvoing around and the legs moving
-around."
-
 Three things happen here, all read off the simulation (Pollen's MJCF verbatim
 with OUR rebuilt meshes swapped in, sim/microduck_ours*.xml):
 

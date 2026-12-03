@@ -1,8 +1,5 @@
 """soft_leg.py -- the left leg as a soft muscle that feels touch. Runs ON the UNO Q.
 
-Leif 18:48: "make it so it senses my touch and gives me real time feedback. so it doesnt just go and it should
-simulate softness and real muscle".
-
 Per joint, 50 Hz:
   * softness: the servo's RAM torque limit (register 48) is lowered (default 280 of 1000), so a hand can move it;
     restored to 1000 at exit (and it resets at power-off anyway).
@@ -12,7 +9,6 @@ Per joint, 50 Hz:
     tick on stdout (10 Hz) with angle, push and load per joint, plus an event line when a touch starts and ends.
 Stops on: STOP file, Ctrl-C, any servo >= 55 C, or --seconds. Torque off at the end, read back.
     PYTHONPATH=py python3 -u soft_leg.py [--seconds 600] [--soft 280] [--pose stand|zero]
-Signed: huebot-team, 2026-10-03.
 """
 import argparse, json, math, os, signal, sys, time
 sys.path.insert(0, "sim"); argv, sys.argv = sys.argv, ["x"]

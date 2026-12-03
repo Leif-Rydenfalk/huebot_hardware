@@ -2,7 +2,7 @@
 """Offline dtc compile/readback; does not build or flash an Arduino loader.
 
 Restore two omitted upstream pin nodes into the captured expanded DTS before
-applying the candidate overlay. Signed: huebot-team.
+applying the candidate overlay.
 """
 import hashlib
 import json
@@ -67,7 +67,7 @@ def main():
             "limits": "Not a Zephyr schema check, loader build, sketch link or hardware test. Upstream pin sources are not pinned to the installed loader revision.",
             "baseline_sha256": hashlib.sha256(BASE.read_bytes()).hexdigest(),
             "overlay_sha256": hashlib.sha256((ROOT / "unoq-hat.overlay").read_bytes()).hexdigest(),
-            "author": "huebot-team",
+            "author": "the project team",
         }
         (ROOT / "overlay-compile-check.json").write_text(json.dumps(report, indent=2) + "\n")
         (ROOT / "overlay-compile-warnings.txt").write_text(candidate_warnings.replace(str(tmp), "<temporary>"))

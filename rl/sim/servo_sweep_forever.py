@@ -1,13 +1,12 @@
 """Every servo on the Huey bus sweeps 5 degrees out and back at 1 degree per second, all night, with the LED matrix on.
 
-Leif 2026-10-04 04:58: "move them continously like this and animate them the whole night", "always have the led blink
-animation", "not only the head servos all of hte servos". "Like this" = goal 167 at 04:34: 5 deg at 1 deg/s, out and back.
+Requirement (2026-10-04): all servos move, with the LED animation: 5 deg at 1 deg/s, out and back.
 Runs ON the UNO Q (user unit microduck-sweep.service). Each servo swings around the position it had at start (no jump).
 Guards: a servo at >= 55 C is released (torque off) until <= 45 C; supply < 5.5 V releases all for 60 s; a servo that
 cannot reach its goal (> 4 deg behind for 20 s) is released 5 min. Re-scans the bus every 60 s, so a servo plugged in
 later joins. Stop: touch ~/microduck-leg/STOP_SWEEP (torque off, read back). Ends by itself at SWEEP_END (epoch s).
 Writes out/unoq-leg/live.json for sim/unoq_matrix_stats.py and sends its frame (mx_send), so the matrix and LED3
-animate. Log: out/unoq-leg/sweep.log. Signed: huebot-team.
+animate. Log: out/unoq-leg/sweep.log.
 """
 import json, os, sys, time
 sys.path.insert(0, 'sim'); sys.argv = ['x']

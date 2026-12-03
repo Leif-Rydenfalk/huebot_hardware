@@ -6,8 +6,7 @@ Feetech-style packets: FF FF id len inst params chk.
     python3 bus.py read  <id> <addr> <n>   raw register read
     python3 bus.py pos   <id>              present position (addr 56, 2 bytes, little endian)
     python3 bus.py move  <id> <delta>      small relative move from present position, then report
-    python3 bus.py setid <old> <new>       renumber ONE servo (only it on the bus): unlock 55, ID 5, lock 55
-Signed: huebot-team, 2026-10-02."""
+    python3 bus.py setid <old> <new>       renumber ONE servo (only it on the bus): unlock 55, ID 5, lock 55"""
 import json, os, subprocess, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOARD_DIR = "/home/arduino/microduck-bus"

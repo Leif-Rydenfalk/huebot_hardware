@@ -44,8 +44,8 @@ route drawn to an unstated rule is a picture and not a measurement:
 import json, math, os, sys, time
 import numpy as np
 
-R = "~/dev/ce-workshop/ce-designs/microduck"
-sys.path.insert(0, "~/dev/ce-workshop/ce-cad")
+R = "ce-designs/microduck"
+sys.path.insert(0, "ce-cad")
 from cecad.route import (Occupancy, astar, shortcut, fillet_corners, polyline_of,
                          path_length, discrete_bend_radius, measure_path, verdict_for,
                          corridor_mask, relax, PASS, FAIL, CANNOT)

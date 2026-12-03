@@ -2,7 +2,7 @@
 """head_compare.py — our simulated head beside the real robot's, at the same
 camera and over the same measured band of motion.
 
-Leif's standing rule: our renders sit beside the real product. The only public
+the operator's standing rule: our renders sit beside the real product. The only public
 footage in which a single Microduck head can be tracked frame by frame is
 `images/gallery_chorale.mp4` (CATALOG.md:98). sim/head_real_video.py measured
 17.018 deg of head-pitch travel and 62.19 deg/s peak there; this page shows

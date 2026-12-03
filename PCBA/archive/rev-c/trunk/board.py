@@ -221,7 +221,7 @@ OUT = os.path.join(HERE, "out")
 ELEC = os.path.dirname(os.path.dirname(HERE))          # electronics/
 LCSC_STORE = os.path.join(OUT, "lcsc.json")
 
-sys.path.insert(0, "~/dev/ce-workshop/ce-cad")
+sys.path.insert(0, "ce-cad")
 
 from cecad.pcb import (Board, Pad, custom, footprint,               # noqa: E402
                        test_point)

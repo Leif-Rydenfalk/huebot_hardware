@@ -4,7 +4,7 @@
     PY=/Applications/FreeCAD.app/Contents/Resources/bin/python
     $PY sim/unoq_policy_timing.py [--n 10000]      -> out/sim/unoq/timing.json
 
-Goal microduck-assembly-10031525-84 (Leif 2026-10-03 15:25). Written by huebot-team.
+(the operator 2026-10-03 15:25).
 
 What it does:
   1. Reads BEST_alpha_walking.onnx: layer shapes, parameters, multiply-accumulates (MACs) per inference.
@@ -185,7 +185,7 @@ def main():
     loop_worst = infer_worst + bus["total_bus_ms"][1] + obs_build_ms
     loop_central = routeA["p50_ms"][0] + bus["total_bus_ms"][0] + obs_build_ms
     res = {
-        "written_by": "huebot-team", "goal": "microduck-assembly-10031525-84",
+        "written_by": "the project team", "goal": "microduck-assembly-10031525-84",
         "policy": os.path.relpath(POLICY, common.ROOT), "ops": net["ops"], "layers_in_out": net["layers"],
         "params": net["params"], "macs": net["macs"], "flops": flops, "weight_bytes_fp32": net["weight_bytes_fp32"],
         "shape_source": net["source"], "control_hz": CONTROL_HZ, "period_ms": period,

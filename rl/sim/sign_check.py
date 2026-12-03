@@ -3,11 +3,9 @@
 
 For one joint at a time: bend it by +DELTA rad from the standing pose, and watch which way the body tilts
 (the change in projected gravity, the network's obs[3:6]). The sim duck does it from its STAND keyframe. Huey
-does it from Leif's zero, through huey_joint's pose door. Goal = zero_count + sign * DELTA * 651.9, so
+does it from the operator's zero, through huey_joint's pose door. Goal = zero_count + sign * DELTA * 651.9, so
 the calib's sign is what is being tested. If a joint's real tilt goes the opposite way to the sim's, its sign
 is wrong.
-
-Leif 2026-10-06 14:45: "Try to match the data and figure out how we can feed it correct data."
 
   PYTHONPATH=../py python3 sign_check.py [--delta 0.08] [--joints left_ankle,right_ankle] [--json out]
 """
@@ -65,7 +63,7 @@ def real_tilt(joint, delta, secs, calib, imu):
     json.dump(poses, open(POSES, "w"), indent=1)
     g0 = grav(imu)
     holder("pose+_sign_check+0+%d" % sid)
-    # Leif 14:58: "try to keep it standing while calibrating". Watch the tilt the whole time and put the
+    # Watch the tilt the whole time and put the
     # joint back the moment the body moves more than TIP from where it started.
     seen, t_end, tipped = [], time.time() + secs, False
     while time.time() < t_end:

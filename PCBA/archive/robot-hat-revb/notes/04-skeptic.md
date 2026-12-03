@@ -178,7 +178,7 @@ with N01 section G, which was measured by a different method. Run it with
 - **Demand.**
   1. For direct drive, set R8 and R9 to 12 ohm each. The bridge then totals 32 ohm, each driver
      sees 16 ohm, and the speaker gets 25 % of the power.
-  2. Or put PUB's PAM8406D circuit on the board, fed from line out. Leave that choice to Leif
+  2. Or put PUB's PAM8406D circuit on the board, fed from line out. Leave that choice to the operator
      (7.4), but lay out room and nets for it now. Adding an amplifier after placement moves
      every part in the codec zone.
 
@@ -238,7 +238,7 @@ with N01 section G, which was measured by a different method. Run it with
 |---|---|---|---|
 | S10 | 3.1 corridor | Corridor top y 24.2; J1 odd-row pad bottom edge 25.23 - 0.85 = 24.38. The gap is 0.18 mm, and BCLK, the top track, is class CLOCK with a 0.20 mm clearance (section 4). That is a DRC FAIL by 0.02 mm. | Move the band 0.05 mm down or put a DIGITAL track on top. Recheck the 2.8 mm band sum. |
 | S11 | block 2.4 R12/R13 | The Radxa already has R54/R55 **2.2K** on `GPIO1_A0_3V3`/`GPIO1_A1_3V3` (schematic v1.12, CONNECTOR sheet). With the hat's 10 k the total is 1.80 k (1.61 mA at 0.4 V). If the ToF breakout adds 2.2 k it becomes 0.99 k (2.93 mA against I2C's 3 mA). | Fit R12/R13 as not-fitted by default. Read the ToF breakout's pull-ups when it is chosen. |
-| S12 | R11 trunk IMU | `docs/HANS-SAYS.md` "What is true about the head control board" says rev B moves "the IMU board ... to its own I²C or UART port". R11 does the opposite without naming the change. | Leif decides. Either R11 adds a port or that state section is updated with the reason. Both stay open until SYNC READ support is known. |
+| S12 | R11 trunk IMU | `docs/BOARD-NOTES.md` "What is true about the head control board" says rev B moves "the IMU board ... to its own I²C or UART port". R11 does the opposite without naming the change. | The operator decides. Either R11 adds a port or that state section is updated with the reason. Both stay open until SYNC READ support is known. |
 | S13 | R14 FB1 | "PUB FB1 row" is cited as the codec AVDD filter. In PUB, FB1 sits between `+5V` and `Net-(U1-VDD)`, the PAM8406D supply. PUB's codec pins 18, 24 and 25 are on raw `+3V3`. | Mark FB1, C20 and the AVDD_3V3 split as our own practice. Keep them only if 6.3 shows a gain. The 6.3 limit at the switching frequency can now use Pololu's "~700 kHz under heavy loads". |
 | S14 | R3 holes against the header | The Radxa record measures its header centre 3.34 mm from the long edge and its holes 3.60 mm in (raster, SD 0.04 mm). Rev B has both at 3.50. That is a 0.26 mm relative shift, against about 0.25 mm of total M2.5 play in 2.7 and 2.8 mm holes. | Measure one real Radxa with calipers (hole centre to pin 1) before ordering. 5 minutes. |
 | S15 | through-hole tails | `m12_lens_holder` comes within 3.68 mm of the bottom face over x 20 to 45, y 0 to 25. That zone holds the tails of U1's pins, J2, J3 and J4. The stand-in Radxa slab at 7.31 mm overlaps the lens holder, so Pollen's model is not self-consistent here. | Trim tails to 1.5 mm or less and list the tail length per part. Mark this CANNOT DETERMINE until the real camera and Radxa sit in the head CAD. |
@@ -285,5 +285,5 @@ with N01 section G, which was measured by a different method. Run it with
 ## Next action
 
 Fix S1 in the block list (U4.15 to HAT_3V3 through a 0 ohm link). It takes 2 minutes and does
-not depend on any other decision. Then ask Leif to choose between S2 options 1 and 2, because
+not depend on any other decision. Then ask the operator to choose between S2 options 1 and 2, because
 every placement row waits on that choice.

@@ -3,7 +3,6 @@
 
 Checks exported net endpoints, not routing, voltage safety or physical fit.
 The original source review remains evidence with its unresolved rail conflicts.
-Signed: huebot-team.
 """
 import collections
 import csv
@@ -79,7 +78,7 @@ def main():
         "reference_sha256": hashlib.sha256(BASELINE.read_bytes()).hexdigest(),
         "netlist_sha256": hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
         "negative_controls": ["Old IMU endpoint detected", "Missing contact detected"],
-        "author": "huebot-team",
+        "author": "the project team",
     }
     with (ROOT / "out/120-candidate-contacts.csv").open("w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]))

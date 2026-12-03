@@ -128,9 +128,9 @@ track between two F.Cu pads and called the join closed.
 
 ```bash
 export CE_TRIAD_ROOT="$HOME/dev/ce-workshop/ce-designs/microduck:$HOME/dev/ce-workshop"
-~/dev/ce-workshop/ce-pcb/bin/pcb electronics/robot-hat-revb/board.py              # about 11 min
-~/dev/ce-workshop/ce-pcb/bin/pcb electronics/robot-hat-revb/board.py --self-test  # 5 breaks
-~/dev/ce-workshop/ce-pcb/bin/meter electronics/robot-hat-revb/out/microduck_head_board_revb.kicad_pcb \
+ce-pcb/bin/pcb electronics/robot-hat-revb/board.py              # about 11 min
+ce-pcb/bin/pcb electronics/robot-hat-revb/board.py --self-test  # 5 breaks
+ce-pcb/bin/meter electronics/robot-hat-revb/out/microduck_head_board_revb.kicad_pcb \
     --spec electronics/robot-hat-revb/out/meter-spec.json
 ```
 
@@ -180,9 +180,9 @@ design is about to lay copper.
 
 ```bash
 # 13 s instead of 227: stop after the hand copper and audit it
-~/dev/ce-workshop/ce-pcb/bin/pcb electronics/robot-hat-revb/board.py --hand-copper
+ce-pcb/bin/pcb electronics/robot-hat-revb/board.py --hand-copper
 # any saved board, measured against the netclass minimums
-~/dev/ce-workshop/ce-pcb/bin/pcb ~/dev/ce-workshop/ce-pcb/bin/clearaudit \
+ce-pcb/bin/pcb ce-pcb/bin/clearaudit \
     electronics/robot-hat-revb/out/microduck_head_board_revb.kicad_pcb
 ```
 
@@ -222,7 +222,7 @@ Full list with the copper that blocks each one: `notes/08-round4.md`. Counts:
 6. **3 parts sit in a 0.0 mm room** (J5 4.3 mm, U2 1.6 mm) and F1's height is
    undeclared, so whether the head closes on them is CANNOT DETERMINE.
 
-Items 1 to 4 are one decision, and it is Leif's: a fourth copper layer, or a
+Items 1 to 4 are one decision, and it is the operator's: a fourth copper layer, or a
 floorplan where the codec's decoupling does not share a corridor with the
 microphone path. DESIGN.md already names it. Round 4 tried the cheap version of
 the second (let the placer move the part on the far end of each unreachable

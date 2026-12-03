@@ -53,7 +53,7 @@ from collections import Counter
 
 import numpy as np
 
-R = "~/dev/ce-workshop/ce-designs/microduck"
+R = "ce-designs/microduck"
 OUT = R + "/out/wiring/channel.json"
 OCC = "/private/tmp/int-wire3d/occ.npz"
 LABELS = "/private/tmp/int-wire3d/labels.json"

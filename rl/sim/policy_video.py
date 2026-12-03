@@ -1,9 +1,6 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
 """policy_video.py -- every downloadable Open Duck policy, run on OUR duck, on video.
 
-Leif, 2026-10-05 01:27: "Talk to the research about the 515 open duck projects. Run them in
-simulation. Let me see them in simulation. Like show me. Send me a video."
-
     sim/policy_video.py --list                 # the clip list, nothing rendered
     sim/policy_video.py                        # render every clip + stitch the reel
     sim/policy_video.py --only velstand_getup  # one clip

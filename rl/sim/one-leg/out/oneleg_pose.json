@@ -16,5 +16,5 @@
   0.0
  ],
  "steps_up_hold_only": 20,
- "note": "hand-set (huebot-team): left hip roll at its +0.384 limit minus 0.01, right hip pitch -1.0, right knee +1.0. Measured: with this the COM is 22.3 mm lateral of the left sole centre, the sole edge is at 19.5 mm, so no static hold exists; the hold-only random search (onelegpose.py, 400 trials) stays up 20 steps (0.4 s) at best. Balance must be dynamic."
+ "note": "hand-set (the project team): left hip roll at its +0.384 limit minus 0.01, right hip pitch -1.0, right knee +1.0. Measured: with this the COM is 22.3 mm lateral of the left sole centre, the sole edge is at 19.5 mm, so no static hold exists; the hold-only random search (onelegpose.py, 400 trials) stays up 20 steps (0.4 s) at best. Balance must be dynamic."
 }

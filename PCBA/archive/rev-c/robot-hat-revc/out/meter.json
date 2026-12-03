@@ -1,5 +1,5 @@
 {
- "board": "~/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/out/microduck_head_board_revc.kicad_pcb",
+ "board": "ce-designs/microduck/electronics/rev-c/robot-hat-revc/out/microduck_head_board_revc.kicad_pcb",
  "rows": [
   {
    "detail": "0 connections the netlist states and the copper does not make",

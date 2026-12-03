@@ -14,7 +14,7 @@ Metrics per servo, one 15-byte read from address 56 (Feetech STS table, checked 
 56 position, 58 speed, 60 load, 62 voltage (0.1 V), 63 temperature (C), 65 status, 66 moving,
 69 current (raw units, scale not yet confirmed for HD-1910).
 Limits: any servo >= 55 C, or the lowest voltage < 5.5 V on two reads in a row -> wave stops,
-torque off. Signed: huebot-team, 2026-10-02.
+torque off.
 """
 import argparse, json, os, sys, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -30,12 +30,12 @@ ap.add_argument("--port", type=int, default=8937)
 ap.add_argument("--wave", action="store_true", help="start the wave at once")
 args = ap.parse_args()
 IDS = [int(x) for x in args.ids.split(",")]
-LO, HI = 1024, 3072              # Leif 09:2x: 1024 counts looked like 45 deg, so 90 deg = 2048 counts here (~8192/rev; scale from eye, not measured)
+LO, HI = 1024, 3072              # the operator 09:2x: 1024 counts looked like 45 deg, so 90 deg = 2048 counts here (~8192/rev; scale from eye, not measured)
 DEG_PER_COUNT = 90 / 2048
 PERIOD = 3.0                     # one full out-and-back per servo
 SPEED, ACC = 2400, 60            # steps/s, x100 steps/s^2: ~1.1 s per 90 deg glide
 TEMP_MAX, V_MIN = 55, 5.5
-TEMP_RESUME = 45                 # Leif "constantly moving": a hot stop rests limp and resumes here
+TEMP_RESUME = 45                 # Request.: a hot stop rests limp and resumes here
 
 lock = threading.Lock()
 state = {"ids": IDS, "servos": {}, "wave": False, "why": "", "started": None, "moves": 0, "hist": []}

@@ -1,7 +1,7 @@
 # Microduck controller: the two boards and their parts (rev C)
 
-2026-09-24 · huebot-team · compiled for Leif from `TWO-BOARDS-REV-C.md` (the design
-decision, huebot-team, same day), `robot-hat-revb/out/fab/microduck_head_board_revb-bom.csv`
+2026-09-24 · the project team · compiled for the operator from `TWO-BOARDS-REV-C.md` (the design
+decision, the project team, same day), `robot-hat-revb/out/fab/microduck_head_board_revb-bom.csv`
 (the last drawn head board) and `imu-to-dxl/board.py` (the trunk board's starting point).
 
 **Status: nothing here can be ordered yet.** Rev B was drawn and fails its checks
@@ -38,7 +38,7 @@ its power from the bus.
 | C | 100 µF 25 V polymer (1), 10 µF 25 V (1), 10 µF 10 V (1), 1 µF × 4, 100 nF × 11 | decoupling | 1 µF C52923 · 100 nF C307331 | kept, re-count after the audio swap |
 | R | 10k × 5 (C25744), 20k (C25765), 2.2k, 12 Ω × 2, 0 Ω × 3 (C17168) | pull-ups, bus series, straps | as listed | kept, re-count |
 | J1 | 2 × 20 socket, 2.54 mm | onto the Radxa header | open (height open) | kept |
-| J3 | TE 292133-3, 3-pin | servo bus in from the neck (and head servos) | open | kept; plug must match the HD-1910 (`docs/CHECK-SERVO-PLUG-LEIF-2026-09-23.md`) |
+| J3 | TE 292133-3, 3-pin | servo bus in from the neck (and head servos) | open | kept; plug must match the HD-1910 (`docs/CHECK-SERVO-PLUG-OPERATOR-2026-09-23.md`) |
 | J4 | TE 292133-3, 3-pin | bench port | open | kept |
 | J5 | JST BM04B-SRSS-TB | ToF sensor cable | C160390 | kept |
 | — | speaker pads / 2-pin | speaker | open | replaces rev B's J6 audio header |

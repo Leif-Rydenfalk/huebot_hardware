@@ -1,7 +1,7 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
 """leg_compare.py — our leg renders beside the real product photo, same posture.
 
-Leif's rule: a render of ours sits next to the real thing wherever a photo of the
+the operator's rule: a render of ours sits next to the real thing wherever a photo of the
 same motion exists. Two exist for the legs:
   images/store/store_microduck-cream-standing-profile-left.jpg  (standing, full leg chain)
   images/store/store_microduck-cream-sitting-three-quarter_1.png (sitting)

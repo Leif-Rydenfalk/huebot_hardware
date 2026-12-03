@@ -4,7 +4,7 @@
 transient. Run it yourself:
 
 ```bash
-export CE_TRIAD_ROOT="~/dev/ce-workshop/ce-designs/microduck:~/dev/ce-workshop"
+export CE_TRIAD_ROOT="ce-designs/microduck:ce-workshop"
 ce-pcb/bin/netres electronics/robot-hat-revb/out/microduck_head_board_revb.kicad_pcb \
     --net SERVO_V --pair J3.2:J4.2 --current 2.0 --temp 20,60
 ce-spice/bin/spice run electronics/robot-hat-revb/sim/spice-servo-power.py

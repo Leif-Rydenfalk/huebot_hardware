@@ -27,8 +27,6 @@ a limb held against its own end stop is a heater.
 the band, sweeps both ways, and only if BOTH ends answered STOP does it drive to the midpoint,
 recentre there so the midpoint reads 2048, and set the band from the two real stops. On any refusal
 it says that it left the band open.
-
-Signed: huebot-team.
 """
 import argparse
 import json
@@ -36,10 +34,10 @@ import os
 import sys
 import time
 
-sys.path.insert(0, "~/dev/servo-bus-control/tools")
+sys.path.insert(0, "servo-bus-control/tools")
 import fte  # noqa: E402
 
-fte.DAEMON = "http://192.168.1.115:8938"
+fte.DAEMON = "http://192.0.2.10:8938"
 
 REG_MIN, REG_MAX = 9, 11
 REG_TORQUE_ENABLE = 40
@@ -117,7 +115,7 @@ def jog(bus, a):
     goal = max(lo, min(hi, pos0 + a.jog))
     before = os.path.join(a.frames, "j%d-before.jpg" % a.sid)
     after = os.path.join(a.frames, "j%d-after.jpg" % a.sid)
-    cam = os.path.expanduser("~/dev/servo-bus-control/tools/mac_cam.sh")
+    cam = os.path.expanduser("servo-bus-control/tools/mac_cam.sh")
     subprocess.run([cam, before], capture_output=True, timeout=90)
     print(json.dumps({"what": "jogging", "sid": a.sid, "band": [lo, hi], "from": pos0, "to": goal,
                       "asked": a.jog, "cap": a.cap,
@@ -244,7 +242,7 @@ def _hunt(bus, a):
 def post(path, body, timeout=40):
     """One POST to the servo daemon, with the Mac's proxy explicitly out of the way.
 
-    192.168.1.115 is not in NO_PROXY on this machine, so urllib sends daemon calls to the local
+    192.0.2.10 is not in NO_PROXY on this machine, so urllib sends daemon calls to the local
     proxy, which answers an empty-bodied 503 that looks exactly like the board being down.
     """
     import urllib.request
@@ -324,7 +322,7 @@ def home(bus, a):
 
     if a.recentre:
         import argparse as _ap
-        drive = fte.Bus(a.drive_cap, "huebot-team find_stop home-drive")
+        drive = fte.Bus(a.drive_cap, "the project team find_stop home-drive")
         b = dict(vars(a)); b["cap"] = a.drive_cap
         b["jog"] = mid - pos16(rd(bus, a.sid, REG_PRESENT, 2))
         jog(drive, _ap.Namespace(**b))
@@ -389,7 +387,7 @@ def main():
         print("say --down or --up, not both and not neither")
         return 2
 
-    bus = fte.Bus(a.cap, "huebot-team find_stop")
+    bus = fte.Bus(a.cap, "the project team find_stop")
     if a.home:
         return home(bus, a)
     if a.jog is not None:

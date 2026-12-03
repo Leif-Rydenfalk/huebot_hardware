@@ -1,5 +1,5 @@
 """One servo at a time: torque on at its present position, +57 counts (5 deg) at 300 steps/s, back, torque off (read back).
-Proves each servo follows a goal before the policy runs. Signed: huebot-team."""
+Proves each servo follows a goal before the policy runs."""
 import sys, time, json; sys.path.insert(0,'sim'); sys.argv=['x']
 import unoq_leg_real as u
 tr=u.RouterTransport(); res={}

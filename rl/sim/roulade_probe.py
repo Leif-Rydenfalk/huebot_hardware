@@ -8,7 +8,7 @@ other side:
      it was trying to lift. Measured six for six in alivefinal: every roulade switch sat at
      4.5-5.0 V and every velstand switch at 6.6-6.7 V, same cap, same pack, minutes apart.
   2. the servo daemon's own V_MIN stop cut torque on every raw caller after two ticks under 5.5 V
-     (huebot-team). Roulade holds 4.5-5.0 V for about eleven seconds, so this
+     (the project team). Roulade holds 4.5-5.0 V for about eleven seconds, so this
      fired under every attempt and left no trace except servos going quiet.
 
 So whether roulade can lift this robot has never been tested. This runs it bounded and measures the
@@ -27,8 +27,6 @@ passes --no-sag-slow to huey_alive_board, which removes the SLOWING and nothing 
 
 Exit 0 when all three attempts ran and were measured, 1 when an attempt could not be run, 2 when
 something could not be measured. A refusal to measure is never reported as a result.
-
-Signed: huebot-team.
 """
 import argparse
 import json
@@ -38,17 +36,17 @@ import sys
 import time
 import urllib.request
 
-BOARD = "192.168.1.115"
+BOARD = "192.0.2.10"
 DAEMON = "http://%s:8938" % BOARD
 LEG = "/home/arduino/microduck-leg"
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), "out", "huey-alive")
 
-# Direct, never through this Mac's HTTP proxy: 192.168.1.115 is not in NO_PROXY, and the proxy
+# Direct, never through this Mac's HTTP proxy: 192.0.2.10 is not in NO_PROXY, and the proxy
 # answers a LAN address with an empty-bodied 503 that reads exactly like a dead daemon.
 _OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 
-sys.path.insert(0, "~/dev/servo-bus-control/tools")
+sys.path.insert(0, "servo-bus-control/tools")
 import fte  # noqa: E402
 
 # fte defaults to loopback, which is right when it runs ON the board and silently wrong from here:
@@ -88,7 +86,7 @@ def torque_on():
     tool and fte refuses motion writes at cap 0 by name.
     """
     try:
-        bus = fte.Bus(0, "huebot-team roulade_probe")
+        bus = fte.Bus(0, "the project team roulade_probe")
     except Exception as e:                            # noqa: BLE001
         return None, "could not open the raw door: %r" % e
     on, unread = [], []

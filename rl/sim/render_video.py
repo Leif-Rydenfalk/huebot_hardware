@@ -74,7 +74,7 @@ class MeshviewFrames:
 
     def __init__(self, model, size):
         sys.path.insert(0, os.path.join(os.path.dirname(common.ROOT), "..", "ce-cad"))
-        sys.path.insert(0, "~/dev/ce-workshop/ce-cad")
+        sys.path.insert(0, "ce-cad")
         from cecad import meshview
         import mujoco
         self.mv, self.mujoco, self.model, self.size = meshview, mujoco, model, size

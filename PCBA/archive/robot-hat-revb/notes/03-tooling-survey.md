@@ -4,9 +4,7 @@ Read-only survey, 2026-09-17. Nothing outside this folder was changed.
 
 Scope: how rev A places and routes, what placement / routing / DRC / plotting /
 render / measurement already exists in `ce-pcb` and `ce-cad`, and a written spec
-for the three tools the owner asked for. The owner's verdict on rev A, verbatim:
-"This is a shitty pcb connection layout clean it up and make it better create
-your own tooling".
+for three tools. The rev A review asked for a cleaner connection layout and our own tooling.
 
 ---
 
@@ -545,7 +543,7 @@ person.
 
 - `ce-designs/microduck/electronics/robot-hat/board.py` (897 lines)
 - `ce-designs/microduck/electronics/robot-hat/README.md`, `out/fab/README.txt`
-- `ce-designs/microduck/docs/HANS-SAYS.md`
+- `ce-designs/microduck/docs/BOARD-NOTES.md`
 - `ce-designs/microduck/electronics/netlist.py` (function list)
 - `ce-pcb/CLAUDE.md`, `ce-pcb/README.md`
 - `ce-pcb/cepcb/place.py`, `publish.py`, `route.py`, `mlcheck.py`, `board.py`

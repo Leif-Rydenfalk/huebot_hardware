@@ -1,4 +1,4 @@
-// microduck-bus-servo -- MCU half. Signed: huebot-team, 2026-10-02.
+// microduck-bus-servo -- MCU half.
 // Raw packet pass-through to the HD-1910 TTL bus on D0/D1 (Serial1) via the URT-2.
 // The sketch knows no servo protocol: the Mac builds packets (bus.py) and reads replies,
 // so the register map lives in one place and is checked against real replies.

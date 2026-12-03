@@ -5,8 +5,7 @@
     $PY sim/unoq_policy_timing.py          # first: writes out/sim/unoq/timing.json (the latency used here)
     $PY sim/unoq_friction_sweep.py         # -> out/sim/unoq/sweep.json + <case>_traj.npz
 
-Goal microduck-assembly-10031525-84 (Leif 2026-10-03 15:25: "simulate with a little extra friction because
-we have paint"). Written by huebot-team.
+
 
 Robot: sim/microduck_hd1910.xml (Microduck V1: our meshes, HD-1910 servo mass, Pollen's open-duck-mini /
 microduck collision geoms and BAM-identified XL330 actuator class, which BEST_alpha_walking was trained on).
@@ -185,7 +184,7 @@ def main():
         print("%-16s falls %d/%d  v %.3f+-%.3f  |drift| %.1f (max %.1f) deg  track %.2f deg" % (
             a["name"], a["falls"], SEEDS, a["forward_speed_m_s"][0], a["forward_speed_m_s"][1],
             a["abs_heading_drift_deg"][0], a["abs_heading_drift_deg"][1], a["tracking_rms_deg"][0]), flush=True)
-    out = {"written_by": "huebot-team", "goal": "microduck-assembly-10031525-84",
+    out = {"written_by": "the project team", "goal": "microduck-assembly-10031525-84",
            "robot": os.path.relpath(ROBOT, common.ROOT), "policy": "sim/policies/BEST_alpha_walking.onnx",
            "label": "MEASURED in simulation (MuJoCo %s); latencies come from timing.json (ESTIMATE)" % __import__("mujoco").__version__,
            "fall_rule": "trunk z < %.2f m or |roll|,|pitch| > %.0f deg" % (FALL_Z, FALL_TILT_DEG),

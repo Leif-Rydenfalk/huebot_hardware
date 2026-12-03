@@ -1,5 +1,5 @@
-# Huey servo-bus stats on the UNO Q LED matrix + LED3 (Leif 2026-10-03 19:07/22:21; 2026-10-04 17:56 "we need the old one").
-# Read-only on the bus: reads servo-bus-control's GET :8938/api/bus, calls only mx_draw/set_led3_color. huebot-team
+# Huey servo-bus stats on the UNO Q LED matrix + LED3 (the operator 2026-10-03 19:07/22:21; 2026-10-04 17:56 "we need the old one").
+# Read-only on the bus: reads servo-bus-control's GET :8938/api/bus, calls only mx_draw/set_led3_color. the project team
 # Install: cp to ~/.config/systemd/user/, systemctl --user enable --now microduck-matrix.service
 [Unit]
 Description=Huey servo bus stats on the LED matrix (unoq_matrix_bus.py)

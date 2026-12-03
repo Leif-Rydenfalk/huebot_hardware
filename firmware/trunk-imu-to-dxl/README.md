@@ -1,6 +1,6 @@
 # Trunk IMU firmware provenance and offline evidence
 
-Programme `w_50edb2f8fea4` / run `r_6744239d9a`, 2026-09-19. This bounded firmware investigation consumed the programme's activity-map context and preserves the released acquisition/decoder at commit `0358f755` unchanged. No hardware was opened or operated and nothing was flashed.
+This bounded firmware investigation (2026-09-19) preserves the released acquisition/decoder at commit `0358f755` unchanged. No hardware was opened or operated and nothing was flashed.
 
 **A community replacement compiles, but neither sensor freshness nor compatibility with the preserved local PCB is established.** The original Pollen firmware remains unidentified. The diagnostic offsets below belong only to this replacement and must not be added to the Pollen decoder as if they were an official contract.
 
@@ -8,9 +8,9 @@ Programme `w_50edb2f8fea4` / run `r_6744239d9a`, 2026-09-19. This bounded firmwa
 
 The source is `ScrapMeta/microduck-diy`, pinned at `14ebc239f8f4fae2e287a554e4b6f60afa1359e2`. Its [protocol documentation](scrapmeta/imu_to_dxl/docs/protocol.md) explicitly identifies the diagnostic layout as its own extension. Downloaded sources are unchanged, with [license](scrapmeta/imu_to_dxl/LICENSE), [URL/hash manifest](sources/scrapmeta-manifest.json), [verified integrity](sources/integrity.json), [receipt](sources/receipt.json), and [untruncated repository tree](sources/scrapmeta-tree.json).
 
-Global ce-ref discovery ran first: [search](sources/global-search.json), [repositories](sources/global-repositories.json), [resolution](sources/global-resolve.json). These retain source timestamps and partial / CANNOT DETERMINE coverage; an unreachable source is not proof of absence. Source node: `0e95015b2d034b3c973e1fe22e2e811067c409daa24e01ac8d9eadb1543ed493`. Subsequent [GitHub code search](sources/code-search.json) was capped at 60 hits and is not exhaustive.
+A global repository search ran first: [search](sources/global-search.json), [repositories](sources/global-repositories.json), [resolution](sources/global-resolve.json). These retain source timestamps and partial / CANNOT DETERMINE coverage; an unreachable source is not proof of absence. Subsequent [GitHub code search](sources/code-search.json) was capped at 60 hits and is not exhaustive.
 
-Portable owning identity: `ce-ref://repo/83deadf00a134ab8a49b5ae1eacaf64b45450a8b720dd049cf00e54bb81f59b4/research/trunk-imu-firmware-2026-09-19/README.md`. The replica discovery included `ce-ref://repo/30903bd654f97f125c6e99bef11afed96c6a12a2e4113231af4d2d0ee9f20190/README.en.md`. Neither that replica nor the local reconstructed board establishes the fabricated Pollen unit's identity. See the earlier [identity audit](../imu-contact-identity-2026-09-08/AUDIT.md).
+Neither a replica copy nor the local reconstructed board establishes the fabricated Pollen unit's identity. See the earlier [identity audit](../imu-contact-identity-2026-09-08/AUDIT.md).
 
 ## Measured results
 
@@ -41,3 +41,5 @@ Initialization may write configuration-failure bit 2 (`0x05`), but ordinary poll
 Run `sh reproduce.sh` from this directory with a C compiler, GNU make, Python 3 and `arm-none-eabi-gcc` installed. It builds host tests and ARM output in a temporary directory, executes the synthetic probe, and reads the PCB without opening hardware. The individual commands have passed; the wrapper has not separately been rerun. Then run `python report.py` with Matplotlib installed to assert the trace and regenerate the report. The archived size values describe the observed build; byte-for-byte reproducibility across toolchains or build paths is not claimed.
 
 The next evidence needed is the original firmware/control-table contract or an independently qualified replacement with a true acquisition counter and the correct hardware pin map. No successor decoder, freshness gate, or flash-ready release is justified by these results.
+
+The build user's home directory inside `build/imu_to_dxl.elf` debug paths was replaced with a placeholder of the same length (2026-12-03); the hash in `report.json` matches the edited file. The code sections and `imu_to_dxl.bin` are unchanged.

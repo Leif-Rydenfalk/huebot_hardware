@@ -20,7 +20,7 @@ starved and fat. Every servo individually spans about 4.4 to 6.2 V. There is one
 swinging.
 
 So this tool reports the swing, and REFUSES to name a spatial cause. Signed off that way after
-huebot-team caught the claim a second time.
+the project team caught the claim a second time.
 
 THE THREE QUESTIONS, and what each answer means:
 
@@ -37,7 +37,7 @@ THE THREE QUESTIONS, and what each answer means:
 It refuses rather than guesses. A file with too few usable ticks is CANNOT DETERMINE and says how
 many it found; a missing volt_max means SWING is not computed rather than assumed to be zero.
 
-Exit 0 if every file was scored, 2 if any was CANNOT DETERMINE. Signed huebot-team.
+Exit 0 if every file was scored, 2 if any was CANNOT DETERMINE. Signed the project team.
 """
 import argparse
 import json
@@ -262,7 +262,7 @@ def analyse(path):
                  "any servo see a dip in this read window', the median answers 'what was the rail "
                  "typically'. Which one should scale the command is a design decision, not a "
                  "measurement. NOT a licence to loosen the guard -- and on Huey it is SETTLED: "
-                 "huebot-team decided 2026-10-05 to keep volt_min, because the "
+                 "the project team decided 2026-10-05 to keep volt_min, because the "
                  "`--no-sag-slow` run already removed the throttle entirely (scale 1.0, the "
                  "stronger version of this change) and produced the same rate of body rotation, "
                  "24.2 deg in 8 s. Going from 0.35 to 0.58 cannot beat a 1.0 that did not help. "
@@ -301,7 +301,7 @@ def is_dry(ticks):
     """A rail that barely moves across a long run is not a steady supply, it is no supply being
     read. Measured 2026-10-05: scoring these as real manufactured a 7.4 V -> 5.9 V 'monotonic
     pack decline' out of dry runs interleaved with live ones, and that wrong series nearly went
-    to Leif as a reason to charge the pack."""
+    to the operator as a reason to charge the pack."""
     if len(ticks) < MIN_TICKS:
         return False, ""
     vals = {t["lo"] for t in ticks}
@@ -427,7 +427,7 @@ def render_history(rows):
 
 # ------------------------------------------------------- when does the lift stop
 #
-# huebot-team noticed 27.9 deg of body rotation over 20 s against 30.0 over
+# the project team noticed 27.9 deg of body rotation over 20 s against 30.0 over
 # 8 s, and read it as: whatever Huey does, he does in the first seconds and then holds. If that
 # is right the lift is not ENERGY-limited over time, it is limited at the instant of peak demand,
 # and those are different failures with different fixes. This measures it instead of agreeing
@@ -619,7 +619,7 @@ def render_profile(r):
 
 # ----------------------------------------------------------------- the buzz
 #
-# Asked by huebot-team after the vibration turned up: is the shaking in the
+# Asked by the project team after the vibration turned up: is the shaking in the
 # GOALS we send (policy chatter, which a low-pass on the action would fix) or only in the
 # POSITIONS that come back (the servos oscillating around a steady goal, which is a gain or
 # deadband problem in the servo and must not be papered over in software)?

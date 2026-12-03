@@ -170,7 +170,7 @@ Width needed on 1 oz outer copper for that demand: 13.5 A needs 10.88 mm at dT 1
 |---|---|---|---|
 | VBAT | 0.8 mm, 26.6 mm F.Cu + 11.5 mm B.Cu, through **one** 0.3 mm via at (30.55, 10.18) | pack to buck and pack to servo link | FAIL for servos: 2.03 A track against 13.5 A rated. The via has 64 % of the track's copper |
 | SERVO_V | 0.8 mm; not connected (D3) | all 15 servos | FAIL, 2.03 A against 13.5 A; and open |
-| R1 link | one 1206 0 Ω part | all 15 servos | CANNOT DETERMINE: no file in this repo states a current rating for it. HANS-SAYS.md already asks rev B to keep servo supply off it |
+| R1 link | one 1206 0 Ω part | all 15 servos | CANNOT DETERMINE: no file in this repo states a current rating for it. BOARD-NOTES.md already asks rev B to keep servo supply off it |
 | V5_HAT | 0.8 mm, 53.6 mm B.Cu | Radxa + HAT 5 V | CANNOT DETERMINE: the Radxa's draw is unrecorded. The track (2.03 A) is below the module's own 3.4 A rating (`board.py:26-29`) |
 | servo return, J3.1 | 0.15 mm F.Cu, about 7.6 mm (section F) | all 15 servos' return current | FAIL: 0.60 A against 13.5 A rated |
 

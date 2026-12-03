@@ -27,7 +27,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(REPO, "out", "stress")
 os.makedirs(OUT, exist_ok=True)
 os.environ.setdefault("CE_TRIAD_ROOT",
-                      REPO + os.pathsep + os.path.expanduser("~/dev/ce-workshop"))
+                      REPO + os.pathsep + os.path.expanduser("ce-workshop"))
 
 # part -> (fixed connector, loaded connector, what it carries)
 PARTS = {
