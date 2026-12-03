@@ -1,0 +1,592 @@
+{
+  "$cespice": 1,
+  "kind": "verdict",
+  "record": {
+    "source": "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/sim/spice-servo-power.py",
+    "source_sha256": "a4615e1911b007db806dd74ab474eef2cbc0148c058d597de0593768fe183530",
+    "source_mtime_utc": "2026-09-18T03:30:13Z",
+    "source_bytes": 26436,
+    "example": "sim",
+    "verdict": "FAIL",
+    "exit": 1,
+    "why": "cont-emf66-rint20: i_hat_feed_A = 2.82746 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.10964 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); cont-emf66-rint30: v_servo_V = 5.87451 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 2.90811 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.16589 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); cont-emf66-rint50: v_servo_V = 5.5355 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 3.0876 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.29105 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); cont-emf66-rint120: v_servo_V = 4.25057 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 4.03662 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.95283 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); cont-emf66-rint250: v_servo_V = -0.305824 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 12.7778 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 12.0483 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); cont-emf74-rint120: v_servo_V = 5.14334 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 3.32547 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.45692 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); cont-emf82-rint120: i_hat_feed_A = 2.84399 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.12117 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); cont-emf66-hot60: v_servo_V = 4.22828 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 4.05035 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.9624 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); stall-emf66-rint50: i_hat_feed_A = 3.33107 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 7.14019 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); stall-emf66-rint120: v_servo_V = 3.91268 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_head_V = 3.94768 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)); i_hat_feed_A = 4.37139 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 6.76174 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); stall-emf66-rint250: v_servo_V = 1.01535 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_head_V = 1.02443 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)); i_hat_feed_A = 17.0901 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 12.8811 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); stall-emf74-rint120: v_servo_V = 4.48237 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_head_V = 4.52247 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)); i_hat_feed_A = 3.79001 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 6.897 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); stall-emf66-hot60: v_servo_V = 3.90078 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_head_V = 3.9362 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)); i_hat_feed_A = 4.37381 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 6.75252 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); headstall-emf66-rint120: v_servo_V = 4.06926 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_head_V = 4.10567 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)); i_hat_feed_A = 4.19412 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 6.78673 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current); step-bulk470: v_servo_min_V = 3.91273 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_servo_pre_V = 4.25057 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); step-bulk1000: v_servo_min_V = 3.91273 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_servo_pre_V = 4.25057 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); step-nobulk: v_servo_min_V = 3.91273 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_servo_pre_V = 4.25057 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+    "generated": "2026-09-18T11:30:34+08:00",
+    "ngspice": "ngspice-47  (ngspice-47 : Circuit level simulation program)",
+    "scenarios": [
+      {
+        "circuit": "cont-emf66-rint20",
+        "verdict": "FAIL",
+        "why": "i_hat_feed_A = 2.82746 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.10964 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 6.041051832457379,
+            "verdict": "PASS",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 2.827460893559331,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 5.109644112026989,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf66-rint30",
+        "verdict": "FAIL",
+        "why": "v_servo_V = 5.87451 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 2.90811 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.16589 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 5.874514773333775,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 2.9081142727817917,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 5.165885976739138,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf66-rint50",
+        "verdict": "FAIL",
+        "why": "v_servo_V = 5.5355 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 3.0876 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.29105 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 5.535502520024591,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 3.0876001474482027,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 5.2910465140662435,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf66-rint120",
+        "verdict": "FAIL",
+        "why": "v_servo_V = 4.25057 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 4.03662 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.95283 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 4.250570440775191,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 4.0366213957892025,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 5.952825662971205,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf66-rint250",
+        "verdict": "FAIL",
+        "why": "v_servo_V = -0.305824 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 12.7778 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 12.0483 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": -0.30582379890237926,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 12.777766269766895,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 12.048271286837142,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf74-rint120",
+        "verdict": "FAIL",
+        "why": "v_servo_V = 5.14334 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 3.32547 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.45692 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 5.143340817822618,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 3.3254662260301293,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 5.456917205910591,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf82-rint120",
+        "verdict": "FAIL",
+        "why": "i_hat_feed_A = 2.84399 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.12117 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 6.00614995280127,
+            "verdict": "PASS",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 2.843986658202542,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 5.121167991476164,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf66-hot60",
+        "verdict": "FAIL",
+        "why": "v_servo_V = 4.22828 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); i_hat_feed_A = 4.05035 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 5.9624 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 4.228276273117884,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 4.050351597097657,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 5.962400117657346,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "stall-emf66-rint50",
+        "verdict": "FAIL",
+        "why": "i_hat_feed_A = 3.33107 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 7.14019 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 5.075802486585765,
+            "verdict": "PASS",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all"
+          },
+          {
+            "name": "v_head_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 5.121214731146292,
+            "verdict": "PASS",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 3.3310694028539984,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 7.140190475217797,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "stall-emf66-rint120",
+        "verdict": "FAIL",
+        "why": "v_servo_V = 3.91268 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_head_V = 3.94768 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)); i_hat_feed_A = 4.37139 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 6.76174 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 3.9126776001544195,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all"
+          },
+          {
+            "name": "v_head_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 3.9476835864066993,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 4.371394880343932,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 6.761740132265621,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "stall-emf66-rint250",
+        "verdict": "FAIL",
+        "why": "v_servo_V = 1.01535 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_head_V = 1.02443 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)); i_hat_feed_A = 17.0901 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 12.8811 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 1.0153496926132617,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all"
+          },
+          {
+            "name": "v_head_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 1.0244338342198875,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 17.090145191440214,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 12.881085865282486,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "stall-emf74-rint120",
+        "verdict": "FAIL",
+        "why": "v_servo_V = 4.48237 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_head_V = 4.52247 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)); i_hat_feed_A = 3.79001 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 6.897 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 4.482365667197915,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all"
+          },
+          {
+            "name": "v_head_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 4.52246854480721,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 3.790005673953672,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 6.897000637469791,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "stall-emf66-hot60",
+        "verdict": "FAIL",
+        "why": "v_servo_V = 3.90078 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_head_V = 3.9362 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)); i_hat_feed_A = 4.37381 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 6.75252 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 3.9007838601655087,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all"
+          },
+          {
+            "name": "v_head_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 3.936197706286274,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 4.373809427942118,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 6.7525234465501125,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "headstall-emf66-rint120",
+        "verdict": "FAIL",
+        "why": "v_servo_V = 4.06926 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_head_V = 4.10567 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)); i_hat_feed_A = 4.19412 is not <= 2.6 (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk); i_hat_gnd_A = 6.78673 is not <= 2.6 (DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current)",
+        "asserts": [
+          {
+            "name": "v_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 4.069258509273688,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all"
+          },
+          {
+            "name": "v_head_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 4.105665395296443,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all (measured at the chain node)"
+          },
+          {
+            "name": "i_hat_feed_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 4.194123281248428,
+            "verdict": "FAIL",
+            "why": "notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max. Above the hold current the PTC heats and eventually latches, and the Radxa reboots mid-walk"
+          },
+          {
+            "name": "i_hat_gnd_A",
+            "op": "<=",
+            "expect": 2.6,
+            "actual": 6.786731470685516,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: 'During a 10 A head-string stall: current in the hat's feed GND wire under 2.6 A (F1 hold)'. F1 sits in the + leg only, so nothing on the board limits this current"
+          }
+        ]
+      },
+      {
+        "circuit": "step-bulk470",
+        "verdict": "FAIL",
+        "why": "v_servo_min_V = 3.91273 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_servo_pre_V = 4.25057 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "asserts": [
+          {
+            "name": "v_servo_min_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 3.912729251159907,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all"
+          },
+          {
+            "name": "v_servo_pre_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 4.250570440775166,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          }
+        ]
+      },
+      {
+        "circuit": "step-bulk1000",
+        "verdict": "FAIL",
+        "why": "v_servo_min_V = 3.91273 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_servo_pre_V = 4.25057 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "asserts": [
+          {
+            "name": "v_servo_min_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 3.9127292511606706,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all"
+          },
+          {
+            "name": "v_servo_pre_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 4.250570440775204,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          }
+        ]
+      },
+      {
+        "circuit": "step-nobulk",
+        "verdict": "FAIL",
+        "why": "v_servo_min_V = 3.91273 is not >= 4.8 (DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all); v_servo_pre_V = 4.25057 is not >= 6 (DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "asserts": [
+          {
+            "name": "v_servo_min_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 3.9127292511599037,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column. Below it the servo's own behaviour is not characterised at all"
+          },
+          {
+            "name": "v_servo_pre_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 4.250570440775191,
+            "verdict": "FAIL",
+            "why": "DESIGN.md 6.1: at 13.5 A with EMF 6.6 V every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          }
+        ]
+      },
+      {
+        "circuit": "plugin",
+        "verdict": "PASS",
+        "why": "2 assert(s) evaluated, all held; 2 measurement(s) read",
+        "asserts": [
+          {
+            "name": "v_j2_peak_V",
+            "op": "<=",
+            "expect": 16.0,
+            "actual": 9.742373098738552,
+            "verdict": "PASS",
+            "why": "F1 is a 1812L260/16 and 16 V is its rated voltage (notes/02-revb-requirements.md section 2, Littelfuse 1812L PolySwitch datasheet revised 01/10/23: 1812L260/16 hold 2.60 A at 20 C, 2.30 A at 40 C, trip 5.00 A, 16 V max). Above it the PTC is out of specification"
+          },
+          {
+            "name": "v_c1_peak_V",
+            "op": "<=",
+            "expect": 25.0,
+            "actual": 8.58418291995655,
+            "verdict": "PASS",
+            "why": "DESIGN.md R5 picks 25 V parts for C1 and C2"
+          }
+        ]
+      }
+    ]
+  }
+}

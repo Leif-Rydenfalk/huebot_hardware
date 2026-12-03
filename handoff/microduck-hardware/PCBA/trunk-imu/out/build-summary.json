@@ -1,0 +1,104 @@
+{
+ "bond": [
+  10,
+  []
+ ],
+ "drc": {
+  "$schema": "https://schemas.kicad.org/drc.v1.json",
+  "coordinate_units": "mm",
+  "date": "2026-10-04T23:32:50",
+  "ignored_checks": [
+   {
+    "description": "Footprint has no courtyard defined",
+    "key": "missing_courtyard"
+   },
+   {
+    "description": "Track endpoint not centered on via",
+    "key": "track_not_centered_on_via"
+   },
+   {
+    "description": "Tuning profile track geometries",
+    "key": "tuning_profile_track_geometries"
+   },
+   {
+    "description": "Footprint doesn't match symbol's footprint filters",
+    "key": "footprint_filters_mismatch"
+   },
+   {
+    "description": "Footprint component type doesn't match footprint pads",
+    "key": "footprint_type_mismatch"
+   }
+  ],
+  "included_severities": [
+   "error",
+   "warning",
+   "exclusion"
+  ],
+  "kicad_version": "10.0.6",
+  "schematic_parity": [],
+  "source": "trunk_imu.kicad_pcb",
+  "unconnected_items": [],
+  "violations": []
+ },
+ "drc_error": null,
+ "islands": [
+  [
+   [
+    [
+     9.6,
+     6.1
+    ]
+   ],
+   []
+  ],
+  [
+   [],
+   []
+  ]
+ ],
+ "layers": 2,
+ "name": "trunk_imu",
+ "nets": 5,
+ "open_joins": [],
+ "parts": 8,
+ "pruned": [
+  [
+   "IMU_INT1",
+   [
+    8.015,
+    5.65
+   ],
+   [
+    7.4025,
+    5.65
+   ],
+   "F.Cu"
+  ],
+  [
+   "SCL",
+   [
+    9.1775,
+    7.3125
+   ],
+   [
+    9.1775,
+    7.925
+   ],
+   "F.Cu"
+  ]
+ ],
+ "routed_rows": 3,
+ "seconds": 6.7,
+ "silk_refs_hidden": [],
+ "silk_refs_placed": [
+  "C1",
+  "C2",
+  "H1",
+  "H2",
+  "J1",
+  "TP1",
+  "TP2",
+  "U1"
+ ],
+ "stitch": 19
+}
