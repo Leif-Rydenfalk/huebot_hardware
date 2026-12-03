@@ -1,0 +1,67 @@
+EGL Error (0x3001): EGL_NOT_INITIALIZED: EGL is not initialized, or could not be initialized, for the specified EGL display connection.
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/card0: Permission denied
+
+
+Managed to successfully fallback to surfaceless EGL rendering!
+
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3001): EGL_NOT_INITIALIZED: EGL is not initialized, or could not be initialized, for the specified EGL display connection.
+
+Managed to successfully fallback to surfaceless EGL rendering!
+
+Blender 3.4.1
+/run/user/1000/gvfs/ non-existent directory
+Timer 'STL Import' took 1.2 ms
+Saved: '/home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/front.png'
+ Time: 00:01.02 (Saving: 00:00.13)
+
+wrote /home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/front.png
+Timer 'STL Import' took 0.8 ms
+Saved: '/home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/back.png'
+ Time: 00:00.61 (Saving: 00:00.08)
+
+wrote /home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/back.png
+Timer 'STL Import' took 0.8 ms
+Saved: '/home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/left.png'
+ Time: 00:00.92 (Saving: 00:00.07)
+
+wrote /home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/left.png
+Timer 'STL Import' took 0.8 ms
+Saved: '/home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/right.png'
+ Time: 00:00.81 (Saving: 00:00.07)
+
+wrote /home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/right.png
+Timer 'STL Import' took 0.9 ms
+Saved: '/home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/top.png'
+ Time: 00:01.01 (Saving: 00:00.09)
+
+wrote /home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/top.png
+Timer 'STL Import' took 0.9 ms
+Saved: '/home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/bottom.png'
+ Time: 00:00.77 (Saving: 00:00.08)
+
+wrote /home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/bottom.png
+Timer 'STL Import' took 0.8 ms
+Saved: '/home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/iso.png'
+ Time: 00:00.72 (Saving: 00:00.07)
+
+wrote /home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/iso.png
+Timer 'STL Import' took 0.8 ms
+Saved: '/home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/iso-under.png'
+ Time: 00:00.73 (Saving: 00:00.08)
+
+wrote /home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/iso-under.png
+Timer 'STL Import' took 0.8 ms
+Saved: '/home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/cut-x@-60.3.png'
+ Time: 00:00.71 (Saving: 00:00.07)
+
+wrote /home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/cut-x@-60.3.png
+Timer 'STL Import' took 0.9 ms
+Saved: '/home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/cut-z@3.8.png'
+ Time: 00:00.87 (Saving: 00:00.07)
+
+wrote /home/asdfghj/dev/microduck-ce/cad/charge-dock/iterations/v0.1.2/out/inspect-cover-cradle-plate/cut-z@3.8.png
+
+Blender quit
