@@ -1,0 +1,963 @@
+{
+  "$cespice": 1,
+  "kind": "verdict",
+  "record": {
+    "source": "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/power-revc.py",
+    "source_sha256": "d9c336472994e952b4e6aee52520e7beae548a6a08b17098cd21bbc8f1b84825",
+    "source_mtime_utc": "2026-09-24T22:14:38Z",
+    "source_bytes": 15062,
+    "example": "sim",
+    "verdict": "FAIL",
+    "exit": 1,
+    "why": "cont-emf66-rint30: v_head_servo_V = 5.86116 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-rint50: v_head_servo_V = 5.54354 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-rint120: v_head_servo_V = 4.37298 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-rint250: v_head_servo_V = 0.0681859 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); v_conv_in_V = -0.42457 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_neck_contact_A = 7.47996 is not <= 7 (JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against); i_f1_A = 10.4599 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient); p_fets_W = 2.68559 is not <= 2 (AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'); cont-emf74-rint120: v_head_servo_V = 5.23751 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-hot60: v_head_servo_V = 4.36785 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); stall-emf66-rint50: i_branch_a_A = 4.11316 is not <= 4 (te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact); stall-emf66-rint120: v_head_servo_V = 3.98436 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); stall-emf66-rint250: v_head_servo_V = 2.56163 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); v_conv_in_V = 2.3635 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_f1_A = 4.42795 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient); stall-emf74-rint120: v_head_servo_V = 4.53887 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); stall-emf66-hot60: v_head_servo_V = 3.98911 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); headstall-emf66-rint120: v_head_servo_V = 4.17397 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); headstall-emf66-rint250: v_head_servo_V = 1.87106 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); v_conv_in_V = 1.58486 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_f1_A = 6.06393 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient)",
+    "generated": "2026-09-25T06:24:30+08:00",
+    "ngspice": "ngspice-47  (ngspice-47 : Circuit level simulation program)",
+    "scenarios": [
+      {
+        "circuit": "cont-emf66-rint20",
+        "verdict": "PASS",
+        "why": "7 assert(s) evaluated, all held; 10 measurement(s) read",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 6.018060597995086,
+            "verdict": "PASS",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 5.95419311422183,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 3.1910748377322977,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 1.8821496754651035,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.7000000000000135,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.7999999999999794,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.4887820137604026,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf66-rint30",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 5.86116 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 5.861161263688488,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 5.794778777517702,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 3.216224861707647,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 1.9324497234157154,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.7000000000000135,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.7999999999999794,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.4965169133312007,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf66-rint50",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 5.54354 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 5.54353757447879,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 5.471628087489753,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 3.2714948698901636,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 2.042989739780722,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.7000000000000135,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.7999999999999794,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.5137285768184479,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf66-rint120",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 4.37298 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 4.372977466249042,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 4.273767539613169,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 3.5444992663585615,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 2.588998532717472,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.7000000000000135,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.7999999999999794,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.6030468023623927,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf66-rint250",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 0.0681859 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); v_conv_in_V = -0.42457 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_neck_contact_A = 7.47996 is not <= 7 (JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against); i_f1_A = 10.4599 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient); p_fets_W = 2.68559 is not <= 2 (AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held')",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 0.06818590151332753,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": -0.42457024970887525,
+            "verdict": "FAIL",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 7.479961512222016,
+            "verdict": "FAIL",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 10.459923024444056,
+            "verdict": "FAIL",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.6999999999999997,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.8000000000000016,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 2.6855915627674922,
+            "verdict": "FAIL",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf74-rint120",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 5.23751 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 5.237508874944688,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 5.159640174124306,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 3.3310870082036375,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 2.162174016407642,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.7000000000000135,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.7999999999999794,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.5326147514987115,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf82-rint120",
+        "verdict": "PASS",
+        "why": "7 assert(s) evaluated, all held; 10 measurement(s) read",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 6.082872579442486,
+            "verdict": "PASS",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 6.020006140018257,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 3.1810643942419983,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 1.8621287884845736,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.7000000000000135,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.7999999999999794,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.48572019265510596,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "cont-emf66-hot60",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 4.36785 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "actual": 4.367847496604164,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 4.268485717929499,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 3.5460177867464875,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 2.592035573493308,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.7000000000000135,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.7999999999999794,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.6035636229082806,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "stall-emf66-rint50",
+        "verdict": "FAIL",
+        "why": "i_branch_a_A = 4.11316 is not <= 4 (te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 5.072892440672241,
+            "verdict": "PASS",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 5.007694821367098,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 4.544404933317516,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 2.2252993374923244,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 4.113156032988563,
+            "verdict": "FAIL",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.750354496154017,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.9912775775021326,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "stall-emf66-rint120",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 3.98436 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 3.98436255151842,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 3.878695566142745,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 4.113869959721332,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 2.8369860952507073,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 3.2305642309696125,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.160189593222306,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.8123484501838842,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "stall-emf66-rint250",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 2.56163 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); v_conv_in_V = 2.3635 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_f1_A = 4.42795 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 2.56163117198128,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 2.3634960537870637,
+            "verdict": "FAIL",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 3.946889957382834,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 4.427949971337326,
+            "verdict": "FAIL",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.076998247558004,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.388831695870385,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.747741136113107,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "stall-emf74-rint120",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 4.53887 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 4.538865848272018,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 4.4556596870822025,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 4.3147319193499545,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 2.488479399484698,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 3.680161498608836,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.4608229406063664,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.8936117537211334,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "stall-emf66-hot60",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 3.98911 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 3.9891079468548507,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 3.8836538887313075,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 4.1153818275175444,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 2.8335894166043207,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 3.234411848810037,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.162762389620454,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.8129456441405889,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "headstall-emf66-rint120",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 4.17397 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 4.1739663157383085,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 4.076504186723492,
+            "verdict": "PASS",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 4.1773043034959025,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 2.7073251111568086,
+            "verdict": "PASS",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 3.384297012769988,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 2.2629864830654434,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.8375938197122602,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      },
+      {
+        "circuit": "headstall-emf66-rint250",
+        "verdict": "FAIL",
+        "why": "v_head_servo_V = 1.87106 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); v_conv_in_V = 1.58486 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_f1_A = 6.06393 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient)",
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "actual": 1.8710618641455687,
+            "verdict": "FAIL",
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "actual": 1.5848565724789003,
+            "verdict": "FAIL",
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "actual": 4.297718084022322,
+            "verdict": "PASS",
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "actual": 6.06393112325477,
+            "verdict": "FAIL",
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.5170771871491517,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "actual": 1.0144278576411203,
+            "verdict": "PASS",
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "actual": 0.886578275027164,
+            "verdict": "PASS",
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'"
+          }
+        ]
+      }
+    ]
+  }
+}

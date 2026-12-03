@@ -1,0 +1,61 @@
+$ /opt/homebrew/bin/ngspice -b -r headstall-emf66-rint120.raw headstall-emf66-rint120.cir
+exit 0  0.051 s
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * rev c head power path at one operating point, headstall
+
+binary raw file "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/out/power-revc/headstall-emf66-rint120.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 29  
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vcell                                      6.6
+vcellb                                     6.6
+vpack                                  4.51745
+vstar                                  4.43067
+vlegs                                  4.31151
+glegs                                 0.119165
+vnecka                                 4.43067
+vhead                                   4.3714
+ghead                                0.0592741
+gns                                          0
+vsw                                    4.27114
+j3v                                    4.26708
+j4v                                    4.26843
+va                                     4.23324
+vb                                      4.2458
+f1b                                    4.13578
+convin                                 4.13578
+vheada                                 4.17397
+vheadb                                 4.18652
+convd                                   4.0765
+econv_d#branch                               0
+ehead_b#branch                               0
+ehead_a#branch                               0
+vif1#branch                            2.70733
+vineckret#branch                       8.35461
+vineck#branch                          8.35461
+vipack#branch                          17.3546
+vcell#branch                          -17.3546
+
+
+No. of Data Rows : 208
+
+Total analysis time (seconds) = 0.009573
+
+Total elapsed time (seconds) = 0.030 
+
+Total DRAM available = 8192.000 MB.
+DRAM currently available = 1609.922 MB.
+Maximum ngspice program size =   10.016 MB.
+Current ngspice program size =   10.016 MB.
+
