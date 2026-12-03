@@ -1,0 +1,128 @@
+{
+  "tool": "printguard.deposit 0.1.0",
+  "subject": "crotch-v074.gcode.3mf",
+  "verdict": "FAIL",
+  "checks": [
+    {
+      "name": "air_extrusion",
+      "verdict": "FAIL",
+      "detail": "13 run(s) of plastic with nothing under it: longer than 5 mm, or a slicer bridge/overhang wall over 40 mm: it would print in mid air",
+      "evidence": {
+        "air_mm": 276.0,
+        "worst": [
+          {
+            "feature": "Inner wall",
+            "line": 9984,
+            "mm": 54.91,
+            "z": 1.2
+          },
+          {
+            "feature": "Inner wall",
+            "line": 10048,
+            "mm": 53.9,
+            "z": 1.2
+          },
+          {
+            "feature": "Inner wall",
+            "line": 10209,
+            "mm": 49.73,
+            "z": 1.2
+          },
+          {
+            "feature": "Inner wall",
+            "line": 10207,
+            "mm": 15.45,
+            "z": 1.2
+          },
+          {
+            "feature": "Inner wall",
+            "line": 10212,
+            "mm": 13.46,
+            "z": 1.2
+          },
+          {
+            "feature": "Inner wall",
+            "line": 10203,
+            "mm": 11.57,
+            "z": 1.2
+          },
+          {
+            "feature": "Inner wall",
+            "line": 10140,
+            "mm": 7.59,
+            "z": 1.2
+          },
+          {
+            "feature": "Inner wall",
+            "line": 10110,
+            "mm": 7.49,
+            "z": 1.2
+          },
+          {
+            "feature": "Inner wall",
+            "line": 9928,
+            "mm": 7.08,
+            "z": 1.2
+          },
+          {
+            "feature": "Inner wall",
+            "line": 9946,
+            "mm": 7.08,
+            "z": 1.2
+          }
+        ]
+      }
+    },
+    {
+      "name": "nozzle_crash",
+      "verdict": "PASS",
+      "detail": "no travel runs the nozzle through printed plastic (0.00 mm grazing, limit 1 mm)",
+      "evidence": {
+        "crash_mm": 0.0,
+        "worst": []
+      }
+    },
+    {
+      "name": "first_layer_hold",
+      "verdict": "PASS",
+      "detail": "5328 mm2 on the bed holds a part 42.8 mm tall (height / footprint side 0.6, limit 8)",
+      "evidence": {
+        "footprint_mm2": 5328.0,
+        "height_mm": 42.8,
+        "slenderness": 0.6
+      }
+    },
+    {
+      "name": "layer_cooling",
+      "verdict": "FAIL",
+      "detail": "the fastest layer (Z 42.80) takes 0.5 s; the slicer's minimum is 4 s",
+      "evidence": {
+        "at_z": 42.8,
+        "fastest_layer_s": 0.5,
+        "min_layer_time_s": 4.0
+      }
+    },
+    {
+      "name": "slice_agrees",
+      "verdict": "PASS",
+      "detail": "the moves extrude 13522 mm of filament; the slicer says 13533 mm (0.1% apart, limit 10%)",
+      "evidence": {
+        "extruded_mm": 13522.0,
+        "off_share": 0.001,
+        "stated_mm": 13532.52
+      }
+    }
+  ],
+  "meta": {
+    "deposit": {
+      "cell_mm": 0.5,
+      "extruded_path_m": 414.69,
+      "filament_mm3": 32525.0,
+      "first_layer_mm": 0.2,
+      "layer_height_mm": 0.2,
+      "layer_height_source": "slicer config layer_height",
+      "layers": 213,
+      "support_reach_mm": 0.37
+    }
+  }
+}

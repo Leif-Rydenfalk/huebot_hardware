@@ -1,0 +1,98 @@
+{
+  "tool": "printguard.deposit 0.1.0",
+  "subject": "job-0088.gcode.3mf",
+  "verdict": "FAIL",
+  "checks": [
+    {
+      "name": "air_extrusion",
+      "verdict": "FAIL",
+      "detail": "20 run(s) of plastic with nothing under it: longer than 5 mm, or a slicer bridge/overhang wall over 40 mm: it would print in mid air",
+      "evidence": {
+        "air_mm": 351.42,
+        "worst": [
+          {
+            "feature": "Support",
+            "line": 7956,
+            "mm": 10.81,
+            "z": 1.2
+          },
+          {
+            "feature": "Support",
+            "line": 12040,
+            "mm": 10.22,
+            "z": 1.8
+          },
+          {
+            "feature": "Support",
+            "line": 50402,
+            "mm": 10.1,
+            "z": 5.8
+          },
+          {
+            "feature": "Support",
+            "line": 36871,
+            "mm": 9.79,
+            "z": 4.2
+          },
+          {
+            "feature": "Support",
+            "line": 8983,
+            "mm": 8.8,
+            "z": 1.4
+          },
+          {
+            "feature": "Support",
+            "line": 41752,
+            "mm": 8.17,
+            "z": 4.8
+          },
+          {
+            "feature": "Support",
+            "line": 6582,
+            "mm": 7.87,
+            "z": 1.0
+          },
+          {
+            "feature": "Support",
+            "line": 35225,
+            "mm": 7.45,
+            "z": 4.0
+          },
+          {
+            "feature": "Support",
+            "line": 52409,
+            "mm": 7.35,
+            "z": 6.2
+          },
+          {
+            "feature": "Support",
+            "line": 28706,
+            "mm": 7.15,
+            "z": 3.4
+          }
+        ]
+      }
+    },
+    {
+      "name": "nozzle_crash",
+      "verdict": "PASS",
+      "detail": "no travel runs the nozzle through printed plastic (0.00 mm grazing, limit 1 mm)",
+      "evidence": {
+        "crash_mm": 0.0,
+        "worst": []
+      }
+    }
+  ],
+  "meta": {
+    "deposit": {
+      "cell_mm": 0.5,
+      "extruded_path_m": 377.0,
+      "filament_mm3": 29526.0,
+      "first_layer_mm": 0.2,
+      "layer_height_mm": 0.2,
+      "layer_height_source": "slicer config layer_height",
+      "layers": 213,
+      "support_reach_mm": 0.37
+    }
+  }
+}

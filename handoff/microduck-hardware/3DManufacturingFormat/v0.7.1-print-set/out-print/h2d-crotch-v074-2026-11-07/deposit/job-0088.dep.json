@@ -1,0 +1,72 @@
+{
+  "tool": "printguard.deposit 0.1.0",
+  "subject": "job-0088.gcode.3mf",
+  "verdict": "PASS",
+  "checks": [
+    {
+      "name": "air_extrusion",
+      "verdict": "PASS",
+      "detail": "every extrusion lands on the bed or earlier plastic (0.0 mm of short overhangs/bridges allowed)",
+      "evidence": {
+        "air_mm": 0.0,
+        "worst": []
+      }
+    },
+    {
+      "name": "nozzle_crash",
+      "verdict": "PASS",
+      "detail": "no travel runs the nozzle through printed plastic (0.00 mm grazing, limit 1 mm)",
+      "evidence": {
+        "crash_mm": 0.0,
+        "worst": []
+      }
+    },
+    {
+      "name": "first_layer_hold",
+      "verdict": "PASS",
+      "detail": "2785 mm2 on the bed holds a part 42.8 mm tall (height / footprint side 0.8, limit 8)",
+      "evidence": {
+        "footprint_mm2": 2785.0,
+        "height_mm": 42.8,
+        "slenderness": 0.8
+      }
+    },
+    {
+      "name": "layer_cooling",
+      "verdict": "PASS",
+      "detail": "1 layer(s) faster than 1.0 s (a quarter of the slicer's 4 s minimum; up to 3 small tail layers pass)",
+      "evidence": {
+        "fast_layers": [
+          [
+            42.8,
+            0.5
+          ]
+        ],
+        "floor_s": 1.0,
+        "min_layer_time_s": 4.0
+      }
+    },
+    {
+      "name": "slice_agrees",
+      "verdict": "PASS",
+      "detail": "the moves extrude 12275 mm of filament; the slicer says 12286 mm (0.1% apart, limit 10%)",
+      "evidence": {
+        "extruded_mm": 12275.0,
+        "off_share": 0.001,
+        "stated_mm": 12285.53
+      }
+    }
+  ],
+  "meta": {
+    "deposit": {
+      "cell_mm": 0.5,
+      "extruded_path_m": 377.0,
+      "filament_mm3": 29526.0,
+      "first_layer_mm": 0.2,
+      "layer_height_mm": 0.2,
+      "layer_height_source": "slicer config layer_height",
+      "layers": 213,
+      "support_reach_mm": 0.57
+    }
+  }
+}

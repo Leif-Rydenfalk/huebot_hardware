@@ -1,0 +1,287 @@
+{
+ "app_version": "0.1.1",
+ "bed_fit": {
+  "microduck-power-support.stl": {
+   "axis_aligned_fits": true,
+   "placed_mm": [
+    52.432,
+    52.432
+   ],
+   "placement_angle_deg": 45.0,
+   "proven_fit": true,
+   "reachable_mm": [
+    256.0,
+    256.0
+   ],
+   "reachable_source": "printable_area; this machine profile declares no per-extruder area, so the bed is all it says",
+   "reason": null,
+   "refuse": false,
+   "screen": "FITS, proven: the 18.4 x 55.8 mm bounding box places inside the 256.0 x 256.0 mm reachable area at 45.00 deg (52.4 x 52.4 mm placed) \u2014 and the part lies inside its own box. Source: printable_area; this machine profile declares no per-extruder area, so the bed is all it says"
+  }
+ },
+ "cache_key": "87b7cd83044e051e500b311e14284c67dec2b18036d1d45ecc471fd2efd32df6",
+ "cached": false,
+ "checked_iso": "2026-10-30T20:52:14+0100",
+ "command": [
+  "/home/asdfghj/opt/bambu/app/AppRun",
+  "--load-settings",
+  "/home/asdfghj/dev/ce-slice/state/work/1733a886d57d/machine.json;/home/asdfghj/dev/ce-slice/state/work/1733a886d57d/process.json",
+  "--load-filaments",
+  "/home/asdfghj/dev/ce-slice/state/work/1733a886d57d/filament.json",
+  "--slice",
+  "0",
+  "--outputdir",
+  "/home/asdfghj/dev/ce-slice/state/work/1733a886d57d/out",
+  "--export-3mf",
+  "plate.gcode.3mf",
+  "/home/asdfghj/dev/microduck-work/microduck/ce-assemblies/huey/iterations/v0.4.1-pollen-body/parts/microduck-power-support/microduck-power-support.stl"
+ ],
+ "command_shell": "/home/asdfghj/opt/bambu/app/AppRun --load-settings '/home/asdfghj/dev/ce-slice/state/work/1733a886d57d/machine.json;/home/asdfghj/dev/ce-slice/state/work/1733a886d57d/process.json' --load-filaments /home/asdfghj/dev/ce-slice/state/work/1733a886d57d/filament.json --slice 0 --outputdir /home/asdfghj/dev/ce-slice/state/work/1733a886d57d/out --export-3mf plate.gcode.3mf /home/asdfghj/dev/microduck-work/microduck/ce-assemblies/huey/iterations/v0.4.1-pollen-body/parts/microduck-power-support/microduck-power-support.stl",
+ "exit_code": 0,
+ "export_3mf": "/home/asdfghj/dev/microduck-ce/print-set/v0.7.1/3mf/power-support-as-printed-A1.gcode.3mf",
+ "filament_mm": 6876.6,
+ "gcode_path": "/home/asdfghj/dev/ce-slice/state/gcode/1733a886d57d/plate_1.gcode",
+ "grams": 20.8406,
+ "grams_approximate": {
+  "approximate": true,
+  "basis": "length x pi(d/2)^2 x density: 6876.6 mm of filament and diameter 1.75 mm from this run's own G-code header, density 1.26 g/cm3 from the flattened filament preset 'Bambu PLA Basic @BBL A1' (BambuStudio 02.08.02.61, sliced 2026-10-30T20:52:19+0100). NOT an independent witness \u2014 measured over 37 cached slices, this figure and the slicer's own total_used_g agree to within 0.0028%, because BambuStudio computes its grams the same way",
+  "dated": null,
+  "error_direction": "UNKNOWN",
+  "error_pct": 0.0028,
+  "exact_by": "weigh the finished print on a scale, or weigh the spool before and after",
+  "schema": 1,
+  "source": "derived",
+  "unit": "g",
+  "value": 20.8406,
+  "verdict": "APPROXIMATE",
+  "why": "length x pi(d/2)^2 x density: 6876.6 mm of filament and diameter 1.75 mm from this run's own G-code header, density 1.26 g/cm3 from the flattened filament preset 'Bambu PLA Basic @BBL A1' (BambuStudio 02.08.02.61, sliced 2026-10-30T20:52:19+0100). NOT an independent witness \u2014 measured over 37 cached slices, this figure and the slicer's own total_used_g agree to within 0.0028%, because BambuStudio computes its grams the same way"
+ },
+ "grams_derived_crosscheck": 20.8406,
+ "grams_source": "BambuStudio result.json plates[].filaments[].total_used_g; the figure beside it in `grams_approximate` is APPROXIMATE (approximate:true, with its basis) \u2014 length x pi(d/2)^2 x filament_density \u2014 and is NOT the returned number",
+ "id": "1733a886d57d",
+ "layer_mm": 0.2,
+ "material": "PLA",
+ "plate": {
+  "count": 1,
+  "feature_type_times": {
+   "Bridge": 86.7427978515625,
+   "Brim": 6.088260650634766,
+   "Custom": 366.7855529785156,
+   "Flush": 25.0,
+   "Gap infill": 237.60557556152344,
+   "Inner wall": 567.226318359375,
+   "Internal solid infill": 229.2108917236328,
+   "Outer wall": 723.318603515625,
+   "Overhang wall": 91.12682342529297,
+   "Sparse infill": 49.30729293823242,
+   "Support": 1015.870849609375,
+   "Support interface": 56.097389221191406,
+   "Top surface": 70.18559265136719,
+   "Travel": 1797.7081298828125,
+   "Undefined": 1781.1531982421875
+  },
+  "layers": 416.0,
+  "max_z_mm": 83.2,
+  "objects": [
+   {
+    "bbox": {
+     "depth": 55.79999923706055,
+     "height": 83.13020324707031,
+     "width": 18.350000381469727,
+     "x": 118.82498931884766,
+     "y": 100.0999984741211,
+     "z": 0.0
+    },
+    "name": "microduck-power-support.stl",
+    "triangles": 14442
+   }
+  ],
+  "per_filament_grams": [
+   {
+    "filament_id": "GFA00",
+    "grams": 20.8406,
+    "main_grams": 20.840608596801758
+   }
+  ]
+ },
+ "preset_used": {
+  "bed": {
+   "bed_mm": [
+    256.0,
+    256.0
+   ],
+   "height_mm": 256.0,
+   "reachable_mm": [
+    256.0,
+    256.0
+   ],
+   "reachable_source": "printable_area; this machine profile declares no per-extruder area, so the bed is all it says"
+  },
+  "bed_type": "Textured PEI Plate",
+  "bed_type_source": "textured_plate_temp=65 in the filament preset",
+  "brim": "preset default (auto_brim)",
+  "brim_source": "the process preset's own setting was left alone (the BBL presets state no brim_type, so the slicer's default auto_brim applies and a brim MAY be in these grams) \u2014 asked for by the caller",
+  "filament": "Bambu PLA Basic @BBL A1",
+  "filament_alternatives": [
+   "Bambu PLA Basic @BBL A1",
+   "Bambu PLA Glow @BBL A1",
+   "Bambu PLA Lite @BBL A1",
+   "Bambu PLA Pure @BBL A1",
+   "Bambu PLA Silk @BBL A1",
+   "Bambu PLA Wood @BBL A1",
+   "Bambu PLA Matte @BBL A1",
+   "Bambu PLA Metal @BBL A1",
+   "Bambu PLA Silk+ @BBL A1",
+   "Bambu PLA Tough @BBL A1",
+   "Bambu PLA Galaxy @BBL A1",
+   "Bambu PLA Marble @BBL A1",
+   "Bambu PLA Tough+ @BBL A1",
+   "Bambu PLA Dynamic @BBL A1",
+   "Bambu PLA Sparkle @BBL A1",
+   "Bambu PLA Translucent @BBL A1",
+   "Generic PLA @BBL A1",
+   "Generic PLA Silk @BBL A1",
+   "Generic PLA High Speed @BBL A1",
+   "eSUN PLA+ @BBL A1",
+   "Overture PLA @BBL A1",
+   "PolyLite PLA @BBL A1",
+   "PolyTerra PLA @BBL A1",
+   "Overture Matte PLA @BBL A1",
+   "Bambu Support W @BBL A1",
+   "Bambu Support For PLA @BBL A1"
+  ],
+  "filament_cost_currency": null,
+  "filament_cost_note": "the preset states a number and no currency; do not price from it without a cited source",
+  "filament_cost_per_kg": 19.99,
+  "filament_density_g_cm3": 1.26,
+  "filament_type": "PLA",
+  "geometry": {
+   "allow_rotations": false,
+   "arrange": null,
+   "orient": null,
+   "source": "as modelled \u2014 no --orient flag was passed, so the part sits exactly as the STL has it"
+  },
+  "machine": "Bambu Lab A1 0.4 nozzle",
+  "nozzle_mm": 0.4,
+  "printer_family": "Bambu Lab A1",
+  "printer_model_code": "N2S",
+  "process": "0.20mm Standard @BBL A1",
+  "process_alternatives": [
+   "0.08mm Extra Fine @BBL A1",
+   "0.08mm High Quality @BBL A1",
+   "0.12mm Fine @BBL A1",
+   "0.12mm High Quality @BBL A1",
+   "0.16mm High Quality @BBL A1",
+   "0.16mm Optimal @BBL A1",
+   "0.20mm Standard @BBL A1",
+   "0.20mm Strength @BBL A1",
+   "0.24mm Draft @BBL A1",
+   "0.28mm Extra Draft @BBL A1"
+  ],
+  "process_overrides": {
+   "curr_bed_type": "Textured PEI Plate",
+   "enable_support": "1"
+  }
+ },
+ "printer": "A1",
+ "process": null,
+ "provenance": {
+  "curr_bed_type": "Textured PEI Plate",
+  "filament_density": "1.26",
+  "filament_settings_id": "\"Bambu PLA Basic @BBL A1\"",
+  "filament_type": "PLA",
+  "nozzle_diameter": "0.4",
+  "print_settings_id": "0.20mm Standard @BBL A1",
+  "printer_settings_id": "Bambu Lab A1 0.4 nozzle",
+  "sparse_infill_density": "15%",
+  "wall_loops": "2"
+ },
+ "reason": null,
+ "result_json": {
+  "error_string": "Success.",
+  "export_time": 257,
+  "layer_height": 0.20000000298023224,
+  "plate_index": 0,
+  "prepare_time": 18,
+  "return_code": 0,
+  "sliced_plates": [
+   {
+    "feature_type_times": {
+     "Bridge": 86.7427978515625,
+     "Brim": 6.088260650634766,
+     "Custom": 366.7855529785156,
+     "Flush": 25.0,
+     "Gap infill": 237.60557556152344,
+     "Inner wall": 567.226318359375,
+     "Internal solid infill": 229.2108917236328,
+     "Outer wall": 723.318603515625,
+     "Overhang wall": 91.12682342529297,
+     "Sparse infill": 49.30729293823242,
+     "Support": 1015.870849609375,
+     "Support interface": 56.097389221191406,
+     "Top surface": 70.18559265136719,
+     "Travel": 1797.7081298828125,
+     "Undefined": 1781.1531982421875
+    },
+    "filament_change_times": 0,
+    "filaments": [
+     {
+      "filament_id": "GFA00",
+      "id": 1,
+      "main_used_g": 20.840608596801758,
+      "total_used_g": 20.840608596801758
+     }
+    ],
+    "generate_support_material_time": 1959,
+    "id": 1,
+    "infill_time": 333,
+    "layer_filament_change": 0,
+    "main_predication": 4905.45849609375,
+    "make_perimeters_time": 257,
+    "obj_cached_cnt": 0,
+    "objects": [
+     {
+      "bbox": {
+       "depth": 55.79999923706055,
+       "height": 83.13020324707031,
+       "width": 18.350000381469727,
+       "x": 118.82498931884766,
+       "y": 100.0999984741211,
+       "z": 0.0
+      },
+      "id": 5,
+      "name": "microduck-power-support.stl",
+      "triangle_count": 14442
+     }
+    ],
+    "sliced_time": 3890,
+    "sliced_time_with_cache": 1209,
+    "total_predication": 5305.68896484375,
+    "triangle_count": 14442,
+    "warning_message": ""
+   }
+  ],
+  "sparse_infill_density": 15.0,
+  "wall_loops": 2
+ },
+ "seconds": 5305.69,
+ "slicer_version": "02.08.02.61",
+ "stderr_tail": "[2026-10-30 20:52:15.140284] [0x00007fd3bbb2d5c0] [trace]   Initializing StaticPrintConfigs\n[2026-10-30 20:52:15.661867] [0x00007fd3b04c36c0] [error]   ZFiller: encounter idx from clip: 12\n[2026-10-30 20:52:15.661995] [0x00007fd3b04c36c0] [error]   ZFiller: encounter idx from clip: 13\n[2026-10-30 20:52:15.662068] [0x00007fd3b04c36c0] [error]   ZFiller: encounter idx from clip: 11\n[2026-10-30 20:52:15.662490] [0x00007fd3b04c36c0] [error]   ZFiller: encounter idx from clip: 25\n[2026-10-30 20:52:15.662517] [0x00007fd3b04c36c0] [error]   ZFiller: encounter idx from clip: 35\n[2026-10-30 20:52:15.662593] [0x00007fd3b04c36c0] [error]   ZFiller: encounter idx from clip: 26\n[2026-10-30 20:52:15.662614] [0x00007fd3b04c36c0] [error]   ZFiller: encounter idx from clip: 36\n[2026-10-30 20:52:19.073996] [0x00007fd3bbb2d5c0] [error]   error_code 65544, description: Wayland: Failed to connect to display\n\n[2026-10-30 20:52:19.074019] [0x00007fd3bbb2d5c0] [error]   glfwInit return error, code 65544",
+ "stl": [
+  "/home/asdfghj/dev/microduck-work/microduck/ce-assemblies/huey/iterations/v0.4.1-pollen-body/parts/microduck-power-support/microduck-power-support.stl"
+ ],
+ "stl_dims_mm": [
+  [
+   18.35,
+   55.8,
+   83.13
+  ]
+ ],
+ "stl_dims_unread": null,
+ "stl_sha256": [
+  "5acf9bb3eefd08da3c145d75c5ec59a708b3c64ddea15763796ca82d99cfa69d"
+ ],
+ "verdict": "PASS",
+ "volume_cm3_derived": 16.5402,
+ "wall_seconds": 4.591
+}

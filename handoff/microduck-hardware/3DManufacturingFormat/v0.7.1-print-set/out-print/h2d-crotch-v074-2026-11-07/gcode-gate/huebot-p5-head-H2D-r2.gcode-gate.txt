@@ -1,0 +1,19 @@
+printguard.gcode 0.2.0: huebot-p5-head-H2D-r2.gcode.3mf -> PASS
+  [PASS] parse: 944761 moves (274345 arcs) parsed
+  [PASS] units: millimetres
+  [PASS] archive_md5: Metadata/plate_1.gcode md5 matches its sidecar
+  [PASS] slicer_outside_flag: slicer's own outside-the-bed flag = false
+  [PASS] start_script: lines 1..1104 are the vendor's own start script, verbatim: template of Bambu Lab H2D 0.2 nozzle (+3 more presets), sha256 72ae17954111, BambuStudio 02.08.02.61 resources/profiles/BBL/machine (include then inherits); cold_extrusion, bounds and travel_envelope judge the moves after it
+  [PASS] cold_extrusion: every extruding move happens hot
+  [PASS] hotend_temp: hotend peak 220 C vs limit 240 (material table (PLA) via config)
+  [PASS] bed_temp: bed peak 65 C vs limit 70 (material table (PLA) via config)
+  [PASS] feedrate: peak feed 60000 <= 60000 mm/min (printer profile 'Bambu Lab H2D' (target given by config) machine_max_speed_x)
+  [PASS] volumetric_flow: peak 24.923 mm^3/s vs nozzle ceiling 25 (declared in file: filament_max_volumetric_speed)
+  [PASS] bounds: object extrusion inside X0..350 Y0..320 Z<=325 (printer profile 'Bambu Lab H2D' (target given by config)); extent {'x': [71.435, 278.572], 'y': [98.485, 221.517], 'z': [1.2, 59.4]}
+  [PASS] nozzle_reach: every extrusion within its nozzle's reach (printer profile 'Bambu Lab H2D' (target given by config)): nozzle 1 reach X0..325 Y0..320, its extent {'x': [71.435, 278.572], 'y': [98.485, 221.517], 'z': [1.2, 59.4]}
+  [PASS] travel_envelope: all moves within X0..350 Y-16..320 Z<=325; extent {'x': [0.0, 292.434], 'y': [-1.717, 295.0], 'z': [0.0, 129.7]}
+  [PASS] retraction: 130161 retraction(s) in the print, all <= 2.01 mm (declared in file: max of retraction_length / retract_length_toolchange); start script retracts up to 3 mm
+  [PASS] layer_ladder: 296 layers from slicer markers, Z 0.2..59.4, step 0.2; 2 object ladder(s) clean, 4 support-only layer(s), 2 thick raft base step(s) (raft_layers 3, nozzle 0.6)
+  [PASS] layer_count: header says 296, markers count 296
+  [PASS] machine_match: file sliced for 'Bambu Lab H2D' vs target 'Bambu Lab H2D'; nozzles file ["0.4", "0.6"] vs machine ["0.4", "0.6"]
+  [PASS] end_state: final setpoints: hotend {0: 0.0, 1: 0.0}, bed 0.0

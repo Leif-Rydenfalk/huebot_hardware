@@ -1,0 +1,281 @@
+{
+ "app_version": "0.1.1",
+ "bed_fit": {
+  "microduck-upper-leg-rigidity-plate-right.stl": {
+   "axis_aligned_fits": true,
+   "placed_mm": [
+    42.7545,
+    42.7545
+   ],
+   "placement_angle_deg": 45.0,
+   "proven_fit": true,
+   "reachable_mm": [
+    256.0,
+    256.0
+   ],
+   "reachable_source": "printable_area; this machine profile declares no per-extruder area, so the bed is all it says",
+   "reason": null,
+   "refuse": false,
+   "screen": "FITS, proven: the 58.5 x 2.0 mm bounding box places inside the 256.0 x 256.0 mm reachable area at 45.00 deg (42.8 x 42.8 mm placed) \u2014 and the part lies inside its own box. Source: printable_area; this machine profile declares no per-extruder area, so the bed is all it says"
+  }
+ },
+ "cache_key": "f4a4acf82b2b8f4a3fe95f58bafa6cc83fe135b7bc28b6addcaa57aaa7cd7e47",
+ "cached": false,
+ "checked_iso": "2026-10-30T20:52:44+0100",
+ "command": [
+  "/home/asdfghj/opt/bambu/app/AppRun",
+  "--load-settings",
+  "/home/asdfghj/dev/ce-slice/state/work/3c88f9aed61e/machine.json;/home/asdfghj/dev/ce-slice/state/work/3c88f9aed61e/process.json",
+  "--load-filaments",
+  "/home/asdfghj/dev/ce-slice/state/work/3c88f9aed61e/filament.json",
+  "--slice",
+  "0",
+  "--outputdir",
+  "/home/asdfghj/dev/ce-slice/state/work/3c88f9aed61e/out",
+  "--export-3mf",
+  "plate.gcode.3mf",
+  "/home/asdfghj/dev/microduck-work/microduck/ce-assemblies/huey/iterations/v0.4.1-pollen-body/parts/microduck-upper-leg-rigidity-plate-right/microduck-upper-leg-rigidity-plate-right.stl"
+ ],
+ "command_shell": "/home/asdfghj/opt/bambu/app/AppRun --load-settings '/home/asdfghj/dev/ce-slice/state/work/3c88f9aed61e/machine.json;/home/asdfghj/dev/ce-slice/state/work/3c88f9aed61e/process.json' --load-filaments /home/asdfghj/dev/ce-slice/state/work/3c88f9aed61e/filament.json --slice 0 --outputdir /home/asdfghj/dev/ce-slice/state/work/3c88f9aed61e/out --export-3mf plate.gcode.3mf /home/asdfghj/dev/microduck-work/microduck/ce-assemblies/huey/iterations/v0.4.1-pollen-body/parts/microduck-upper-leg-rigidity-plate-right/microduck-upper-leg-rigidity-plate-right.stl",
+ "exit_code": 0,
+ "export_3mf": "/home/asdfghj/dev/microduck-ce/print-set/v0.7.1/3mf/upper-leg-rigidity-plate-right-as-printed-A1.gcode.3mf",
+ "filament_mm": 1530.85,
+ "gcode_path": "/home/asdfghj/dev/ce-slice/state/gcode/3c88f9aed61e/plate_1.gcode",
+ "grams": 4.6395,
+ "grams_approximate": {
+  "approximate": true,
+  "basis": "length x pi(d/2)^2 x density: 1530.85 mm of filament and diameter 1.75 mm from this run's own G-code header, density 1.26 g/cm3 from the flattened filament preset 'Bambu PLA Basic @BBL A1' (BambuStudio 02.08.02.61, sliced 2026-10-30T20:52:46+0100). NOT an independent witness \u2014 measured over 37 cached slices, this figure and the slicer's own total_used_g agree to within 0.0028%, because BambuStudio computes its grams the same way",
+  "dated": null,
+  "error_direction": "UNKNOWN",
+  "error_pct": 0.0028,
+  "exact_by": "weigh the finished print on a scale, or weigh the spool before and after",
+  "schema": 1,
+  "source": "derived",
+  "unit": "g",
+  "value": 4.6395,
+  "verdict": "APPROXIMATE",
+  "why": "length x pi(d/2)^2 x density: 1530.85 mm of filament and diameter 1.75 mm from this run's own G-code header, density 1.26 g/cm3 from the flattened filament preset 'Bambu PLA Basic @BBL A1' (BambuStudio 02.08.02.61, sliced 2026-10-30T20:52:46+0100). NOT an independent witness \u2014 measured over 37 cached slices, this figure and the slicer's own total_used_g agree to within 0.0028%, because BambuStudio computes its grams the same way"
+ },
+ "grams_derived_crosscheck": 4.6395,
+ "grams_source": "BambuStudio result.json plates[].filaments[].total_used_g; the figure beside it in `grams_approximate` is APPROXIMATE (approximate:true, with its basis) \u2014 length x pi(d/2)^2 x filament_density \u2014 and is NOT the returned number",
+ "id": "3c88f9aed61e",
+ "layer_mm": 0.2,
+ "material": "PLA",
+ "plate": {
+  "count": 1,
+  "feature_type_times": {
+   "Brim": 1.0879263877868652,
+   "Custom": 367.1873779296875,
+   "Flush": 25.0,
+   "Gap infill": 86.78888702392578,
+   "Inner wall": 160.34710693359375,
+   "Outer wall": 243.22909545898438,
+   "Overhang wall": 17.86664581298828,
+   "Support": 591.4334716796875,
+   "Support interface": 12.425325393676758,
+   "Top surface": 12.367334365844727,
+   "Travel": 910.549072265625,
+   "Undefined": 893.630126953125
+  },
+  "layers": 226.0,
+  "max_z_mm": 45.2,
+  "objects": [
+   {
+    "bbox": {
+     "depth": 2.0,
+     "height": 45.191001892089844,
+     "width": 58.46399688720703,
+     "x": 98.76799011230469,
+     "y": 126.99999237060547,
+     "z": 0.0
+    },
+    "name": "microduck-upper-leg-rigidity-plate-right.stl",
+    "triangles": 1352
+   }
+  ],
+  "per_filament_grams": [
+   {
+    "filament_id": "GFA00",
+    "grams": 4.6395,
+    "main_grams": 4.639485836029053
+   }
+  ]
+ },
+ "preset_used": {
+  "bed": {
+   "bed_mm": [
+    256.0,
+    256.0
+   ],
+   "height_mm": 256.0,
+   "reachable_mm": [
+    256.0,
+    256.0
+   ],
+   "reachable_source": "printable_area; this machine profile declares no per-extruder area, so the bed is all it says"
+  },
+  "bed_type": "Textured PEI Plate",
+  "bed_type_source": "textured_plate_temp=65 in the filament preset",
+  "brim": "preset default (auto_brim)",
+  "brim_source": "the process preset's own setting was left alone (the BBL presets state no brim_type, so the slicer's default auto_brim applies and a brim MAY be in these grams) \u2014 asked for by the caller",
+  "filament": "Bambu PLA Basic @BBL A1",
+  "filament_alternatives": [
+   "Bambu PLA Basic @BBL A1",
+   "Bambu PLA Glow @BBL A1",
+   "Bambu PLA Lite @BBL A1",
+   "Bambu PLA Pure @BBL A1",
+   "Bambu PLA Silk @BBL A1",
+   "Bambu PLA Wood @BBL A1",
+   "Bambu PLA Matte @BBL A1",
+   "Bambu PLA Metal @BBL A1",
+   "Bambu PLA Silk+ @BBL A1",
+   "Bambu PLA Tough @BBL A1",
+   "Bambu PLA Galaxy @BBL A1",
+   "Bambu PLA Marble @BBL A1",
+   "Bambu PLA Tough+ @BBL A1",
+   "Bambu PLA Dynamic @BBL A1",
+   "Bambu PLA Sparkle @BBL A1",
+   "Bambu PLA Translucent @BBL A1",
+   "Generic PLA @BBL A1",
+   "Generic PLA Silk @BBL A1",
+   "Generic PLA High Speed @BBL A1",
+   "eSUN PLA+ @BBL A1",
+   "Overture PLA @BBL A1",
+   "PolyLite PLA @BBL A1",
+   "PolyTerra PLA @BBL A1",
+   "Overture Matte PLA @BBL A1",
+   "Bambu Support W @BBL A1",
+   "Bambu Support For PLA @BBL A1"
+  ],
+  "filament_cost_currency": null,
+  "filament_cost_note": "the preset states a number and no currency; do not price from it without a cited source",
+  "filament_cost_per_kg": 19.99,
+  "filament_density_g_cm3": 1.26,
+  "filament_type": "PLA",
+  "geometry": {
+   "allow_rotations": false,
+   "arrange": null,
+   "orient": null,
+   "source": "as modelled \u2014 no --orient flag was passed, so the part sits exactly as the STL has it"
+  },
+  "machine": "Bambu Lab A1 0.4 nozzle",
+  "nozzle_mm": 0.4,
+  "printer_family": "Bambu Lab A1",
+  "printer_model_code": "N2S",
+  "process": "0.20mm Standard @BBL A1",
+  "process_alternatives": [
+   "0.08mm Extra Fine @BBL A1",
+   "0.08mm High Quality @BBL A1",
+   "0.12mm Fine @BBL A1",
+   "0.12mm High Quality @BBL A1",
+   "0.16mm High Quality @BBL A1",
+   "0.16mm Optimal @BBL A1",
+   "0.20mm Standard @BBL A1",
+   "0.20mm Strength @BBL A1",
+   "0.24mm Draft @BBL A1",
+   "0.28mm Extra Draft @BBL A1"
+  ],
+  "process_overrides": {
+   "curr_bed_type": "Textured PEI Plate",
+   "enable_support": "1"
+  }
+ },
+ "printer": "A1",
+ "process": null,
+ "provenance": {
+  "curr_bed_type": "Textured PEI Plate",
+  "filament_density": "1.26",
+  "filament_settings_id": "\"Bambu PLA Basic @BBL A1\"",
+  "filament_type": "PLA",
+  "nozzle_diameter": "0.4",
+  "print_settings_id": "0.20mm Standard @BBL A1",
+  "printer_settings_id": "Bambu Lab A1 0.4 nozzle",
+  "sparse_infill_density": "15%",
+  "wall_loops": "2"
+ },
+ "reason": null,
+ "result_json": {
+  "error_string": "Success.",
+  "export_time": 86,
+  "layer_height": 0.20000000298023224,
+  "plate_index": 0,
+  "prepare_time": 7,
+  "return_code": 0,
+  "sliced_plates": [
+   {
+    "feature_type_times": {
+     "Brim": 1.0879263877868652,
+     "Custom": 367.1873779296875,
+     "Flush": 25.0,
+     "Gap infill": 86.78888702392578,
+     "Inner wall": 160.34710693359375,
+     "Outer wall": 243.22909545898438,
+     "Overhang wall": 17.86664581298828,
+     "Support": 591.4334716796875,
+     "Support interface": 12.425325393676758,
+     "Top surface": 12.367334365844727,
+     "Travel": 910.549072265625,
+     "Undefined": 893.630126953125
+    },
+    "filament_change_times": 0,
+    "filaments": [
+     {
+      "filament_id": "GFA00",
+      "id": 1,
+      "main_used_g": 4.639485836029053,
+      "total_used_g": 4.639485836029053
+     }
+    ],
+    "generate_support_material_time": 843,
+    "id": 1,
+    "infill_time": 8,
+    "layer_filament_change": 0,
+    "main_predication": 2011.0487060546875,
+    "make_perimeters_time": 31,
+    "obj_cached_cnt": 0,
+    "objects": [
+     {
+      "bbox": {
+       "depth": 2.0,
+       "height": 45.191001892089844,
+       "width": 58.46399688720703,
+       "x": 98.76799011230469,
+       "y": 126.99999237060547,
+       "z": 0.0
+      },
+      "id": 5,
+      "name": "microduck-upper-leg-rigidity-plate-right.stl",
+      "triangle_count": 1352
+     }
+    ],
+    "sliced_time": 1297,
+    "sliced_time_with_cache": 362,
+    "total_predication": 2411.317138671875,
+    "triangle_count": 1352,
+    "warning_message": ""
+   }
+  ],
+  "sparse_infill_density": 15.0,
+  "wall_loops": 2
+ },
+ "seconds": 2411.32,
+ "slicer_version": "02.08.02.61",
+ "stderr_tail": "[2026-10-30 20:52:45.276063] [0x00007f1be592d5c0] [trace]   Initializing StaticPrintConfigs\n[2026-10-30 20:52:46.594794] [0x00007f1be592d5c0] [error]   error_code 65544, description: Wayland: Failed to connect to display\n\n[2026-10-30 20:52:46.594813] [0x00007f1be592d5c0] [error]   glfwInit return error, code 65544",
+ "stl": [
+  "/home/asdfghj/dev/microduck-work/microduck/ce-assemblies/huey/iterations/v0.4.1-pollen-body/parts/microduck-upper-leg-rigidity-plate-right/microduck-upper-leg-rigidity-plate-right.stl"
+ ],
+ "stl_dims_mm": [
+  [
+   58.464,
+   2.0,
+   45.191
+  ]
+ ],
+ "stl_dims_unread": null,
+ "stl_sha256": [
+  "b20b5a427813ba57bd148087fa2e8ffafc187adbeaeada9e65235c72c4ac9e79"
+ ],
+ "verdict": "PASS",
+ "volume_cm3_derived": 3.6821,
+ "wall_seconds": 1.759
+}
