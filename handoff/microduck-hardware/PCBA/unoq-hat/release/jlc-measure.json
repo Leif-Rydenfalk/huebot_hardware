@@ -1,0 +1,20 @@
+{
+ "layers": 4,
+ "size_mm": [
+  68.68,
+  53.44
+ ],
+ "thickness_mm": 1.6,
+ "tracks": 1655,
+ "min_track_mm": 0.15,
+ "vias": 511,
+ "min_via_drill_mm": 0.2,
+ "min_via_diameter_mm": 0.4,
+ "min_via_ring_mm": 0.1,
+ "pth_pads": 0,
+ "min_pth_drill_mm": null,
+ "min_pth_ring_mm": null,
+ "rules_min_clearance_mm": 0.127,
+ "rules_min_hole_to_hole_mm": 0.25,
+ "rules_copper_edge_clearance_mm": 0.5
+}
