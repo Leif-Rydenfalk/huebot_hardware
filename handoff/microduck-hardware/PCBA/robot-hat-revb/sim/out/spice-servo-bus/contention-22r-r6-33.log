@@ -1,0 +1,64 @@
+$ /opt/homebrew/bin/ngspice -b -r contention-22r-r6-33.raw contention-22r-r6-33.cir
+exit 0  0.054 s
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * robot-hat rev b servo bus at 1 mbps
+
+binary raw file "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/sim/out/spice-servo-bus/contention-22r-r6-33.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 32  
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vcc                                        3.3
+ctlh                                       3.3
+ctll                                         0
+u2_mid                                     3.3
+y                                          3.3
+data                                       3.3
+n34                                        3.3
+n33                                        3.3
+n32                                        3.3
+n31                                        3.3
+n30                                        3.3
+n20                                        3.3
+n21                                        3.3
+n22                                        3.3
+n23                                        3.3
+n24                                        3.3
+n10                                        3.3
+n11                                        3.3
+n12                                        3.3
+n13                                        3.3
+n14                                        3.3
+sctlh                                      3.3
+sctll                                        0
+serv_mid                                   3.3
+vserv_sense#branch                 2.17629e-12
+vsl#branch                                   0
+vsh#branch                                   0
+vu2_sense#branch                   8.01164e-13
+vcl#branch                                   0
+vch#branch                                   0
+vcc#branch                        -2.97979e-12
+
+
+No. of Data Rows : 1222
+
+Total analysis time (seconds) = 0.015504
+
+Total elapsed time (seconds) = 0.030 
+
+Total DRAM available = 8192.000 MB.
+DRAM currently available = 1247.312 MB.
+Maximum ngspice program size =    9.984 MB.
+Current ngspice program size =    9.984 MB.
+

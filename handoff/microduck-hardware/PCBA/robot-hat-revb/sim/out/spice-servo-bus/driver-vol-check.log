@@ -1,0 +1,44 @@
+$ /opt/homebrew/bin/ngspice -b -r driver-vol-check.raw driver-vol-check.cir
+exit 0  0.018 s
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * robot-hat rev b servo bus at 1 mbps
+
+binary raw file "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/sim/out/spice-servo-bus/driver-vol-check.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 12  
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vcc                                          3
+ctlh                                         0
+ctll                                         3
+u2_mid                                       3
+y                                         0.55
+vsrc                                         3
+vsrc#branch                             -0.024
+vu2_sense#branch                             0
+vcl#branch                                   0
+vch#branch                                   0
+vcc#branch                                   0
+
+
+No. of Data Rows : 310
+
+Total analysis time (seconds) = 0.001569
+
+Total elapsed time (seconds) = 0.006 
+
+Total DRAM available = 8192.000 MB.
+DRAM currently available = 1509.469 MB.
+Maximum ngspice program size =    9.891 MB.
+Current ngspice program size =    9.891 MB.
+
