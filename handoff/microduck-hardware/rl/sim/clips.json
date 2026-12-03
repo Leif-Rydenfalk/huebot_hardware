@@ -1,0 +1,52 @@
+[
+ {
+  "group": "pet",
+  "key": "pet-huey-kitchen-day",
+  "title": "A day in the kitchen",
+  "what": "39 s: wanders, comes to your hand, asks at its feeding time, runs to its dock when the battery dies.",
+  "url": "https://media.ce-net.com/o/68d933d00f88b6248c918cc9829980d8e80d79beac4607631859bc21c340c861.mp4?e=1822715628&t=4cd8dffa076547cc62e3b58b6bac5c76",
+  "poster": "out/sim/huey/day/posters/huey-kitchen-day.jpg",
+  "source": "sim/huey_day.py + sim/huey_reel.py, MuJoCo, pet/brain at 10 Hz",
+  "media": "ce-media put --days 365, 2026-10-05"
+ },
+ {
+  "group": "pet",
+  "key": "pet-morning",
+  "title": "Good morning",
+  "what": "Wakes on its charger at 07:00, yawns, steps off and has a look round.",
+  "url": "https://media.ce-net.com/o/7cb1993cef044aee0bfe8b8274938420e199ebfd6c24b5dbc5b6706d51f94eb6.mp4?e=1822715628&t=8b362e2c5881f47b4d62706d591448f8",
+  "poster": "out/sim/huey/day/posters/morning.jpg",
+  "source": "sim/huey_day.py + sim/huey_reel.py, MuJoCo, pet/brain at 10 Hz",
+  "media": "ce-media put --days 365, 2026-10-05"
+ },
+ {
+  "group": "pet",
+  "key": "pet-petted",
+  "title": "Pet it",
+  "what": "Walks to your hand, gets its head stroked, purrs.",
+  "url": "https://media.ce-net.com/o/a56ff37fffc93bd80bb388c0d84010eb823b61f97c933a5794cbbaf61025dfb1.mp4?e=1822715605&t=fe1e928754733a9c0902abd4c3f95127",
+  "poster": "out/sim/huey/day/posters/petted.jpg",
+  "source": "sim/huey_day.py + sim/huey_reel.py, MuJoCo, pet/brain at 10 Hz",
+  "media": "ce-media put --days 365, 2026-10-05"
+ },
+ {
+  "group": "pet",
+  "key": "pet-feeding",
+  "title": "Knows its feeding time",
+  "what": "A week of 08:00 charges taught it breakfast. Nobody comes, so it asks, then walks to its dock.",
+  "url": "https://media.ce-net.com/o/94169f08540f1597ce30e08a57b24c84a1cd346fb7578dd74f54b0a9b1146798.mp4?e=1822715613&t=0baac04ead0bd0b50da38f26585aba11",
+  "poster": "out/sim/huey/day/posters/feeding.jpg",
+  "source": "sim/huey_day.py + sim/huey_reel.py, MuJoCo, pet/brain at 10 Hz",
+  "media": "ce-media put --days 365, 2026-10-05"
+ },
+ {
+  "group": "pet",
+  "key": "pet-hungry",
+  "title": "Battery dying",
+  "what": "Under 10 %: frantic beeps, runs to the dock, eats.",
+  "url": "https://media.ce-net.com/o/eec1e60b5a14414747215f174811f8cee44b5792568ea54df378c6f0e67c1dc5.mp4?e=1822715623&t=52d166ae3aa2c59a0de57e6cb47829a8",
+  "poster": "out/sim/huey/day/posters/hungry.jpg",
+  "source": "sim/huey_day.py + sim/huey_reel.py, MuJoCo, pet/brain at 10 Hz",
+  "media": "ce-media put --days 365, 2026-10-05"
+ }
+]

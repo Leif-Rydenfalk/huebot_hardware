@@ -1,0 +1,12 @@
+Quantity,LCSC Part Number,Comment
+8,C5267406,"LSM6DSV16X, trunk IMU board U1 (2 at 405)"
+10,C160390,"BM04B-SRSS-TB, trunk IMU board J1"
+20,C1525,"100nF 0402, trunk IMU board C1-C2"
+40,C2962277,"SHR-06V housing, ToF lead (wire side, 10 robots)"
+200,C265393,"PHR-3 housing, servo leads (wire side, 10 robots)"
+30,C99102,"XT30U-F, pack + extension (wire side, 10 robots)"
+100,C157955,"PHR-2 housing, speaker (wire side, 10 robots)"
+200,C2909165,"SHR-02V housing, mic/touch/feet (wire side, 10 robots)"
+40,C2962275,"SHR-04V housing, IMU lead (wire side, 10 robots)"
+1200,C5292557,"PH 2.0 crimp terminal (wire side, 10 robots)"
+5,C262668,"JUSHUO AFC01-S22FCA-00 FFC 22p, TEST part for J3 on board #2 (assembly m:5963f5f5); TF31 C3169786 stays"
