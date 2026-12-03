@@ -1,0 +1,38 @@
+{
+  "revision": "UNO Q HAT rev B",
+  "package": "unoq-hat-rev-B-2026-10-07-UNOQ-ONLY.zip",
+  "sha256": "3b735c0de06da89f424c17df2475c624af729094896e3b4480c17abc4dc09e8d",
+  "source": "/Users/leifrydenfalk/dev/ecosystem/plan/revenue/outreach/wechat/packs/huey-hat-4L-rfq-2026-10-06.zip",
+  "members": {
+    "huey-hat-bom.csv": "d903c823e64e3b583b2006dabcab8fce0e783c6e198a7a83e4ad164c538d0141",
+    "huey-hat-bottom.png": "cd106e1478c68d3ebd3a300f4fd287c98b594d197451f2b813f0368f3d44dd8b",
+    "huey-hat-cpl.csv": "4ff93dde046b46ef7063055a1be5f6e958d9ac087033fb55e75650a56818286f",
+    "huey-hat-gerbers.zip": "7f1a369ed29a1dc1e8ed180e4fc2e33c6ed2f7a2c17244125234d879c45073f2",
+    "huey-hat-top.png": "d4a1afe7e63ee48c3f0daf6fd12918fa14ebae99d771c72bc4cc596f9c0eace3"
+  },
+  "authorization": "2c8155b3/dc51db9b: only same-office WeChat group300 - microduck; no direct factory send or unrelated internals",
+  "placements": 74,
+  "manual_connector_exclusions": [],
+  "all_connectors_in_BOM_CPL": "J1-J12, including board-to-board J1/J2",
+  "not_populated": [
+    "R5",
+    "R6",
+    "C24"
+  ],
+  "non_population_items": [
+    "H2",
+    "H3",
+    "H4",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5",
+    "TP6",
+    "JP1"
+  ],
+  "JP1": "manual solder selector, not placed component",
+  "assembly_scope": "Quoted PCB/materials/SMT; connector soldering method and powered testing unconfirmed",
+  "fit": "Official STEP/drawing agreement recorded; actual SKU, header fit and physical/shell connector access not yet verified",
+  "signed": "foreman/microduck-assembly"
+}

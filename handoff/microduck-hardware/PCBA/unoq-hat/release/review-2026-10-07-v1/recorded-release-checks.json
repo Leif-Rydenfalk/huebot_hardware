@@ -1,0 +1,39 @@
+{
+ "fixes": {
+  "fpid_fixed": 87,
+  "datasheet_fixed": 87,
+  "nc_nets_set": 75
+ },
+ "erc": {
+  "errors": 0,
+  "warnings": 3,
+  "items": [
+   "lib_symbol_issues: The current configuration does not include the symbol library 'local'",
+   "lib_symbol_mismatch: Symbol 'MMBT3906' doesn't match copy in library 'Transistor_BJT'"
+  ]
+ },
+ "drc_violations": {
+  "errors": 0,
+  "warnings": 1,
+  "items": [
+   "silk_overlap: Silkscreen clearance"
+  ]
+ },
+ "drc_unconnected_items": {
+  "errors": 0,
+  "warnings": 0,
+  "items": []
+ },
+ "drc_schematic_parity": {
+  "errors": 0,
+  "warnings": 0,
+  "items": []
+ },
+ "kicad": "10.0.6",
+ "fab": {
+  "gerber_files": 31,
+  "cpl_rows": 74,
+  "bom_lines": 43,
+  "fitted_with_lcsc": 74
+ }
+}

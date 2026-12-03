@@ -1,0 +1,152 @@
+{
+ "worst_dev_mm": 0.01,
+ "rows": [
+  {
+   "check": "board size",
+   "hat": [
+    68.58,
+    53.34
+   ],
+   "arduino": [
+    68.582,
+    53.343
+   ],
+   "source": "STEP",
+   "max_dev_mm": 0.003,
+   "verdict": "PASS"
+  },
+  {
+   "check": "J1 centre vs UNO Q socket (STEP)",
+   "hat": [
+    11.684,
+    26.67
+   ],
+   "arduino": [
+    11.687,
+    26.679
+   ],
+   "source": "STEP",
+   "max_dev_mm": 0.009,
+   "verdict": "PASS"
+  },
+  {
+   "check": "J1 pin 1-59 span (29 x 1.27)",
+   "hat": [
+    36.83
+   ],
+   "arduino": [
+    36.83
+   ],
+   "source": "1.27 pitch",
+   "max_dev_mm": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "check": "J2 centre vs UNO Q socket (STEP)",
+   "hat": [
+    58.547,
+    26.67
+   ],
+   "arduino": [
+    58.548,
+    26.679
+   ],
+   "source": "STEP",
+   "max_dev_mm": 0.009,
+   "verdict": "PASS"
+  },
+  {
+   "check": "J2 pin 1-59 span (29 x 1.27)",
+   "hat": [
+    36.83
+   ],
+   "arduino": [
+    36.83
+   ],
+   "source": "1.27 pitch",
+   "max_dev_mm": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "check": "J1 centre vs datasheet p35",
+   "hat": [
+    11.684,
+    26.67
+   ],
+   "arduino": [
+    11.685,
+    26.68
+   ],
+   "source": "datasheet p35",
+   "max_dev_mm": 0.01,
+   "verdict": "PASS"
+  },
+  {
+   "check": "J2 centre vs datasheet p35",
+   "hat": [
+    58.547,
+    26.67
+   ],
+   "arduino": [
+    58.545,
+    26.68
+   ],
+   "source": "datasheet p35",
+   "max_dev_mm": 0.01,
+   "verdict": "PASS"
+  },
+  {
+   "check": "hole (13.97, 2.54)",
+   "hat": null,
+   "arduino": [
+    13.97,
+    2.54
+   ],
+   "source": "datasheet p35",
+   "max_dev_mm": null,
+   "verdict": "NOT DRILLED (design choice: camera FFC J3 sits there, hat_parts.py:258)"
+  },
+  {
+   "check": "hole (15.24, 50.80)",
+   "hat": [
+    15.24,
+    50.8
+   ],
+   "arduino": [
+    15.24,
+    50.8
+   ],
+   "source": "datasheet p35",
+   "max_dev_mm": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "check": "hole (66.04, 7.62)",
+   "hat": [
+    66.04,
+    7.62
+   ],
+   "arduino": [
+    66.04,
+    7.62
+   ],
+   "source": "datasheet p35",
+   "max_dev_mm": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "check": "hole (66.04, 35.56)",
+   "hat": [
+    66.04,
+    35.56
+   ],
+   "arduino": [
+    66.04,
+    35.56
+   ],
+   "source": "datasheet p35",
+   "max_dev_mm": 0.0,
+   "verdict": "PASS"
+  }
+ ]
+}

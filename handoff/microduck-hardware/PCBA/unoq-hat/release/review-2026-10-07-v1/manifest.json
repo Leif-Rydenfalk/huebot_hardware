@@ -1,0 +1,53 @@
+{
+  "author": "foreman/win-8321",
+  "input_zip_sha256": "3b735c0de06da89f424c17df2475c624af729094896e3b4480c17abc4dc09e8d",
+  "rfq_matches": {
+    "huey-hat-bom.csv": {
+      "sha256": "d903c823e64e3b583b2006dabcab8fce0e783c6e198a7a83e4ad164c538d0141",
+      "release_path": "release/fab/unoq_hat-bom-jlcpcb.csv"
+    },
+    "huey-hat-cpl.csv": {
+      "sha256": "4ff93dde046b46ef7063055a1be5f6e958d9ac087033fb55e75650a56818286f",
+      "release_path": "release/fab/unoq_hat-cpl-jlcpcb.csv"
+    },
+    "huey-hat-gerbers.zip": {
+      "sha256": "7f1a369ed29a1dc1e8ed180e4fc2e33c6ed2f7a2c17244125234d879c45073f2",
+      "release_path": "release/fab/unoq_hat-gerbers-jlcpcb.zip"
+    },
+    "huey-hat-top.png": {
+      "sha256": "d4a1afe7e63ee48c3f0daf6fd12918fa14ebae99d771c72bc4cc596f9c0eace3",
+      "release_path": "release/render/top.png"
+    },
+    "huey-hat-bottom.png": {
+      "sha256": "cd106e1478c68d3ebd3a300f4fd287c98b594d197451f2b813f0368f3d44dd8b",
+      "release_path": "release/render/bottom.png"
+    }
+  },
+  "files": {
+    "README.md": "006e035468c59d00ea78d0ca0ade35ab4fc3f6107c31480a2c1a4de1f3ae72a9",
+    "drc.json": "1c050d3802ee0fe4002b0b977a54d1a177eee7788fe0f6c29022b20304f484df",
+    "erc.json": "235b6f3dd3ac69d370a317baa69f1c6c784789e2858ff30cf07ae58c05ae22e9",
+    "huey-hat-bom.csv": "d903c823e64e3b583b2006dabcab8fce0e783c6e198a7a83e4ad164c538d0141",
+    "huey-hat-bottom.png": "cd106e1478c68d3ebd3a300f4fd287c98b594d197451f2b813f0368f3d44dd8b",
+    "huey-hat-cpl.csv": "4ff93dde046b46ef7063055a1be5f6e958d9ac087033fb55e75650a56818286f",
+    "huey-hat-gerbers.zip": "7f1a369ed29a1dc1e8ed180e4fc2e33c6ed2f7a2c17244125234d879c45073f2",
+    "huey-hat-schematic.pdf": "3f20c9d1fdbd197f4629eb93f30ecc7f819dd5e5922db309a4ae5af28745213e",
+    "huey-hat-top.png": "d4a1afe7e63ee48c3f0daf6fd12918fa14ebae99d771c72bc4cc596f9c0eace3",
+    "index.html": "1096573b6cd73085e022a23c444c46ced97db2dc283da66706c571d2ba54595e",
+    "kicad/footprints/unoq_hat.pretty/FFC_22P_P0.5_TF31-22S.kicad_mod": "ff6ed3f5f09c0a66a3a0f73ca6aaa6c2ff6480ce4ea1e17694ab4b80f3741ede",
+    "kicad/footprints/unoq_hat.pretty/FNR6045_6.0x6.0mm.kicad_mod": "2c9259d07c68fea63e92e432ee826abc8a371e033060dcd2772f2356a38d7faf",
+    "kicad/footprints/unoq_hat.pretty/UNOQ_JMEDIA_2x30_P1.27_Male.kicad_mod": "3e00643a9ea518339d2de8487fec0047546acbb87d19d06d71a46ab751a1b694",
+    "kicad/fp-lib-table": "59bf62cd618475d3c5734d4a500dd65c9715e2bcaa79c7309517d2eef070a681",
+    "kicad/unoq_hat.kicad_dru": "320f634fef510cbd0cef0591ae264776ecce037dc2b7d38e8d9aa46574721975",
+    "kicad/unoq_hat.kicad_pcb": "e28d94c3fe188ca6e8ccbba5bce2d23069241c6f5f7be3830cf248900d9f9013",
+    "kicad/unoq_hat.kicad_pro": "dd181e299f4f6ea86cccbf3629275b64d11a10f26cc9649b2d1e04499bded8bc",
+    "kicad/unoq_hat.kicad_sch": "a3d57d167578c156d2459dc187d24d5d61beaa7a2174a2c1275eaa1150d6b4a7",
+    "recorded-fit-checks.json": "07966e44e3b401f823379b43f890146ea0219dbfcc98a0401151e2b8813b2dad",
+    "recorded-release-checks.json": "86335e0f60883e48bf7b73c0f1671bfcc7622281d5f4141dc3476efb4782a6e5",
+    "recorded-stack-measurements.json": "abe3e3c7bd55e46ed9cfe0dce7e55d8b1de5bfd592dede3a1150bb99e6c36431",
+    "schematic-preview.png": "798d8d214420e83b5d8aaa12527435fdc48929e8e066384b9e6c609d108f6e2a",
+    "uno-q-fit-overlay.png": "25e4043dc94edf6d37e9f79a8bf95d8a9d757d2a42050a7dba93d1ecb594e402",
+    "uno-q-side.png": "bf13fe595ba88f1cf508e3609d681358864334f8e83f92fa07333c8a5c1a01ec",
+    "uno-q-stack.png": "03e835b4f1ae0756f8f2b3b5d76633b07886cb7ae07cabf02f9a9c112b8d0890"
+  }
+}
