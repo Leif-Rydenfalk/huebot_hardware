@@ -1,5 +1,10 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
-"""huey_transitions.py: every pet state into every other state, physically, in the kitchen sim.
+"""huey_transitions.py: every pet state into every other state, physically, in the kitchen sim (goal 327).
+
+Leif 2026-10-05 14:05: "we want to see the transitions between all of them because if we can't transition between
+the states it's useless ... walking around and fucking around and then switching to being sleepy and how does the
+transitions work? ... Why doesn't it work like the official? Walk from Pollen Robotics. Use the official trained
+neural networks if you can."
 
 What runs: Huey's own brain (pet/brain/engine.py) PINNED to one state at a time. The brain's own act() makes the
 intent for that state, as on the robot; only its choice of state is taken over. The intent goes through the

@@ -1,6 +1,6 @@
 """stack.py - the hat under the Arduino UNO Q, as one STEP and three pictures.
 
-    ce-cad/bin/cad electronics/unoq-hat/tools/stack.py
+    ~/dev/ce-workshop/ce-cad/bin/cad electronics/unoq-hat/tools/stack.py
 
 Reads out/unoq_hat.step (kicad-cli export) and Arduino's
 ref/ABX00162-step/UNO Q simplified.stp, measures both, and places the UNO Q
@@ -53,7 +53,7 @@ def board_solid(shape, w=68.58, h=53.34):
 def led_matrix(hb, hat_bb, ub, dz):
     """Where Huey's face is, in the stack's frame.
 
-    Design requirement: the UNO Q's own 8 x 13 LED matrix is Huey's face,
+    Leif, 2026-10-04 23:48: the UNO Q's own 8 x 13 LED matrix is Huey's face,
     so it has to stay visible with the hat fitted. The matrix rectangle comes
     from tools/measure_led_matrix.py, which reads it off Arduino's own top-view
     drawing (ABX00162 datasheet p35 at 1200 dpi) and checks itself against the

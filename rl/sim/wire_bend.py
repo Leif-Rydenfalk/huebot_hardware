@@ -45,7 +45,7 @@ import json, math, os, sys
 
 import numpy as np
 
-R = "ce-designs/microduck"
+R = "~/dev/ce-workshop/ce-designs/microduck"
 OUT = R + "/out/wiring/bend.json"
 RESAMPLE_MM = 0.20      # resampling step; windows are integer multiples of it
 

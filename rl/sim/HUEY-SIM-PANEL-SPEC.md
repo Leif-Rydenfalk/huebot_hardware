@@ -1,7 +1,7 @@
 # Simulator panel for servo-bus-control (:8938): spec
 
-2026-10-04. For the owner of
-`servo-bus-control`. This file is the spec only; nothing in servo-bus-control was edited.
+huebot-team, 2026-10-04, goal 279/283. For huebot-team, which owns
+`~/dev/servo-bus-control`. This file is the spec only; nothing in servo-bus-control was edited.
 
 ## 1. What the panel is for
 

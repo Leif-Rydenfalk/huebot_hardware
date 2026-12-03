@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """assembly_steps_mj.py — clean cumulative assembly-step renders via MuJoCo.
-The old meshview steps z-fought on the
+Leif, 2026-09-02: "step3.png looks shit." The old meshview steps z-fought on the
 decimated meshes. This uses the same clean MuJoCo studio path as compare_render:
 straight INIT pose, white studio, and for each step the not-yet-added bodies are
 made transparent while the parts added THIS step are tinted orange and the ones

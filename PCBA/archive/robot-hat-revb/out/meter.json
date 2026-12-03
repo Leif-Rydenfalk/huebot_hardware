@@ -1,5 +1,5 @@
 {
- "board": "ce-designs/microduck/electronics/robot-hat-revb/out/microduck_head_board_revb.kicad_pcb",
+ "board": "~/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/out/microduck_head_board_revb.kicad_pcb",
  "verdict": "FAIL",
  "rows": [
   {
@@ -84,7 +84,7 @@
    "row": "silk",
    "verdict": "CANNOT DETERMINE",
    "value": 36,
-   "detail": "16 reference(s) readable on their own part; too small (min 1.0 mm): none; further than 3.0 mm from their part: none; printed on another part: none; hidden: 36 ['C12', 'C13', 'C15', 'C16', 'C17', 'C18', 'C19', 'C20', 'C4', 'C5', 'C6', 'C7', 'C8', 'D1', 'FB1', 'J2', 'JP1', 'R1', 'R10', 'R12', 'R13', 'R14', 'R15', 'R16', 'R2', 'R4', 'R5', 'R6', 'R7', 'R8', 'R9', 'TP1', 'U3', 'U4', 'U5', 'U6']; assembly drawing: ce-designs/microduck/electronics/robot-hat-revb/out/assembly-top.svg (on disk)"
+   "detail": "16 reference(s) readable on their own part; too small (min 1.0 mm): none; further than 3.0 mm from their part: none; printed on another part: none; hidden: 36 ['C12', 'C13', 'C15', 'C16', 'C17', 'C18', 'C19', 'C20', 'C4', 'C5', 'C6', 'C7', 'C8', 'D1', 'FB1', 'J2', 'JP1', 'R1', 'R10', 'R12', 'R13', 'R14', 'R15', 'R16', 'R2', 'R4', 'R5', 'R6', 'R7', 'R8', 'R9', 'TP1', 'U3', 'U4', 'U5', 'U6']; assembly drawing: ~/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/out/assembly-top.svg (on disk)"
   },
   {
    "row": "track_length",
@@ -341,7 +341,7 @@
     "H3",
     "H4"
    ],
-   "fab_drawing": "ce-designs/microduck/electronics/robot-hat-revb/out/assembly-top.svg",
+   "fab_drawing": "~/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/out/assembly-top.svg",
    "why": "JLCPCB capability page, fetched to ce-pcb/data/pages/jlcpcb-capabilities.txt: \"Minimum text height 40 mil (1.0mm)\""
   },
   "planes": [

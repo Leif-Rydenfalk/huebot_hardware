@@ -26,9 +26,9 @@ import json, math, os, sys, time
 import numpy as np
 from scipy.spatial import cKDTree
 
-R = "ce-designs/microduck"
+R = "~/dev/ce-workshop/ce-designs/microduck"
 GRID_OVERRIDE = {}
-sys.path.insert(0, "ce-cad")
+sys.path.insert(0, "~/dev/ce-workshop/ce-cad")
 sys.path.insert(0, R + "/sim")
 from route3d_grid import load_rows, world_tris          # noqa: E402
 

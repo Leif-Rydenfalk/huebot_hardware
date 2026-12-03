@@ -94,7 +94,7 @@
     "toolchain": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623",
     "artifacts": {
       "imu_to_dxl.bin": "431e5a26fc3ed1c35b4990ca40978ffee96f1e698e6e406ab59392b16bd5dc90",
-      "imu_to_dxl.elf": "e468bb2453c5304287ec7142593bfc6153e6c97fe8a360659325cc6800ccf51f"
+      "imu_to_dxl.elf": "cbf7a41c9b2a5e9be5410a3c94e17d116413fc0c59f6d743526bacfca66b5e3c"
     }
   },
   "probe_rows": [

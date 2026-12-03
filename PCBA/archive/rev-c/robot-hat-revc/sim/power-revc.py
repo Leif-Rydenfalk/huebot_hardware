@@ -35,7 +35,7 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-WS = "ce-workshop"
+WS = "~/dev/ce-workshop"
 sys.path.insert(0, os.path.join(WS, "ce-spice"))
 sys.path.insert(0, os.path.join(WS, "ce-cad"))
 

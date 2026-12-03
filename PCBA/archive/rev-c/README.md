@@ -3,12 +3,12 @@
 The rev C custom PCB and electronics package for Microduck: what the electronics are, whether
 each part of them works, how they work, and what still blocks an order.
 
-Written 2026-09-24 by the project team, merging four passes made the same day. The source
+Written 2026-09-24 by `huebot-team`, merging four passes made the same day. The source
 documents in `../` belong to other sessions and were read, never changed.
 
 | file | what it is |
 |---|---|
-| [STATUS.md](STATUS.md) | **start here.** Verdict per subsystem, what blocks ordering, how the signal and power paths work, the operator's pin question answered with the numbers, readiness to order, open items |
+| [STATUS.md](STATUS.md) | **start here.** Verdict per subsystem, what blocks ordering, how the signal and power paths work, Leif's pin question answered with the numbers, readiness to order, open items |
 | [DATASHEET.md](DATASHEET.md) | ratings, every pinout, bus protocol and timing, power budget, BOM with LCSC codes and prices, mechanical notes |
 | [block-diagram.svg](block-diagram.svg) · [.png](block-diagram.png) | the whole system: battery, both boards, Radxa, camera, IMU, audio, ToF, 15 servos on their branches, the neck cable |
 | [power-tree.svg](power-tree.svg) · [.png](power-tree.png) | every power stage with the current it carries and the rating it carries it against, plus the fall table |

@@ -46,7 +46,7 @@ import json, math, os, sys
 import numpy as np
 import mujoco
 
-R = "ce-designs/microduck"
+R = "~/dev/ce-workshop/ce-designs/microduck"
 XML = R + "/sim/microduck_ours.xml"
 OUT = R + "/out/wiring/travel.json"
 OCC = "/private/tmp/int-wire3d/occ.npz"

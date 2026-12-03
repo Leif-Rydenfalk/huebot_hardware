@@ -1,7 +1,7 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
 """walk_vs_product.py — our walk beside Pollen's own walk clip, phase-matched.
 
-the operator's standing rule: a render of ours sits next to the real product at the same
+Leif's standing rule: a render of ours sits next to the real product at the same
 view. For WALKING the only published asset of the same motion is Pollen's
 portrait move clip images/moves-portrait-alpha_walk.webm (800x1280, 50 fps, 400
 frames, 8.000 s — read off the file). It is Pollen's own rendered clip, not a

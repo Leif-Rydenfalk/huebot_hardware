@@ -27,7 +27,7 @@ Every edit is counted; a rewrite that matched nothing exits 1.
   DSNFIX_KEEP=GND     keep these plane nets in (network). With In1.Cu typed power
                       and carrying a GND plane, freerouting then connects a loose
                       GND pin by dropping a via into the plane. Added 2026-10-03
-                      (the project team): after the fanout fix two GND pads
+                      (huebot-team): after the fanout fix two GND pads
                       (J3.19, U1.2) were the only GND opens and bond() had no room.
 """
 import os

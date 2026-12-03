@@ -1,5 +1,5 @@
 import serial, time, sys
-port="/dev/cu.usbmodemXXXX"
+port="/dev/cu.usbmodem5C842888141"
 def pkt(i,inst,params=b""):
     b=bytes([i,len(params)+2,inst])+params
     return b"\xff\xff"+b+bytes([(~sum(b))&0xff])

@@ -9,7 +9,7 @@ can drive the MCU:
     call     -> [0, msgid, method, params]
     response <- [1, msgid, error, result]
 
-Verified against the router on the bench UNO Q, 2026-09-11.
+Verified against the router on CPH08, 2026-09-11.
 """
 import fcntl
 import os

@@ -2,6 +2,9 @@
 """compare_render.py — render OUR cad (the swapped __ours meshes) at the exact
 STAND keyframe, on a white background, from a sweep of camera angles, so each
 can be placed next to the official Pollen product photos at the same view.
+Leif, 2026-09-02: "show renders of our cad version next to the same camera angle
+of the official advertisement images ... for easy compare."
+
 MuJoCo offscreen renderer (proper depth, no meshview speckle). White skybox, no
 floor, headlight — a clean studio shot like the store photos.
 """

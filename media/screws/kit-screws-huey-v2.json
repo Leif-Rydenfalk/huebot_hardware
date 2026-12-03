@@ -1,6 +1,6 @@
 {
  "what": "Huey V2 two-screw-type plan, every placed screw fastener-checked as planned",
- "generated_by": "assembly-guide/tools/kit_screws.py (the project team)",
+ "generated_by": "assembly-guide/tools/kit_screws.py (huebot-team)",
  "goal": "microduck-assembly-10041400-201",
  "bill": "ce-designs/microduck-v2/v2-cad/v2-screws.json",
  "before": {

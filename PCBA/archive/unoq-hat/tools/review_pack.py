@@ -4,7 +4,7 @@
 Usage: python3 tools/review_pack.py INPUT_RFQ.zip OUTPUT_DIRECTORY
 Preserves the input ZIP; refuses mismatched manufacturing files or an existing
 output directory. No board changes, hardware operations, or external delivery.
-Author: the project team.
+Author: huebot-team.
 """
 import hashlib
 import html
@@ -82,7 +82,7 @@ def main():
     pin_table = '\n'.join('| ' + n + ' | ' + p + ' |' for n, p in rows)
     report = '''# Huey HAT rev B: schematic and UNO Q fit
 
-Date: 2026-10-07. Author: the project team.
+Date: 2026-10-07. Author: huebot-team.
 
 The supplied RFQ ZIP omitted the schematic and fit drawings. Its five files are
 byte-identical to the existing rev B release: BOM, placement CSV, Gerber ZIP,
@@ -157,7 +157,7 @@ Portable owner: `ce-ref://repo/83deadf00a134ab8a49b5ae1eacaf64b45450a8b720dd049c
 Coordination checkpoint: ecosystem-map-20260908-v1 read; live map and wake
 consumed October 7, 2026, with remote coverage CANNOT DETERMINE. Usage and
 coordination inbox read; no duplicate worker launched. Original RFQ preserved.
-No external disclosure or hardware operation performed.
+No external disclosure or hardware operation performed. Signed: huebot-team.
 '''
     (dest / 'README.md').write_text(report)
     table = ''.join('<tr><td>' + html.escape(n) + '</td><td>' + html.escape(p) + '</td></tr>' for n, p in rows)
@@ -172,8 +172,8 @@ No external disclosure or hardware operation performed.
 <h2>Header alignment and mounting</h2><figure><img src="uno-q-fit-overlay.png" alt="Dimensioned top-view alignment overlay"><figcaption>October 6 geometry check: worst reported deviation 0.010 mm. Three mounting holes; the camera connector occupies the fourth location. Pin 1 is marked.</figcaption></figure>
 <p class="note">Physical fit on the delivered UNO Q remains unverified. These drawings do not certify connector engagement, electrical operation, or readiness to manufacture.</p>
 <h2>Full circuit schematic</h2><p><a href="huey-hat-schematic.pdf">Open the vector PDF and zoom to read each component and net.</a></p><a href="huey-hat-schematic.pdf"><img src="schematic-preview.png" alt="Complete rev B schematic"></a>
-<h2>UNO Q contact map</h2><p>Net names copied from the design table. These describe the released circuit, not a new power-on procedure.</p><table><tr><th>Net</th><th>HAT contacts</th></tr>''' + table + '''</table><p>Prepared October 7, 2026 · the project team · <a href="manifest.json">File provenance</a></p></main></html>''')
-    manifest = {'author': 'the project team', 'input_zip_sha256': sha(source.read_bytes()),
+<h2>UNO Q contact map</h2><p>Net names copied from the design table. These describe the released circuit, not a new power-on procedure.</p><table><tr><th>Net</th><th>HAT contacts</th></tr>''' + table + '''</table><p>Prepared October 7, 2026 · huebot-team · <a href="manifest.json">File provenance</a></p></main></html>''')
+    manifest = {'author': 'huebot-team', 'input_zip_sha256': sha(source.read_bytes()),
                 'rfq_matches': {n: {'sha256': sha(data[n]), 'release_path': matches[n]} for n in matches},
                 'files': {str(p.relative_to(dest)): sha(p.read_bytes()) for p in sorted(dest.rglob('*')) if p.is_file()}}
     (dest / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')

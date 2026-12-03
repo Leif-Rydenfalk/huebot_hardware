@@ -4,6 +4,7 @@
 Uses KiCad SOD123F body/model with 1.2 mm square copper lands and 1.1 mm
 square paste apertures on 2.8 mm centres. Mask expansion 0.05 mm is a design
 choice, not a manufacturer dimension. Courtyard widens for larger copper.
+Signed: huebot-team.
 """
 from pathlib import Path
 import sys

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Hold ONE fixed goal and measure what still shakes.
 
-Asked by the project team after the body-rotation score turned out to be mostly
+Asked by huebot-team after the body-rotation score turned out to be mostly
 vibration: post one fixed goal (wherever he is lying) at a given torque cap, with NO policy, and
 record the gyro buzz and the summed current.
 
@@ -14,7 +14,7 @@ It never invents a number. A tick whose IMU or bus read failed is counted as unr
 in as zero, and the achieved tick rate is REPORTED rather than assumed -- a loop that only managed
 20 Hz cannot see a 25 Hz buzz, and saying "50 Hz" when it ran at 20 would hide exactly that.
 
-Signed the project team.
+Signed huebot-team.
 """
 import argparse
 import json

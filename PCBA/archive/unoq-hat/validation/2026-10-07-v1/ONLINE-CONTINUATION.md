@@ -2,7 +2,7 @@
 
 Manufacturing HOLD remains. The separate candidate has the three interrupt corrections and Arduino's exact reference header selection. Its existing 5 V supply arrangement still fails the source-backed power check. No corrected routed PCB, compiled HAT firmware, physical mating test or powered acceptance is established.
 
-This checkpoint supplements the preserved [interface audit](REPORT.md) and [candidate status](../../candidates/rev-c-2026-10-07/STATUS.md). Source owner the project team committed the regenerated candidate and power checker as `f8a92870`; this continuation preserves that work and does not create a competing circuit implementation.
+This checkpoint supplements the preserved [interface audit](REPORT.md) and [candidate status](../../candidates/rev-c-2026-10-07/STATUS.md). Source owner huebot-team committed the regenerated candidate and power checker as `f8a92870`; this continuation preserves that work and does not create a competing circuit implementation.
 
 ## Power evidence
 
@@ -26,7 +26,8 @@ TI's [TPS61088 evaluation module guide](../../ref/audit-2026-10-07/tps61088-evm.
 
 At this checkpoint the Mac reported 263 MiB free disk space and mac-room FULL, with load72 on8cores. No heavy compiler, router, simulator or additional model worker was launched. The resource owner received the blocker. Firmware execution remains with the existing requested owner; no build receipt or flash is established. The dedicated loader must map USART3 to PD8/PD9; the installed core's default PB10/PB11 mapping is insufficient.
 
-At 09:47–09:48 UTC the existing HAT session explicitly handed power-topology/source correction to the project team. It retains only the separate schematic-symbol mismatch work. The next power revision must resolve the 2S input connector budget, boost short-circuit protection, VIN contact current including UNO conversion losses, and compensation/thermal evidence before routed-board acceptance. No second power implementation was started.
+At 09:47–09:48 UTC the existing HAT session explicitly handed power-topology/source correction to huebot-team. It retains only the separate schematic-symbol mismatch work. The next power revision must resolve the 2S input connector budget, boost short-circuit protection, VIN contact current including UNO conversion losses, and compensation/thermal evidence before routed-board acceptance. No second power implementation was started.
 
-Unique lane identity now separates this HAT work from the unrelated win-8321 calibration session. No manufacturing files were sent, no order placed and no hardware state changed by this continuation.
+Existing tasks `w_e90ad4a8cb9f`, `w_2dd403a5f80d` and parent271 retain the work. The activity map and partial ce-net coverage were consumed; shared usage conservation acknowledged. Unique lane identity now separates this HAT work from the unrelated win-8321 calibration session. No manufacturing files were sent, no order placed and no hardware state changed by this continuation.
 
+Signed: huebot-team.

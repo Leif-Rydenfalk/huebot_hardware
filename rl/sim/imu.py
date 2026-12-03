@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Which way is up: the MPU-6050 on Huey, turned into the two things the walking policy was missing.
 
-The operator soldered an MPU-6050 onto the body plate on 2026-10-04 (wiring:
-`docs/IMU-MPU6050-WIRING-OPERATOR-2026-10-04.md`). Before it, the policy took its angular velocity and its
+Leif soldered an MPU-6050 onto the body plate on 2026-10-04 (wiring:
+`docs/IMU-MPU6050-WIRING-LEIF-2026-10-04.md`). Before it, the policy took its angular velocity and its
 gravity direction from a simulated duck running beside the real one, so Huey could step but could not
 balance: nothing told him which way up he was.
 
@@ -44,7 +44,8 @@ still reads level when Huey is level, and then feeds the policy roll where pitch
 sideways and falls over. `yaw` is the measurement that closes that, and it needs a nose-down tilt because
 a level robot carries no heading information at all. Until it has run, the mount file says
 `yaw_measured: false` and the balance gate (servo-bus-control tools/huey_balance.sh) refuses the real IMU.
-, yaw and the body-frame signs by the project team.
+
+Signed: huebot-team, yaw and the body-frame signs by huebot-team.
 """
 import argparse
 import json
@@ -311,7 +312,7 @@ class Imu:
 
 def cmd_scan(a):
     """Which bus, and which address. Both matter: the same sensor on the header and on the Qwiic socket is
-    two different I2C buses with one address, and the operator wired it to the header because no Qwiic cable was available."""
+    two different I2C buses with one address, and Leif wired it to the header because he had no Qwiic cable."""
     r = DaemonImu(a.url).scan()
     if not r.get("ok"):
         print(json.dumps(r, indent=1))
@@ -486,7 +487,7 @@ def cmd_arm(a):
     """Wait for the robot to be held still in the stand pose, then measure the mounting and the gyro bias
     and save, with no second command and no second hold.
 
-    The operator holds Huey once. Everything that needs a still robot has to come off that one hold, so this arms
+    Leif holds Huey once. Everything that needs a still robot has to come off that one hold, so this arms
     itself and fires on the first window that qualifies: `--still` seconds of stillness, and - when
     `--expect` is given - a gravity direction within `--within` degrees of where it should point when he
     is upright. Without `--expect` ANY still pose is accepted, which means a robot held still upside down
@@ -536,7 +537,7 @@ def cmd_arm(a):
 
     # Second hold, same command. A level hold CANNOT give a heading - there is no horizontal direction in
     # it to compare against - so the only way to measure one is to ask for a tilted pose. Asking inside the
-    # same command is the difference between interrupting the operator once and interrupting him twice.
+    # same command is the difference between interrupting Leif once and interrupting him twice.
     print("\nNOW TIP HUEY NOSE DOWN about 30 deg (beak toward the floor, no roll) and hold still for "
           "%.0f s. I am waiting and will fire by myself." % a.still, flush=True)
     imu2 = Imu(DaemonImu(a.url), a.mount)          # reload: R has just changed on disk
@@ -588,7 +589,7 @@ def rebias(R_new, R_old, b_old, mean_measured):
     vector in the OLD body frame, and writing it beside a new R silently rotates it away from the thing it
     cancels. Measured on the board 2026-10-05 00:36: `arm` wrote a 55 deg rotation beside a bias collected
     under identity, and a robot standing perfectly still then read 2.2 deg/s - just over the 2.0 deg/s
-    stillness gate, so the next hold could never fire and the operator would have held the pose for ever.
+    stillness gate, so the next hold could never fire and Leif would have held the pose for ever.
 
       mean_measured = R_old @ raw_mean - b_old   ->   raw_mean = R_old^T (mean_measured + b_old)
       b_new = R_new @ raw_mean

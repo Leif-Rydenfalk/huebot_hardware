@@ -10,7 +10,7 @@ The rule being tested, from UL.Silence.update():
     bus-wide quiet past QUIET_SECONDS                    -> still stops, because a stall is
       unsupervised time and is bounded, not forgiven
 
-Why it matters, measured on hardware 2026-10-05 03:42 (209 ticks, aliverun3): seven servos
+Why it matters, measured on hardware 2026-10-05 03:42 (209 ticks, aliveleif3): seven servos
 answered 97-99% each, none ever went dark, and the run died at t=4.18 s anyway because the old
 counter bumped on any tick with any hole in it. All seven went quiet together at t=4.10 -- a
 48.4 s bus stall the daemon logged and recovered from -- and the loop reported "3 missed replies
@@ -18,6 +18,8 @@ in a row" and dropped the robot on camera.
 
     python3 sim/test_silence_verdict.py          # expect every check green, exit 0
     python3 sim/test_silence_verdict.py --bite   # the old per-tick rule; every guard must go red
+
+Signed: huebot-team.
 """
 import os
 import sys
@@ -41,7 +43,7 @@ SHARED = {"a servo quiet for a full second stops the run",      # old rule stops
           "the run carries on when the bus returns",            # one good tick resets either counter
           "a bus that never comes back stops the run",          # both bound it; only the KIND differs
           # The scattered holes alone do NOT kill the old rule -- measured here, and worth knowing,
-          # because it means the 97-99% answer rate was never the thing that ended aliverun3. The
+          # because it means the 97-99% answer rate was never the thing that ended aliveleif3. The
           # stall was. The guard is the line after this one, which replays both halves.
           "the measured 98% part of the run is clean",
           # Both rules stop inside five seconds of a warm silence -- the old one because it stops
@@ -93,7 +95,7 @@ def main():
     ck("a bus answering everything is never a fault", why is None, "why=%s" % why)
 
     # --- THE MEASURED RUN, replayed whole ---------------------------------------------------------
-    # aliverun3's actual shape, both halves, because the first draft of this check replayed only
+    # aliveleif3's actual shape, both halves, because the first draft of this check replayed only
     # the scattered holes and the OLD rule survived it -- which meant the check did not reproduce
     # the failure it was written about. The run was 209 ticks of 97-99% answers (holes one tick
     # wide, never two of the same servo running together) and then, at t=4.10, every servo quiet at
@@ -158,7 +160,7 @@ def main():
     # --- the quiet budget shrinks when something was already warm ----------------------------------
     # .34.5's objection: a silent servo is the one most likely to be STALLED, and a stalled servo is
     # a resistive heater. Neither of us has measured the rise rate, so the budget keys off the last
-    # temperature actually read, at the operator's own 45 C resume threshold.
+    # temperature actually read, at Leif's own 45 C resume threshold.
     s = sil(quiet_s=60.0)
     for _ in range(int(10.0 / DT)):
         why, kind = s.update(tel([]), temp_max=None)

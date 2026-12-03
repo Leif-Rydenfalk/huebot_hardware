@@ -1,6 +1,7 @@
 # User unit on the UNO Q (linger is on): the leg walks again after any reboot or power cut.
 # Install: cp to ~/.config/systemd/user/, systemctl --user enable --now microduck-leg
 # Stop for good: touch /home/arduino/microduck-leg/STOP_FOREVER (the unit then exits cleanly and stays down).
+# Signed: huebot-team, 2026-10-03 (Leif 19:36: "the leg should be independent").
 [Unit]
 Description=Microduck left leg walks forever (leg_forever.sh)
 After=network.target

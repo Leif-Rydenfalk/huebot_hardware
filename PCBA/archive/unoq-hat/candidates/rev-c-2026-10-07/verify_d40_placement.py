@@ -2,6 +2,7 @@
 """Project candidate D40 onto the retained PCB using KiCad's placement kernel.
 
 Run with ce-pcb/bin/pcb. Read-only; bounding-box screening is not final DRC.
+Signed: huebot-team.
 """
 import hashlib
 import json
@@ -119,7 +120,7 @@ def main():
         "pads": pads,
         "nearest_clear_screening_positions": alternatives[:5],
         "limits": "No board saved or routed. Copper hits are conservative candidates, not measured clearance violations. Zones need refill and final candidate requires complete DRC and enclosure clearance.",
-        "author": "the project team",
+        "author": "huebot-team",
     }
     (ROOT / "out/d40-placement-check.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))

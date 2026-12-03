@@ -4,7 +4,7 @@
 Requires KiCad pad readbacks in ref/audit-2026-10-07. Reports every numbered
 connector contact, including no-connects. PASS here is limited to the named
 mapping check, never manufacturing, physical mating, or power-on acceptance.
-Author: the project team.
+Author: huebot-team.
 """
 import csv
 import hashlib
@@ -162,7 +162,7 @@ def main():
     trunk_map = trunk.all_pins()
     trunk_checks = [pcb['J12']['pads'][str(n)]['net'] == {'SDA':'CCI_SDA','SCL':'CCI_SCL'}.get(trunk_map[f'J1.{n}'], trunk_map[f'J1.{n}']) for n in range(1, 5)]
     result = {'verdict': 'FAIL' if counts['FAIL'] or mismatches else 'CANNOT DETERMINE', 'scope': 'Released Rev B interface audit; not physical verification',
-              'author': 'the project team', 'board_contact_count': len(rows), 'counts': counts,
+              'author': 'huebot-team', 'board_contact_count': len(rows), 'counts': counts,
               'design_to_pcb_mismatches': mismatches, 'board_contacts': rows,
               'external_port_contacts': ports, 'carrier_land_checks': geometry,
               'common_translation_mm': offset, 'camera_pin_matches': sum(camera),

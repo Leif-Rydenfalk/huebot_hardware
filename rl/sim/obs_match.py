@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Put the simulated Microduck and the real Huey side by side and compare what the network would see.
 
+Leif 2026-10-06 14:45: "Get the values in the simulation of the real Microduck and try to match that with the
+values that we get out from our sensors and servos. The data being fed to the neural network is not right, and
+that's why it's passing out."
+
 The sim duck stands at its home pose (POSE0) for --settle seconds under its own position servos; the real one
-stands where huey_joint holds it (the operator's zero). Both go through the SAME conversions the balance run uses
+stands where huey_joint holds it (Leif's zero). Both go through the SAME conversions the balance run uses
 (LegMap.to_rad with the run's calib, imu.Imu with imu_mount.json), and the 34 slots that come from the body
 are printed per slot: sim, real, difference. Nothing is written to a servo.
 

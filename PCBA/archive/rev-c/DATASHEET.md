@@ -1,6 +1,6 @@
 # Microduck electronics rev C — datasheet
 
-the project team · 2026-09-24 · `ce-designs/microduck/electronics/rev-c/`
+`huebot-team` · 2026-09-24 · `ce-designs/microduck/electronics/rev-c/`
 
 The reference sheet for the two custom boards, the bus they share and the battery that feeds
 them. Status, decisions and what blocks an order are in **[STATUS.md](STATUS.md)**.

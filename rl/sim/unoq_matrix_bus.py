@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Huey's whole servo bus on the UNO Q LED matrix: the stats face of 2026-10-03, mapped to today's servos.
 
-2026-10-04: fix the broken LED matrix animation and bring back the statistics view. The old face
+Leif 2026-10-04 17:56: "fix the animation on the led matrix its borken we need the old one that one is fucking
+awesome with the statistics. it showed real useful info and it looked so cool". The old face
 (sim/unoq_matrix_stats.py, docs/UNOQ-LED-MATRIX-STATS-2026-10-03.md) read the walking leg's live.json; since
 05:03 the sweep showed only the 3 hottest servos, and since the bus moved to servo-bus-control nothing fed it.
 
@@ -15,7 +16,7 @@ servo bus and, by default, never calls the MCU either: it writes the frame to ou
 and servo-bus-control sends it with mx_draw / set_led3_color on its own tick, so the MCU has one caller.
 Measured 2026-10-04 18:06: a second router client calling mx_draw at 4/s stalled every MCU method within 14 s
 (daemon note "bus stopped answering at 18:06:40", recovered 18:07:03 after this stopped). `--direct` keeps the old
-direct calls for a board with no daemon. Runs ON the board as microduck-matrix.service. the project team.
+direct calls for a board with no daemon. Runs ON the board as microduck-matrix.service. huebot-team.
 """
 import collections
 import json

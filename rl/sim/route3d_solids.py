@@ -25,8 +25,8 @@ because the jacket OD is CANNOT DETERMINE.
 import json, math, os, sys, time
 import numpy as np
 
-R = "ce-designs/microduck"
-sys.path.insert(0, "ce-cad")
+R = "~/dev/ce-workshop/ce-designs/microduck"
+sys.path.insert(0, "~/dev/ce-workshop/ce-cad")
 sys.path.insert(0, R + "/ce-connections/jst-eh-3pin/current/cad")
 from cecad.route import (Occupancy, fillet_corners, sweep_solid, sweep_polyline,
                          polyline_of, path_length)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """huey_reel.py: cut the rendered kitchen scenes (sim/huey_day.py --render) into one 20-40 s highlight reel.
 
-Done-when (2026-10-05): "MuJoCo kitchen scene with Huey running the pet
+Goal 297/301 done-when (huebot-team, 2026-10-05): "MuJoCo kitchen scene with Huey running the pet
 brain (wander, come to person, beg at learned feeding time, low-battery beeps), a 20-40 s video committed".
 
 Each segment is chosen from the scene's own measured state and sound log (out/sim/huey/day/<key>_summary.json), and

@@ -171,7 +171,7 @@ ORDER_MD = """# UNO Q hat rev {rev}: how to order it
 Two boards go on one order: the hat, and the little trunk IMU board that hangs
 off it on a cable. Everything a buyer needs is in this folder.
 
-Built and checked {date} by the project team with KiCad {kicad}:
+Built and checked {date} by huebot-team with KiCad {kicad}:
 ERC 0 errors ({erc_w} warnings), DRC 0 violations ({drc_w} warning), 0
 unconnected, 0 schematic parity. Every number on this page was read off the
 files beside it by `tools/order.py`, not typed.
@@ -216,7 +216,7 @@ will refuse the whole list rather than let a dead part through.
 
 ## Who to ask
 
-the project team, or the design doc
+huebot-team, or the design doc
 `docs/HAT-REV-{rev}-SENSORS-{date}.md` in ce-designs/microduck.
 """
 

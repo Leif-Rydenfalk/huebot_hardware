@@ -1,6 +1,6 @@
-# Huey accessory pack
+# Huey accessory pack (Black Friday, free with every kit)
 
-Printed add-ons for Huey: an antler clip and a phone stand.
+Asked by huebot-team (m:b77cf20c, m:c1f95b49) for business's Black Friday plan (`ecosystem/plan/revenue/huey-launch/BLACK-FRIDAY-PLAN-2026-10-22.md`: "a costume shell and a phone stand, printed on Ming's farm, under $1 of plastic"). The plan's referral terms give it to every friend who orders through a friends link.
 
 | part | what | A1, PLA, 0.2 mm (BambuStudio's own numbers via ce-slice) |
 |---|---|---|

@@ -1,15 +1,19 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
-"""huey_day.py: a day in Huey's life, in a MuJoCo kitchen, driven by Huey's own pet brain (
+"""huey_day.py: a day in Huey's life, in a MuJoCo kitchen, driven by Huey's own pet brain (Leif 2026-10-04 18:23).
+
+"i want to see it running around in a kitchen playing with a cat and getting petted and doing rolls and running
+and sleeping and asking for a charger - just like how a cat goes crazy when its hungry huey should go crazy when
+the battery is dying"
 
 What is real and what is scripted:
-  Huey      REAL. OUR model (sim/microduck_ours_allcollisions.xml) in the colours of the operator's painted Huey, under
+  Huey      REAL. OUR model (sim/microduck_ours_allcollisions.xml) in the colours of Leif's painted Huey, under
             Pollen's published walking + sitstand networks at 50 Hz. Nothing about Huey is keyframed. Its
             decisions come from pet/brain/engine.py (the code that runs on the UNO Q) at 10 Hz, through
             pet/duck/intent.py's Arbiter, exactly as on the robot.
   senses    SIMULATED from the physics state: camera = objects inside 70 deg / 3 m (dock marker 4.5 m) with a
             ray-cast occlusion check; ToF = a ray straight ahead at 6 cm height; IMU gyro = MuJoCo's gyro
             sensor; touch = the hand's geoms in contact with Huey OR the 4.3 head-servo rule; battery =
-            pet/brain/world.Battery (12.8 Wh pack from the operator, ESTIMATED draw), time-compressed per scene and said on screen.
+            pet/brain/world.Battery (12.8 Wh pack from Leif, ESTIMATED draw), time-compressed per scene and said on screen.
   world     SCRIPTED: the cat (mocap bodies with a procedural walk, sit, loaf and paw-bat; its paw physically
             hits the real ball), the person's hand, the clock and each scene's starting needs.
   sounds    pet/brain/beeps.py, the same procedural sounds the robot plays, mixed into each clip's audio at the
@@ -46,7 +50,7 @@ from common import CTRL_DT  # noqa: E402
 
 OUT = os.path.join(ROOT, "out", "sim", "huey", "day")
 
-# the operator's painted Huey, 2026-10-04 (docs/img/huey-painted-2026-10-04/IMG_7700-7702): poured marble paint in
+# Leif's painted Huey, 2026-10-04 (docs/img/huey-painted-2026-10-04/IMG_7700-7702): poured marble paint in
 # orange, mint, pink, lilac, sunflower yellow and white over every printed shell; black servos. MuJoCo's meshes
 # carry no UVs, so each printed part gets one of these colours (solid), not the marbling itself.
 PAINT = [(0.95, 0.47, 0.13), (0.50, 0.85, 0.78), (0.96, 0.64, 0.75), (0.60, 0.48, 0.85), (0.97, 0.77, 0.10),
@@ -625,7 +629,7 @@ def sc_cat(k):
 
 
 def sc_petted(k):
-    """evening, the operator is home; Huey wants company, walks to the hand, gets its head stroked, purrs."""
+    """evening, Leif is home; Huey wants company, walks to the hand, gets its head stroked, purrs."""
     k.set_huey(0.4, -0.2, math.pi * 0.8)
     k.brain.go("idle", Senses(t=0.0), "scene start")
     k.brain.needs.update(social=0.95, play=0.1, curiosity=0.1, sleepy=0.1)
@@ -830,14 +834,14 @@ def hud(img, title, r, W, H):
     d.text((gx, gy + 8 * cell + int(4 * s)), "LED face", font=F(int(14 * s)), fill=(200, 196, 190))
 
 
-VOICE_DIR = os.path.join(ROOT, "pet", "sounds", "jokes", "voice")  # jokes only, beeps on the speaker
+VOICE_DIR = os.path.join(ROOT, "pet", "sounds", "jokes", "voice")  # Leif 19:29: jokes only, beeps on the speaker
 VOICE_GAP_S = 9.0
 VOICE_AFTER = {"hungry_1": "hungry_1", "hungry_2": "hungry_2", "hungry_3": "hungry_3", "dying": "dying",
                "nom": "fed", "attention": "attention", "petted": "petted", "play": "play", "wake": "morning",
                "sleep": "night"}
 
 
-
+# Leif 19:29: "please not that girl voice. its too sexy haha ... just beeps is fine but keep it as a joke for later".
 # Off by default; HUEY_VOICE=1 brings the lines back for the joke.
 VOICE_ON = os.environ.get("HUEY_VOICE") == "1"
 

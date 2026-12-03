@@ -1,12 +1,12 @@
 # Two boards, one cable through the neck (electronics rev C)
 
-> **SUPERSEDED 2026-09-24 by [SIMPLE-2026-09-24/](SIMPLE-2026-09-24/README.md)** (the project team).
+> **SUPERSEDED 2026-09-24 by [SIMPLE-2026-09-24/](SIMPLE-2026-09-24/README.md)** (huebot-team).
 > This plan's premise is false. Pollen's RPI Robot HAT is published (Apache-2.0, `pollen-robotics/elec_RPI_Robot_HAT`) and its
 > JLCPCB fab package, BOM and pick-and-place are already in `research/cable-review-2026-09-09/PCB source files/Official HAT C1/`.
 > The IMU board has a routed community version (`fanhao375/microduck-replica` `hardware/imu_to_dxl/`) that takes the Feetech plug.
 > So we order both boards as published. Rev C (no codec, trunk board, one neck cable) is not drawn. Kept for the record only.
 
-2026-09-24 · the project team · answers problem 2 of `docs/review-2026-09-24/REVIEW-2026-09-24.md`
+2026-09-24 · huebot-team · answers problem 2 of `docs/review-ming-2026-09-24/REVIEW-MING-2026-09-24.md`
 
 ## The problem
 
@@ -96,7 +96,7 @@ NP-F550 batteries and charger, gamepad.
 ## Open checks (measured before anyone orders)
 
 1. **HD-1910 lead wire gauge** against the head chain's current (5 servos + ≈ 1.5 A for the
-   Radxa at 5 V). Needs the servo in hand; ties to `docs/CHECK-SERVO-PLUG-OPERATOR-2026-09-23.md`.
+   Radxa at 5 V). Needs the servo in hand; ties to `docs/CHECK-SERVO-PLUG-LEIF-2026-09-23.md`.
 2. **Stock and price** of MAX98357A, ICS-43434 and the MCU at LCSC: the LCSC API returned 403
    on 2026-09-24, so none is fetched. The JLCPCB BOM upload is the check.
 3. **Mic port**: the ICS-43434 is bottom-ported; the head shell needs a hole over it.

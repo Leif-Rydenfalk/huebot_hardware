@@ -230,7 +230,7 @@ problem: a 0.5 mm pitch pin reached across a corridor another net got to
 first. The fix is not more search. It is either a fourth copper layer or a
 floorplan where the codec's decoupling does not share a corridor with the
 microphone path, and both of those are the decision DESIGN.md already names
-and the operator has not made.
+and Leif has not made.
 
 Also open, unchanged from round 3 and both named in ORDER-NOTES.txt:
 

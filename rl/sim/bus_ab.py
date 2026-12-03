@@ -8,7 +8,7 @@ counters are read at the start and end of each arm and differenced.
 
 Two things this refuses to do, both learned the hard way on 2026-10-05:
 
-1. **It will not start measuring on a young daemon.** the project team built a wedge
+1. **It will not start measuring on a young daemon.** huebot-team built a wedge
    detector that fired on "stalls=0 wedges=0 timeouts=0" -- it had caught its own daemon starting
    up, because this daemon spends its first half-minute reading ok=false with a stall already
    counted, and only reaches ok=true at about 34 s. An instrument that cannot tell startup from the
@@ -22,6 +22,8 @@ Two things this refuses to do, both learned the hard way on 2026-10-05:
 
     python3 sim/bus_ab.py --arm-min 12          # the pair, about 25 minutes
     python3 sim/bus_ab.py --selftest            # the arithmetic and the refusals, no bus
+
+Signed: huebot-team.
 """
 import argparse
 import json
@@ -34,12 +36,12 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), "out", "huey-alive")
-HEALTH = "http://192.0.2.10:8938/api/health"
+HEALTH = "http://192.168.1.115:8938/api/health"
 FIELDS = ("timeouts", "stalls", "router_wedges", "recovers", "low_volt_events")
 
 
 def health(timeout=15):
-    """The daemon's counters, with the Mac's proxy out of the way -- 192.0.2.10 is not in
+    """The daemon's counters, with the Mac's proxy out of the way -- 192.168.1.115 is not in
     NO_PROXY here, and the proxy answers an empty-bodied 503 that looks like the board being down."""
     try:
         return json.load(urllib.request.build_opener(urllib.request.ProxyHandler({}))

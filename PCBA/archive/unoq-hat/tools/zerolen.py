@@ -1,6 +1,6 @@
 """zerolen.py - drop zero-length tracks, then DRC the board with the hat's own rules.
 
-    ce-pcb/bin/pcb electronics/unoq-hat/tools/zerolen.py <board.kicad_pcb>
+    ~/dev/ce-workshop/ce-pcb/bin/pcb electronics/unoq-hat/tools/zerolen.py <board.kicad_pcb>
 
 The Arduino CSI0 copy (board.py copy_csi0) leaves 0.0000 mm segments where an arc
 was split. KiCad reports each as track_dangling, and three of them as
@@ -16,7 +16,7 @@ import sys
 
 import pcbnew
 
-sys.path.insert(0, os.path.expanduser("ce-pcb"))
+sys.path.insert(0, os.path.expanduser("~/dev/ce-workshop/ce-pcb"))
 from cepcb import meter                                        # noqa: E402
 
 path = os.path.abspath(sys.argv[1])

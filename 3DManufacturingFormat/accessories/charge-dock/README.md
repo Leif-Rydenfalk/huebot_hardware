@@ -1,6 +1,7 @@
 # Huebot self-charging dock v0.1.2
 
-An automatic charging kit (2026-10-29): The robot walks onto the dock when its battery is low, charges, and walks off
+Leif 2026-10-29 00:56 CST (goal lead-10281850-942): "Some sort of automatic charging kit for the Microduck, so that it
+can charge itself and discharge itself". The robot walks onto the dock when its battery is low, charges, and walks off
 when it is full or told to.
 
 Status: **CAD done and inspected, plates sliced and validated for the office H2D, tag finder and robot wiring coded and
@@ -48,7 +49,7 @@ Wired end to end in [[repo:huey-robotd]] behind `[dock] enabled = true` in `/etc
 - **robotd** polls `media.dock`, ticks `dock::Dock` in the control loop only while the robot is up and walking, and
   sends its twist through the same safety gate as the pad. A person driving with the pad always wins.
 
-## v0.1.2 (print-fit fixes, 2026-10-30, the project team)
+## v0.1.2 (print-fit fixes, 2026-10-30, huebot-team)
 
 cad-inspect and mesh checks on v0.1.1 found three defects. v0.1.1 in `out/` is left as released; v0.1.2 is in
 `iterations/v0.1.2/out/`. The back cover is unchanged (use `out/back-cover*.stl`).
@@ -158,4 +159,4 @@ foot-contact switch.
 3. On the robot: set `[dock] enabled = true`, stick the tag, check `media.dock` ranges it (`range` vs a tape
    measure), then a supervised dock from 1 m.
 4. Measure: bus-volt step on the real charger, and whether the TP5100 terminates with the robot's idle load on it.
-5. Port the dock and cradle to `cad.solid` Parts (typed Rust kernel; needs a workstation, unreachable 2026-10-29).
+5. Port the dock and cradle to `cad.solid` Parts (typed Rust kernel; needs leif-desk, unreachable 2026-10-29).

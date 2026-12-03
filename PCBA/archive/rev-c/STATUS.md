@@ -1,6 +1,6 @@
 # Microduck electronics and custom PCB, status 2026-09-24
 
-the project team · repo `ce-designs/microduck` · folder `electronics/rev-c/`
+`huebot-team` · repo `ce-designs/microduck` · folder `electronics/rev-c/`
 
 This page merges four passes made today into one picture: the two-board design
 (`../TWO-BOARDS-REV-C.md`), the signal and pin budget (`../SIGNALS-PIN-BUDGET-REV-C.md`),
@@ -16,7 +16,7 @@ Diagrams: **[block diagram](block-diagram.svg)** · **[power tree](power-tree.sv
 
 ## 1. The answer first
 
-**The question was "is this amount of pins enough?". It is, with room. Pins were never the
+**Leif's question was "is this amount of pins enough?". It is, with room. Pins were never the
 problem. Current through the connectors is, and the fix costs one extra socket and one custom
 cable.**
 
@@ -67,7 +67,7 @@ tie them together.
 | B2 | **The trunk board does not exist.** `imu-to-dxl/board.py` is the starting point and is missing the battery contacts and the fused ports. | extend that file | a working session |
 | B3 | **The 5 V converter is not chosen** (§5). It decides the head board's floorplan. | one USB power meter inline with the Radxa while the policy runs | 15 min |
 | B4 | **The pack's internal resistance is unmeasured.** Every voltage in the fall table hangs on it. | a 3-servo stall step with a DMM on the pack terminals; R = dV/dI | 20 min |
-| B5 | **The Radxa header pitch is unverified.** The V1.12 schematic names the symbol `2X20-F-2MM`; the board places a 2.54 mm socket. If it is really 2.0 mm the whole hat is scrap. | one caliper across pins 1 and 3 of the board the operator already has | 1 min |
+| B5 | **The Radxa header pitch is unverified.** The V1.12 schematic names the symbol `2X20-F-2MM`; the board places a 2.54 mm socket. If it is really 2.0 mm the whole hat is scrap. | one caliper across pins 1 and 3 of the board Leif already has | 1 min |
 | B6 | **The HD-1910 lead pitch is unmeasured.** Six connectors on the order are drawn 2.0 mm. | one servo in hand, or a photo from Feetech with a scale | blocked until a servo exists |
 | B7 | **Joey has not answered.** Twelve questions in `../order-2026-09-24/JOEY-INSPECTION.md`; nine are things our own tools flagged and we cannot settle alone. | Joey | his turnaround |
 
@@ -159,7 +159,11 @@ Five things in that tree are decisions, not copies of rev B, and each is in §5.
 
 ---
 
-## 4. Is the pin count enough?
+## 4. Leif's question, answered plainly
+
+> *"how will this cable with this amount of pins from the hat control all of the 16 servos and get
+> the information from them in 50 hz — is it enough?"* and *"im not sure that this amount of pins
+> is enough"*
 
 **Data: yes, with 5.2x to spare.** The HD-1910 is a serial-bus servo, not a PWM servo. It does not
 need a pin each. Sixteen devices share three wires — ground, power, one data line — and each one
@@ -262,7 +266,7 @@ margin, and register 48 sets a torque limit. Keep one 10 A main fuse for hard sh
 PTC on the head board's converter feed, where the legitimate maximum is 2.02 A and a PTC cannot
 nuisance-trip.
 
-**One more thing worth telling the operator.** Pollen's "~1 h" runtime back-computes to 18.7 W = 2.53 A,
+**One more thing worth telling Leif.** Pollen's "~1 h" runtime back-computes to 18.7 W = 2.53 A,
 which matches the servos alone and leaves no room for the computer. With the Radxa on the same
 pack it is **35 minutes**, not an hour. 18.7 Wh ÷ 31.8 W.
 
@@ -328,10 +332,10 @@ per-contact rating of the housing.
 
 | step | what | who |
 |---|---|---|
-| 1 | Caliper across Radxa header pins 1 and 3 (B5) | the operator, 1 minute |
-| 2 | USB power meter inline with the Radxa while the policy runs (B3) | the operator, 15 minutes |
-| 3 | DMM on a freshly charged NP-F550; if it reads above 8.4 V a series Schottky goes in the tree | the operator, 60 seconds |
-| 4 | 3-servo stall step, log pack volts, R = dV/dI (B4) | the operator, 20 minutes — needs one servo |
+| 1 | Caliper across Radxa header pins 1 and 3 (B5) | Leif, 1 minute |
+| 2 | USB power meter inline with the Radxa while the policy runs (B3) | Leif, 15 minutes |
+| 3 | DMM on a freshly charged NP-F550; if it reads above 8.4 V a series Schottky goes in the tree | Leif, 60 seconds |
+| 4 | 3-servo stall step, log pack volts, R = dV/dI (B4) | Leif, 20 minutes — needs one servo |
 | 5 | Joey answers `../order-2026-09-24/JOEY-INSPECTION.md` | Joey |
 | 6 | Draw `robot-hat-revc/` and the trunk board; meter + KiCad DRC + gerbers | next session |
 | 7 | Upload gerbers to JLCPCB for the real bare-board and stencil price | after 6 |
@@ -347,7 +351,7 @@ the 5 V converter choice of §5.1, F1's size, the ground return, reverse polarit
 5 V node. Then the fab questions. Add one more to his list that is new today: **is the doubled
 6-pin neck connector the right answer to §4, or does he want a different connector family?**
 
-### What the operator hand-assembles at the workshop
+### What Leif hand-assembles at the workshop
 
 `../order-2026-09-24/HAND-ASSEMBLY.md` is the sequence. Short version: order a frameless
 0.12 mm stencil with the boards, one reflow pass for the whole top side, then through-hole by
@@ -412,7 +416,7 @@ gerbers do not exist.
 
 1. **The pack.** Items 1, 2 and 3. Every voltage in the fall table, F1's size, the converter
    choice and the neck gauge hang on a battery nobody has metered. Three measurements, under
-   30 minutes total, on a pack the operator already has.
+   30 minutes total, on a pack Leif already has.
 2. **The Radxa's current.** Item 4. It decides the converter, and the converter decides the head
    board's floorplan. One meter, 15 minutes.
 3. **A servo in hand.** Items 6, 7 and 8 close together, and one question sent with the servo order

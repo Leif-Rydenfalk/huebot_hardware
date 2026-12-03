@@ -1,6 +1,10 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
 """motion_render.py — the mechanics of OUR Microduck walking, filmed.
 
+Leif, 2026-09-02: "show me renders of the mechanics like our cad system walking,
+zoom in on joints as they move and the head kmvoing around and the legs moving
+around."
+
 Replays the recorded walk trajectory (out/sim/walk_ours_traj.npz, written by
 sim/run_policy.py: Pollen's BEST_alpha_walking.onnx at vx 0.25 m/s on
 sim/microduck_ours.xml, OUR rebuilt meshes) frame by frame through MuJoCo's

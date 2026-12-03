@@ -1,5 +1,5 @@
-port: /dev/cu.usbmodemXXXX at 1000000 baud
-scanning /dev/cu.usbmodemXXXX at 1000000 baud, ids 1..=20, Little endian
+port: /dev/cu.usbmodem5C842888141 at 1000000 baud
+scanning /dev/cu.usbmodem5C842888141 at 1000000 baud, ids 1..=20, Little endian
 
 0 device(s): []
 nothing answered. Check: power on the servo (4-8.4 V), the data pin is DATA and not GND (HD-1910 pin 1 is DATA, Dynamixel pin 1 is GND - see electronics/SIMPLE-2026-09-24/README.md §3), and the baud rate (--baud 115200 and --baud 500000 are worth one pass each).

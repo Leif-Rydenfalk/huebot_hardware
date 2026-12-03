@@ -1,4 +1,4 @@
-# EE files — the three deliverables (2026-09-02)
+# EE files — the three deliverables (Leif, 2026-09-02)
 
 Not one mixed diagram. Three files, each turning the previous into more detail,
 all authored as clean vector SVG straight from the measured netlist

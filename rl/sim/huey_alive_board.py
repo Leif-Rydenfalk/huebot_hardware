@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """huey_alive_board.py -- the behaviour loop on the UNO Q, with the servos. It does not end.
 
-Requirement (2026-10-05): constant, intelligent movement; it balances, walks and gets up on its own.
+Leif, 2026-10-05 02:27: "Why is he limp all the time? It should act like an animal." and "I want to
+see constant movement. I want to see it run around and do stuff, not just be lying there."
 
     # rehearse the whole thing with fake servos: NOTHING reaches the bus
     python3 sim/huey_alive_board.py --dry-run --seconds 30
@@ -26,7 +27,7 @@ Torque comes off for these, and only these:
     the IMU missing 10 reads in a row  (the net decides which way up he is; not on a stale one)
     3 missed replies in a row, or a position read that jumped further than a servo can move
     the STOP file, Ctrl-C, SIGTERM, or STOP ALL from anyone
-LOW VOLTAGE DOES NOT STOP HIM. The operator, 2026-10-05: a sagging pack slows Huey's moves, it does not end
+LOW VOLTAGE DOES NOT STOP HIM. Leif, 2026-10-05: a sagging pack slows Huey's moves, it does not end
 them. Under V_MIN the wander commands are scaled down and the get-up nets are left alone, because
 the one thing he must still be able to do on a tired pack is stand up.
 """
@@ -69,7 +70,7 @@ HOLD_MAX_UNREAD = 2
 HOLD_LOCK_DEADLINE = 50       # 1 s at 50 Hz
 
 OUT = os.path.join(common.ROOT, "out", "huey-alive")
-# below this the pack is tired: the wander slows down. It does NOT stop (the operator 2026-10-05)
+# below this the pack is tired: the wander slows down. It does NOT stop (Leif 2026-10-05)
 V_SLOW = UL.V_MIN
 SLOW_FLOOR = 0.35          # the slowest the wander is allowed to get, as a fraction of the command
 
@@ -290,7 +291,7 @@ class Senses:
         # at 50 Hz can outrun the sampler; only a repeat that OUTLASTS the staleness window counts.
         # This matters because the MPU-6050 stops sampling after every MCU app restart until
         # something asks it to, and the recovery ladder's cure for a stall IS an MCU app restart
-        # (the project team, 03:43: began false, bus -1, snapshot 7 minutes old
+        # (huebot-team, 03:43: began false, bus -1, snapshot 7 minutes old
         # while the sampler loop had run 21251 times). Its daemon-side re-arm closes the other end.
         # A sample handed to us by the goal door's reply, instead of one we fetch ourselves.
         # (sample dict, perf_counter when the reply arrived). The daemon has had the IMU in
@@ -731,9 +732,9 @@ def run(args):
             fresh = any(x.get("fresh_tel") for x in ok_t)
             quiet_why, quiet_kind = silence.update(tel, temp_max=temp_max)
 
-            # LOW VOLTAGE SLOWS, IT DOES NOT STOP (the operator 2026-10-05)
+            # LOW VOLTAGE SLOWS, IT DOES NOT STOP (Leif 2026-10-05)
             #
-            # --no-sag-slow removes the SLOWING for one bounded test and nothing else. the operator's rule
+            # --no-sag-slow removes the SLOWING for one bounded test and nothing else. Leif's rule
             # is that low voltage must slow him and never stop him; this does not make low voltage
             # stop him, it stops low voltage from slowing him, which is a different switch. It
             # exists because every roulade attempt tonight sagged the rail to 4.5-5.0 V and was

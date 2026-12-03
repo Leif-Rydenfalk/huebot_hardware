@@ -1,6 +1,7 @@
 """90 deg motion for every servo on the bus until /tmp/microduck-swing.stop exists (10 min cap).
 IDS empty: all servos share ID 1, so they swing together with broadcast writes (no reads possible).
-IDS set (e.g. 1,2,3): a wave, each servo a third of a cycle behind the last, direction reversing."""
+IDS set (e.g. 1,2,3): a wave, each servo a third of a cycle behind the last, direction reversing.
+Signed: huebot-team."""
 import math, os, sys, time
 IDS = [int(x) for x in (sys.argv[1].split(",") if len(sys.argv) > 1 and sys.argv[1] else [])]
 sys.argv = ["x", "none"]

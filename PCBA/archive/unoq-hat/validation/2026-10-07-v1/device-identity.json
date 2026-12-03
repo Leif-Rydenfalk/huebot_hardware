@@ -10,7 +10,7 @@
   "stdout": "2026-10-07T07:26:55Z\nArduino UnoQ\u0000\nMemTotal:        3755164 kB\nNAME                SIZE MODEL\nmmcblk0      31268536320 \nmmcblk0boot0     4194304 \nmmcblk0boot1     4194304 \nzram0         1922646016 \nBUTC42\n#address-cells\n#size-cells\n__symbols__\naliases\nchassis-type\nchosen\nclocks\ncompatible\ncpus\nfirmware\ngpio-keys\ninterrupt-parent\nleds\nmemory@40000000\nmodel\nmulti-led\nname\npmu\npsci\nregulator-anx-30\nregulator-vph-pwr\nremoteproc\nreserved-memory\nserial-number\nsmp2p-adsp\nsmp2p-mpss\nsoc@0\nsound\nthermal-zones\ntimer\nQRB2210\nSnapdragon\n1.0\n524\n",
   "stderr": "",
   "interpretation": "RAM and eMMC capacity consistent with ABX00173 4GB/32GB. PCB revision not exported in inspected device-tree root; soc0 revision identifies processor, not PCB. No physical label observed.",
-  "author": "the project team",
+  "author": "huebot-team",
   "dmi": {
     "observed_at": "2026-10-07T07:31:16.481191+00:00",
     "command": [

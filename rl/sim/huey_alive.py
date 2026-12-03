@@ -1,6 +1,10 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
 """huey_alive.py -- the behaviour loop in MuJoCo: get up, balance, wander, recover, get up again.
 
+Leif, 2026-10-05 02:27: "He should balance, he should be intelligent. He should walk around, move
+around. Why is he limp all the time? ... I want to see constant movement. I want to see it run
+around and do stuff, not just be lying there."
+
     sim/huey_alive.py --seconds 60 --video out/sim/videos/huey-alive-60s.mp4
     sim/huey_alive.py --seconds 20 --no-video          # measure only, ~40 s of wall clock
     sim/huey_alive.py --selftest                       # the brain's own checks, no physics
@@ -56,7 +60,7 @@ HD1910_RPM = 92.0       # no-load at 6.0 V, same sheet
 #     the same shove at 6.5 N           -> 87 to 121 deg, down, every phase
 #     any push of 2.5 N or more held for 0.6 s or longer -> down, every phase, 85 to 172 deg
 # So the two knocks are one of each KIND, not one of each size: a lean he holds (which is the
-# balancing the operator asked to see) and a shove that puts him down (which is the getting up).
+# balancing Leif asked to see) and a shove that puts him down (which is the getting up).
 KNOCKS = [(22.0, 2.0, 1.00, 1), (38.0, 6.5, 0.12, 1)]
 
 

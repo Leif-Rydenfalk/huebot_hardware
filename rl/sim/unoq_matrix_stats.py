@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Huey leg debug values on the UNO Q's own 13 x 8 LED matrix and RGB LED3, while the leg walks.
 
-Requirement (2026-10-03): every LED shows a real debug value, with gradients and meaningful blinking.
+Leif 2026-10-03 19:07: "use the aurdino led matrix as a output device for me to see statistics and power and
+torque and forces". 22:26: "put as much info as you can on the matrix ... like servo current". 22:38: "i want
+every single led to show an actual debug value. no useless animation. and gradients. proper blinking of them
+based on something valuable".
 
 So: all 104 pixels are values. Brightness 0..7 is the value on its scale (the gradient). A pixel blinks (2 Hz,
 on/off) only when its value is past a limit, and nothing else moves. Rows 6-7 scroll because they are history.
@@ -11,7 +14,7 @@ Map: TABLE below, one line per pixel; the legend doc is generated from the same 
 Runs ON the board (systemd user unit microduck-matrix.service), redraws the moment live.json changes (up to 20/s). Read-only on the leg: it reads
 out/unoq-leg/live.json (unoq_leg_real.py writes it every 10 ticks) and /proc; it never touches the servo bus.
 LED3: green = walking (live data < 2 s old), blue = resting between runs, white = stopped for good, red = any
-pixel is blinking.
+pixel is blinking. Signed: huebot-team, 2026-10-03.
 """
 import collections
 import json
@@ -79,7 +82,7 @@ HIST = [("history: total servo current A, newest right, 0.5 s per column (9 serv
         ("history: robot loop ms, newest right, 0.5 s per column", 0, 25, lambda v: v > BUDGET[0])]
 
 
-BUDGET = [20.0]   # ms one control tick may take: 20 / time_scale (24 ms in slow motion is fine)
+BUDGET = [20.0]   # ms one control tick may take: 20 / time_scale (Leif 23:02 "red error led is blinking": 24 ms in slow motion is fine)
 
 
 def level(v, lo, hi):
@@ -270,7 +273,7 @@ def legend():
 
 
 def rgb_for(alarm, fresh, now):
-    # LED3 always blinks 1 Hz in its state colour.
+    # Leif 2026-10-04 04:58 "always have the led blink animation": LED3 always blinks 1 Hz in its state colour.
     if int(now * 2) % 2:
         return (0, 0, 0)
     if alarm:

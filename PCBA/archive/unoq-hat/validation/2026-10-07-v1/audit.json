@@ -1,7 +1,7 @@
 {
   "verdict": "FAIL",
   "scope": "Released Rev B interface audit; not physical verification",
-  "author": "the project team",
+  "author": "huebot-team",
   "board_contact_count": 120,
   "counts": {
     "PASS": 55,

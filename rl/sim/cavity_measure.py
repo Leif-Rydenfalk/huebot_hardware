@@ -41,7 +41,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
-sys.path.insert(0, "ce-cad")
+sys.path.insert(0, "~/dev/ce-workshop/ce-cad")
 
 from cecad import meshslice                                  # noqa: E402
 

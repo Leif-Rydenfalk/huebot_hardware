@@ -1,7 +1,8 @@
 # Top head shell v0.4.4-own: the printed head top, made to print on its back
 
-Why: the K2 print of v0.4.3 had many holes, thin parts that nearly broke at support removal, and very thick areas.
-Same part frame and interfaces as v0.4.3-own (asm = (-y + 26.1, x, z + 231.115)). For injection moulding
+Why: Leif, holding the K2 print of v0.4.3 (2 Nov): "why are there so many holes in this design and so many parts
+which almost broke because of the support. we need to reinforce the thinnest parts. and in some places it's really
+thick". Same part frame and interfaces as v0.4.3-own (asm = (-y + 26.1, x, z + 231.115)). For injection moulding
 see v0.5.0-mould.
 
 ## Print

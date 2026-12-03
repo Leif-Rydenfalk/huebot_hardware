@@ -2,7 +2,7 @@
   "$cespice": 1,
   "kind": "verdict",
   "record": {
-    "source": "ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/power-revc.py",
+    "source": "~/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/power-revc.py",
     "source_sha256": "d9c336472994e952b4e6aee52520e7beae548a6a08b17098cd21bbc8f1b84825",
     "source_mtime_utc": "2026-09-24T22:14:38Z",
     "source_bytes": 15062,

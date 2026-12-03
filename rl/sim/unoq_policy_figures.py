@@ -8,7 +8,7 @@ fig1-loop-budget.png   the 20 ms control period split into observation, inferenc
 fig2-walk-per-case.png forward distance over 30 s, one panel per friction/latency case (seed 0), falls marked
 fig3-speed-falls.png   mean forward speed per case over 8 seeds, fall count written on each bar
 fig4-sim-frame.png     one MuJoCo frame of the +50 % friction, 21 ms latency walk at t = 15 s
-Every PNG is read back and refused if blank.
+Every PNG is read back and refused if blank. Written by huebot-team.
 """
 import json
 import os

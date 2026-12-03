@@ -1,6 +1,10 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
 """head_sweep.py — is the neck as dynamic as the real thing? MEASURE it.
 
+Leif, 2026-09-02: "is the neck of ours as dynamic? show me renders of the
+mechanics like our cad system walking, zoom in on joints as they move and the
+head kmvoing around and the legs moving around."
+
 The mechanics under test are Pollen's own MJCF (axes, ranges, gains, masses
 verbatim -- reference/pollen-microduck-rl/robot_walk.xml:181,194,203,216 and
 joints_properties.xml:23-31) with OUR rebuilt visual meshes swapped in
@@ -441,7 +445,7 @@ def main():
     }
     peak_ours = max(r["peak_velocity_run_deg_s"] for r in rows)
     verdict = {
-        "question": "Is our neck as dynamic as the original?",
+        "question": "Leif, 2026-09-02: 'is the neck of ours as dynamic?'",
         "answer": "PASS, with the scope stated below.",
         "what_it_rests_on": [
             "The head mechanism we render is Pollen's own: axes, joint ranges, damping, "
@@ -460,7 +464,8 @@ def main():
             "these videos asks more of the neck than the shipped servo can give."
             % (max(r["peak_actuator_torque_Nm"] for r in rows),
                max(rows, key=lambda r: r["peak_actuator_torque_Nm"])["joint"]),
-            "The 'stiff neck' Request.mechanics: sim/run_policy.py schedule() drives twist only and leaves cmd[3:7] at 0.",
+            "The 'stiff neck' Leif saw in the walk video was a ZERO head command, not the "
+            "mechanics: sim/run_policy.py schedule() drives twist only and leaves cmd[3:7] at 0.",
         ],
         "what_it_does_NOT_rest_on": [
             "It is not a claim that OUR head SHELL geometry matches the product - that is "

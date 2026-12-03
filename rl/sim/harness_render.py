@@ -15,9 +15,9 @@ speaker and the battery, in grey.
 """
 import json, math, os, sys, time
 
-R = "ce-designs/microduck"
-sys.path.insert(0, "ce-workshop")
-sys.path.insert(0, "ce-cad")
+R = "~/dev/ce-workshop/ce-designs/microduck"
+sys.path.insert(0, "~/dev/ce-workshop")
+sys.path.insert(0, "~/dev/ce-workshop/ce-cad")
 sys.path.insert(0, R + "/ce-connections/jst-eh-3pin/current/cad")
 LOG = open("/private/tmp/int-wiresolids/render.log", "a", buffering=1)
 

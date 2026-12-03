@@ -3,7 +3,7 @@
 Two boards go on one order: the hat, and the little trunk IMU board that hangs
 off it on a cable. Everything a buyer needs is in this folder.
 
-Built and checked 2026-10-04 by the project team with KiCad 10.0.6:
+Built and checked 2026-10-04 by huebot-team with KiCad 10.0.6:
 ERC 0 errors (3 warnings), DRC 0 violations (1 warning), 0
 unconnected, 0 schematic parity. Every number on this page was read off the
 files beside it by `tools/order.py`, not typed.
@@ -57,5 +57,5 @@ will refuse the whole list rather than let a dead part through.
 
 ## Who to ask
 
-the project team, or the design doc
+huebot-team, or the design doc
 `docs/HAT-REV-B-SENSORS-2026-10-04.md` in ce-designs/microduck.

@@ -321,9 +321,9 @@ So an absence here is never read as a pass:
 ## 10. Running it
 
 ```bash
-export CE_TRIAD_ROOT="ce-designs/microduck:ce-workshop"
-cd ce-designs/microduck/electronics/robot-hat-revb
-ce-spice/bin/spice run sim/spice-servo-bus.py ; echo $?
+export CE_TRIAD_ROOT="~/dev/ce-workshop/ce-designs/microduck:~/dev/ce-workshop"
+cd ~/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb
+~/dev/ce-workshop/ce-spice/bin/spice run sim/spice-servo-bus.py ; echo $?
 ```
 
 Exit 0 is PASS, 1 FAIL, 2 CANNOT DETERMINE. It writes

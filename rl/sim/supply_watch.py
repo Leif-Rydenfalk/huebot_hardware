@@ -2,7 +2,7 @@
 """Watch for the supply changing under Huey, without anyone having to tell us.
 
 Huey's blocker on 2026-10-05 is a brown-out: asking for real work drops the rail to 4.6 V and eight
-of ten servos stop answering. The operator has been asked to raise the supply limit or move him to his own
+of ten servos stop answering. Leif has been asked to raise the supply limit or move him to his own
 battery. Nobody will announce it. This polls for it.
 
 The measurement is a ONE-LEG LOAD PROBE at cap 500 -- the same shape as `halfleg1` this morning,
@@ -23,7 +23,7 @@ Three verdicts and CHANGED is the only one that stops the watch:
 Between probes the leg is LIMP -- every probe ends in `pose.py --release`, so nothing is held
 against gravity for ten minutes at a time.
 
-Signed the project team.
+Signed huebot-team.
 """
 import argparse
 import json

@@ -1,4 +1,4 @@
-# Candidate C, 2026-10-07, the project team. NOT FOR MANUFACTURE.
+# Candidate C, 2026-10-07, huebot-team. NOT FOR MANUFACTURE.
 # Three interrupt endpoints corrected to MCU PC7, PC9, PE4 (3.3V).
 # Power path, connectors, harness and firmware acceptance remain open.
 """hat_parts.py - the UNO Q head hat as ONE table: parts, nets, positions.

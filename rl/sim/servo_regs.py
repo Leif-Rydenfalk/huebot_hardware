@@ -16,7 +16,7 @@ registers move that frame, and when any of them changes, every count recorded be
     python3 sim/servo_regs.py --json
 
 Written because this was the third hand-rolled register read in one session
-(`eeprom_limits.py`, `ranges.py`, and one more about to be). Signed the project team.
+(`eeprom_limits.py`, `ranges.py`, and one more about to be). Signed huebot-team.
 """
 import argparse
 import json

@@ -41,7 +41,7 @@ import numpy as np
 import mujoco
 from scipy.spatial import cKDTree
 
-R = "ce-designs/microduck"
+R = "~/dev/ce-workshop/ce-designs/microduck"
 sys.path.insert(0, R + "/sim")
 OUT = R + "/out/wiring/pinch.json"
 OCC = "/private/tmp/int-wire3d/occ.npz"

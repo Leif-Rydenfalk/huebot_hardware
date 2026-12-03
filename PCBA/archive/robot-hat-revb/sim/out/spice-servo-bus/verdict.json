@@ -2,7 +2,7 @@
   "$cespice": 1,
   "kind": "verdict",
   "record": {
-    "source": "ce-designs/microduck/electronics/robot-hat-revb/sim/spice-servo-bus.py",
+    "source": "~/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/sim/spice-servo-bus.py",
     "source_sha256": "638ee362c8efa32504b0be6cd0601e32e50aaa8962f9a388112ca8782ad7994e",
     "source_mtime_utc": "2026-09-18T03:32:50Z",
     "source_bytes": 33212,

@@ -14,15 +14,16 @@ ToF interrupt remains PE8 EXTI8. USART3 PD8/PD9 remains the intended servo inter
 
 Pending gates: exact board revision and power circuitry, selected connector mating drawing and tolerances, power budgets and wiring, routed PCB parity/DRC, MCU firmware build, physical fit/continuity and powered tests. Firmware-reported Imola board version1.0 is hardcoded in the exact running U-Boot source; it does not identify physical PCB revision.
 
-Source: preserved Rev B in ../../hat_parts.py and ../../release/. Audit: ../../validation/2026-10-07-v1/HOLD.md.
+Source: preserved Rev B in ../../hat_parts.py and ../../release/. Audit: ../../validation/2026-10-07-v1/HOLD.md. Task w_2dd403a5f80d.
 
+Signed: huebot-team.
 
 [Installed core routing and candidate loader overlay](firmware/README.md). Serial3 alone uses the wrong pins; loader rebuild and dedicated firmware target are required.
 
 
 ## Production fit requirement, 7 October, 16:15
 
-The operator requires normal direct plug-on fit and states that this product will be sold. J1/J2 in the candidate source now select **GPEC212-3002A011C1AF**, the exact male header named by Arduino's official carrier schematic. C191721 is removed from the candidate selection; its LCSC fields are blank until an exact approved source is verified. No substitute is approved by footprint overlap alone.
+Leif requires normal direct plug-on fit and states that this product will be sold. J1/J2 in the candidate source now select **GPEC212-3002A011C1AF**, the exact male header named by Arduino's official carrier schematic. C191721 is removed from the candidate selection; its LCSC fields are blank until an exact approved source is verified. No substitute is approved by footprint overlap alone.
 
 Source: [Arduino carrier schematic](https://docs.arduino.cc/resources/schematics/ASX00085-schematics.pdf), JMEDIA_MALE and JMISC_MALE; [UNO Media Carrier](https://docs.arduino.cc/hardware/uno-media-carrier) documents direct stacking through JMEDIA/JMISC. Official UNO female reference: SM2554V6-2X30-SMT-G5-1-RT, as retained in the interface audit. This is a reference-design selection, not an independent qualification of supplied parts.
 
@@ -32,6 +33,7 @@ Release requires the exact connector suffix drawing and availability, contact en
 
 A powered-off physical sample must demonstrate correct orientation, complete seating, secure retention, continuity and absence of shorts before powered interface testing. This requires the actual UNO Q revision and selected headers; software identity and the existing XY overlay cannot close it. Electrical and manufacturing HOLD remains active. No sample order or external design disclosure was made.
 
+Signed: huebot-team.
 
 
 ## Manufacturing-readiness continuation, 7 October, 17:40
@@ -64,8 +66,9 @@ The current tool build registers the custom footprint library before the CLI reg
 
 Fresh TI PDF and Arduino web fetch receipts: [source metadata](../../ref/audit-2026-10-07/production-source-receipts.json). The Arduino HTML response was an app shell without extractable tutorial content; raw GitHub retrieval returned404. The browser search index supplied tutorial text, but this is weaker than a retrieved versioned document and does not supersede the preserved schematic/datasheet conflict. Family connector data and the official PDFs remain the auditable basis above.
 
+Activity map consumed through ce-durable wake; coverage partial. Shared usage snapshot refreshed, conservation acknowledged; no new model worker, factory contact, hardware action or fabrication release. Existing task271 retains ownership with this lane executing the correction work.
 
-
+Signed: huebot-team.
 
 
 ## Symbol export correction, 7 October, 17:59
@@ -74,8 +77,9 @@ Candidate KiCad ERC now reports zero violations. The exporter omitted inherited 
 
 Only the embedded Q1 library definition changed in the candidate schematic. A fresh KiCad netlist export compared equal across all 137 nets and every endpoint against the retained exported netlist. Interrupt checks still pass; the independent power check still fails. Zero ERC violations does not close the supply, physical-fit, PCB, firmware or manufacturing gates.
 
-Ownership reconciled from the 09:52:54Z and 09:56:17Z coordination messages: the project team owns candidate power-circuit changes; the project team owns this exporter correction. Task271 and w_e90ad4a8cb9f retain the manufacturing HOLD. No additional worker, hardware action or factory disclosure occurred. Existing activity-map partial coverage and quota conservation remain acknowledged.
+Ownership reconciled from the 09:52:54Z and 09:56:17Z coordination messages: huebot-team owns candidate power-circuit changes; huebot-team owns this exporter correction. Task271 and w_e90ad4a8cb9f retain the manufacturing HOLD. No additional worker, hardware action or factory disclosure occurred. Existing activity-map partial coverage and quota conservation remain acknowledged.
 
+Signed: huebot-team.
 
 
 ## Servo interface audit, 7 October, 18:07
@@ -90,6 +94,7 @@ Corrective design work must isolate the pull-up supply during power-off and qual
 
 No circuit was changed in this audit. The power owner receives the backfeed finding for sequencing design; this lane retains the interface audit. Manufacturing remains HOLD. Disk availability measured 106 MiB at 18:04; a small text export failed, then stdout extraction succeeded. No heavy build or render was started.
 
+Signed: huebot-team.
 
 
 ## Pull-up isolation correction, 7 October, 18:16
@@ -104,6 +109,7 @@ The proposed Nexperia 74LVC1G125 substitution was rejected: [its table 6](https:
 
 The schematic generator now writes portable entries for every used footprint library, rather than overwriting the table with only the custom library during a direct build. This keeps the direct regeneration path consistent with ERC. No power-owner work, live hardware, factory package or released RevB artifact was changed.
 
+Signed: huebot-team.
 
 
 ## D40 placement check, 7 October
@@ -116,6 +122,7 @@ This is a read-only projection onto the retained RevB PCB, not a routed candidat
 
 The [exact BAT54H datasheet](../../ref/audit-2026-10-07/bat54h.pdf) is now archived after successful curl retrieval; page 5 was inspected as an image. Its recommended land/paste geometry needs final comparison with the selected generic KiCad footprint before fabrication. Pin 1 cathode and pin 2 anode agree. That pin agreement alone does not close the land-pattern gate.
 
+Signed: huebot-team.
 
 
 ## D40 land-pattern correction, 7 October
@@ -126,6 +133,7 @@ KiCad native readback in [the placement result](out/d40-placement-check.json) ve
 
 Coordination at 10:29:30Z confirmed the power owner's resource request is QUEUED with no lease. Its checkpoint explicitly records that regulated VIN is not implemented. Parent microduck-assembly is reconciling continuation or ownership release; no duplicate power edit was started. Usage snapshot refreshed at 10:27:55Z: 87% Codex weekly allowance remaining in the observed bucket; provider coverage is partial. Conservation remains active.
 
+Signed: huebot-team.
 
 
 ## Complete candidate header regression, 7 October
@@ -136,6 +144,7 @@ This closes candidate contact-inventory coverage, not electrical qualification. 
 
 The preceding goal turn made verified footprint progress. This turn adds complete candidate mapping coverage without editing any circuit, manufacturing package or live hardware. Main power ownership and its queued resource request remain as last explicitly reconciled by microduck-assembly; queue state is not a claim that a worker is running. Manufacturing remains HOLD.
 
+Signed: huebot-team.
 
 
 ## HAT overlay compiled and read back offline, 7 October
@@ -144,6 +153,7 @@ The [firmware check](firmware/verify_overlay.py) now compiles a bounded device-t
 
 This is progress on the firmware interface gate, not a compiled loader or accepted HAT firmware. Full loader build, sketch integration, interrupt handling and physical communication remain open. Review also identified that the bench bus_release pull-down probe would assert transmit-low through the HAT's AUTO direction circuit; the [firmware handoff](firmware/README.md) records the required separate release behavior. Live calibration and servo firmware were untouched. Main power ownership remains separate and manufacturing remains HOLD.
 
+Signed: huebot-team.
 
 
 ## External IMU power contract and capacity recheck, 7 October
@@ -154,11 +164,12 @@ A fresh resource check reports 6.1 GiB free disk space, replacing the earlier EN
 
 The previous goal turn made verified offline device-tree progress. This turn resolved the suspected external-regulator conflict from the actual source and detected the resource-state change that may unblock the critical path. Full firmware, corrected power circuit, complete routed candidate and physical qualification are still incomplete. Manufacturing remains HOLD.
 
+Signed: huebot-team.
 
 
 ## Completion audit and blocked handoff, 7 October, 10:54 UTC
 
-Manufacturing readiness is blocked, not complete. The current power-checks.json still reports FAIL: two nominal 1 A header contacts feed the recommended 3 A UNO load, the amplifier shares the 3 A converter, and the netlist directly joins the buck output to the disputed USB rail without source isolation. The corrected power circuit remains owned by the project team; its accepted continuation or explicit ownership transfer is pending through microduck-assembly. No overlapping power edits are authorized by that coordination.
+Manufacturing readiness is blocked, not complete. The current power-checks.json still reports FAIL: two nominal 1 A header contacts feed the recommended 3 A UNO load, the amplifier shares the 3 A converter, and the netlist directly joins the buck output to the disputed USB rail without source isolation. The corrected power circuit remains owned by huebot-team under task w_e90ad4a8cb9f; its accepted continuation or explicit ownership transfer is pending through microduck-assembly. No overlapping power edits are authorized by that coordination.
 
 The 10:53 UTC resource read reports TIGHT: load 32.8 on eight cores, 41% free memory, 264 swap-ins/s and 6.6 GiB disk space. Disk capacity has recovered from ENOSPC, but this is not heavy-job admission. The queue still contains the existing power owner and this lane. No new lease or worker execution has been established. The inbox has no new continuation or release message.
 
@@ -166,3 +177,4 @@ Owned interface work has reached its documented verification limits: complete he
 
 Resume on accepted power-owner continuation or explicit transfer with the necessary build admission; integrate its reviewed circuit before routing and final electrical checks. Physical mating and powered prototype qualification must then supply the evidence online documentation cannot provide. Manufacturing and factory release remain HOLD. This checkpoint acknowledges the previously consumed activity map, reconciled ownership and usage conservation; no duplicate worker, hardware operation or factory send was made.
 
+Signed: huebot-team.

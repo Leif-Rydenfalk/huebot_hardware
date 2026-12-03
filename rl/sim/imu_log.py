@@ -5,7 +5,7 @@ looked up afterwards instead of being caught live.
 Why this exists (2026-10-05 02:17). The mounting rotation needs one reading taken while a camera shows
 Huey upright. Twice tonight the two missed each other: at 02:14 he sat upright and read 15 degrees off
 level, and by 02:16:55, when I finally took a frame and a reading together, he had fallen over and read
-92. Nobody is going to hold him (by choice), and a human cannot be asked to re-stage a
+92. Nobody is going to hold him (Leif: "i will not hold him"), and a human cannot be asked to re-stage a
 pose for the convenience of a measurement.
 
 So stop trying to be present at the right moment. Reading the IMU is free since the sample started riding
@@ -33,7 +33,7 @@ import time
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_URL = "http://192.0.2.10:8938"
+DEFAULT_URL = "http://192.168.1.115:8938"
 # The local HTTP proxy takes loopback out of NO_PROXY but not this LAN address, and urllib obeys it where
 # curl does not: measured 2026-10-04, imu.py reported "HTTP 503" while curl got 200 from the same door.
 OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))

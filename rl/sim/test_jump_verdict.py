@@ -15,6 +15,8 @@ earlier on identical settings.
 
     python3 sim/test_jump_verdict.py          # expect 11/11, exit 0
     python3 sim/test_jump_verdict.py --bite   # every guard must go red; the controls must not
+
+Signed: huebot-team.
 """
 import os
 import sys
@@ -139,7 +141,7 @@ def main():
        "ghosts=%d jump=%s" % (b.ghosts, b.jump))
 
     # --- the budget is a RATE, not a countdown -----------------------------------------------------
-    # Measured 2026-10-05 04:29: aliverun6 ran 13.12 s on hardware and ended on "13 corrupt reads,
+    # Measured 2026-10-05 04:29: aliveleif6 ran 13.12 s on hardware and ended on "13 corrupt reads,
     # over the budget of 12" -- about one per second, on a bus that was otherwise working and with
     # the robot still being driven. A cumulative budget on a loop meant to run forever is a
     # countdown, not a fault detector: any non-zero corruption rate exhausts it, so the run length

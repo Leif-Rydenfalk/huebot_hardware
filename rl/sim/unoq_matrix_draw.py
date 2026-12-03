@@ -1,6 +1,6 @@
 #!/Applications/FreeCAD.app/Contents/Resources/bin/python
 """Draw the UNO Q LED matrix from the board's own readback (out/unoq-leg/matrix_bus_last.json): every pixel at its
-brightness, its label and its raw value. A drawing, not a photo. the project team, 2026-10-04.
+brightness, its label and its raw value. A drawing, not a photo. huebot-team, 2026-10-04.
 
     unoq_matrix_draw.py matrix_bus_last.json out.png
 """

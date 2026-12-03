@@ -24,7 +24,7 @@ WHAT COUNTS AS HEALTHY, and why it is not just `ok`:
 It refuses rather than guesses. Health that cannot be read at all is CANNOT DETERMINE and exits 2,
 because "I could not reach the daemon" is not "the bus is broken" and must not be recorded as one.
 
-Signed the project team.
+Signed huebot-team.
 """
 import argparse
 import json

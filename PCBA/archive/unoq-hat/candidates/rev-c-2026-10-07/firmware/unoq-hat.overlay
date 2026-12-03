@@ -1,6 +1,6 @@
 /* Candidate only, not built or flashed. Apply after Arduino 0.90.0 variant.
  * Official UNO Q JMISC21 PD8 TX, JMISC17 PD9 RX; STM32U585 AF7.
- *
+ * Signed: huebot-team.
  */
 &usart3_rx_pd9 { bias-pull-up; };
 &usart3 {

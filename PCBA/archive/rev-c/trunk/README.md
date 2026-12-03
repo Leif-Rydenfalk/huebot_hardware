@@ -5,7 +5,7 @@ The battery end of the robot, drawn. Board 2 of rev C; the head board is
 contract between them is the six-conductor neck pinout in
 [`../DATASHEET.md`](../DATASHEET.md) §3.5, and it lands here as J1.
 
-Drawn 2026-09-25 by a second pass. Every part on it was checked
+Drawn 2026-09-25 by `huebot-team`'s child. Every part on it was checked
 live at LCSC the same day; nothing is typed from memory.
 
 | file | what it is |

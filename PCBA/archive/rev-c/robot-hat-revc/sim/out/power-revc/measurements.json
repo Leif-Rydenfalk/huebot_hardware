@@ -2,11 +2,11 @@
   "$cespice": 1,
   "kind": "measurements",
   "record": {
-    "source": "ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/power-revc.py",
+    "source": "~/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/power-revc.py",
     "example": "sim",
     "generated": "2026-09-25T06:24:30+08:00",
     "ngspice": "ngspice-47  (ngspice-47 : Circuit level simulation program)",
-    "outdir": "ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/out/power-revc",
+    "outdir": "~/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/out/power-revc",
     "scenarios": [
       {
         "circuit": "cont-emf66-rint20",

@@ -206,7 +206,7 @@ def main():
             r = by[w]
             # A zero SOMEBODY MEASURED ON THE JOINT outranks a zero derived from a range, always.
             # Without this guard the tool happily proposed moving left_hip_pitch by 78 degrees and
-            # left_ankle by 66, over zeros the operator set by hand on 2026-10-03 with the joints in the zero
+            # left_ankle by 66, over zeros Leif set by hand on 2026-10-03 with the joints in the zero
             # pose and a spread of 0 counts across 40 reads. Centring is a convenience; those were a
             # measurement. The rule: refit only a zero that is itself unmeasured, inherited from a
             # hand-held pose, or refuted by the joint's own travel.

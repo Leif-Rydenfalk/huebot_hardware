@@ -12,6 +12,8 @@ sits at its torque limit indefinitely, which is a heater, not a joint.
 
     python3 sim/test_held_joint.py          # expect every check green, exit 0
     python3 sim/test_held_joint.py --bite   # hold ignored; every guard must go red
+
+Signed: huebot-team.
 """
 import os
 import sys
