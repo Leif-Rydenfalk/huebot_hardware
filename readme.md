@@ -12,7 +12,7 @@ A 3D-printable biped built around the Arduino UNO Q (with a Radxa Zero 3W path i
 
 [Build guide](docs/BUILD_GUIDE.md) · [Bill of materials](BOM.md) · [Firmware](firmware/) · [Simulation](rl/) · [Roadmap](ROADMAP.md)
 
-<img src="media/v071-product-final/front34.png" alt="Render of Huebot: a white duck-shaped biped robot with a rounded head, black beak and black soles" width="540">
+<img src="media/v071-product-final/front34.png" alt="Grey CAD render of Huebot, a duck-shaped biped robot with a camera in its head" width="540">
 
 *Huebot v0.7.x, CAD render of the production geometry.*
 

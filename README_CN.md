@@ -12,7 +12,7 @@
 
 [组装指南](docs/BUILD_GUIDE.md) · [物料清单](BOM.md) · [固件](firmware/) · [仿真](rl/) · [路线图](ROADMAP.md)
 
-<img src="media/v071-product-final/front34.png" alt="Huebot 渲染图：白色鸭形双足机器人，黑色喙和脚底" width="540">
+<img src="media/v071-product-final/front34.png" alt="Huebot 灰色 CAD 渲染图" width="540">
 
 *Huebot v0.7.x，量产几何的 CAD 渲染图。*
 
