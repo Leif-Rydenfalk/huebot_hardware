@@ -1,0 +1,111 @@
+{
+  "focus": null,
+  "out": "/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand",
+  "parts": [
+    {
+      "name": "huey-phone-stand.stl",
+      "path": "/home/asdfghj/dev/microduck-ce/cad/accessory-pack/out/huey-phone-stand.stl",
+      "rgb": null
+    }
+  ],
+  "px": 900,
+  "turntable": 0,
+  "views": [
+    {
+      "dir": [
+        0,
+        -1,
+        0
+      ],
+      "name": "front",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        1,
+        0
+      ],
+      "name": "back",
+      "ortho": true
+    },
+    {
+      "dir": [
+        -1,
+        0,
+        0
+      ],
+      "name": "left",
+      "ortho": true
+    },
+    {
+      "dir": [
+        1,
+        0,
+        0
+      ],
+      "name": "right",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "name": "top",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        0,
+        -1
+      ],
+      "name": "bottom",
+      "ortho": true
+    },
+    {
+      "dir": [
+        1,
+        -1,
+        0.8
+      ],
+      "name": "iso"
+    },
+    {
+      "dir": [
+        -1,
+        1,
+        -0.8
+      ],
+      "name": "iso-under"
+    },
+    {
+      "cut": {
+        "at": 15.0,
+        "axis": "z",
+        "keep_positive": false
+      },
+      "dir": [
+        0.3,
+        -0.35,
+        1.0
+      ],
+      "name": "cut-z@15.0"
+    },
+    {
+      "cut": {
+        "at": 2.0,
+        "axis": "x",
+        "keep_positive": true
+      },
+      "dir": [
+        -1.0,
+        -0.35,
+        0.3
+      ],
+      "name": "cut-x@2.0"
+    }
+  ]
+}

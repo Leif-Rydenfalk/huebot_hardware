@@ -1,0 +1,77 @@
+{
+  "blank": [],
+  "bounds_mm": {
+    "max": [
+      76.0,
+      67.19999694824219,
+      30.0
+    ],
+    "min": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size": [
+      76.0,
+      67.19999694824219,
+      30.0
+    ]
+  },
+  "parts": [
+    "out/huey-phone-stand.stl"
+  ],
+  "sheet": "inspect-stand/sheet.png",
+  "triangles": 216,
+  "views": [
+    {
+      "file": "inspect-stand/front.png",
+      "ink": 0.2549,
+      "view": "front"
+    },
+    {
+      "file": "inspect-stand/back.png",
+      "ink": 0.2549,
+      "view": "back"
+    },
+    {
+      "file": "inspect-stand/left.png",
+      "ink": 0.2253,
+      "view": "left"
+    },
+    {
+      "file": "inspect-stand/right.png",
+      "ink": 0.2253,
+      "view": "right"
+    },
+    {
+      "file": "inspect-stand/top.png",
+      "ink": 0.081,
+      "view": "top"
+    },
+    {
+      "file": "inspect-stand/bottom.png",
+      "ink": 0.0809,
+      "view": "bottom"
+    },
+    {
+      "file": "inspect-stand/iso.png",
+      "ink": 0.1437,
+      "view": "iso"
+    },
+    {
+      "file": "inspect-stand/iso-under.png",
+      "ink": 0.1401,
+      "view": "iso-under"
+    },
+    {
+      "file": "inspect-stand/cut-z@15.0.png",
+      "ink": 0.0553,
+      "view": "cut-z@15.0"
+    },
+    {
+      "file": "inspect-stand/cut-x@2.0.png",
+      "ink": 0.1388,
+      "view": "cut-x@2.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+01:17.363  render           | Saved: '/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/front.png'
+wrote /home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/front.png
+01:17.657  render           | Saved: '/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/back.png'
+wrote /home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/back.png
+01:18.286  render           | Saved: '/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/left.png'
+wrote /home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/left.png
+01:18.715  render           | Saved: '/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/right.png'
+wrote /home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/right.png
+01:18.934  render           | Saved: '/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/top.png'
+wrote /home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/top.png
+01:19.325  render           | Saved: '/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/bottom.png'
+wrote /home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/bottom.png
+01:19.478  render           | Saved: '/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/iso.png'
+wrote /home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/iso.png
+01:19.631  render           | Saved: '/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/iso-under.png'
+wrote /home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/iso-under.png
+01:20.652  render           | Saved: '/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/cut-z@15.0.png'
+wrote /home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/cut-z@15.0.png
+01:20.956  render           | Saved: '/home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/cut-x@2.0.png'
+wrote /home/asdfghj/dev/microduck-ce/cad/accessory-pack/inspect-stand/cut-x@2.0.png
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:34:58)
+Timer 'STL Import' took 14.89 ms
+Timer 'STL Import' took 5.30 ms
+Timer 'STL Import' took 0.19 ms
+Timer 'STL Import' took 0.37 ms
+Timer 'STL Import' took 0.18 ms
+Timer 'STL Import' took 0.19 ms
+Timer 'STL Import' took 1.75 ms
+Timer 'STL Import' took 0.17 ms
+Timer 'STL Import' took 1.45 ms
+Timer 'STL Import' took 0.19 ms
+
+Blender quit
