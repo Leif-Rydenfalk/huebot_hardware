@@ -1,0 +1,83 @@
+{
+  "blank": [],
+  "bounds_mm": {
+    "max": [
+      47.79999923706055,
+      60.599998474121094,
+      7.599999904632568
+    ],
+    "min": [
+      -168.5,
+      -60.599998474121094,
+      0.0
+    ],
+    "size": [
+      216.3000030517578,
+      121.19999694824219,
+      7.599999904632568
+    ]
+  },
+  "parts": [
+    "cover-cradle-plate.stl"
+  ],
+  "sheet": "inspect-cover-cradle-plate/sheet.png",
+  "thin": [
+    "front: ink 0.0099",
+    "back: ink 0.0099",
+    "left: ink 0.0056",
+    "right: ink 0.0056"
+  ],
+  "triangles": 2632,
+  "views": [
+    {
+      "file": "inspect-cover-cradle-plate/front.png",
+      "ink": 0.0099,
+      "view": "front"
+    },
+    {
+      "file": "inspect-cover-cradle-plate/back.png",
+      "ink": 0.0099,
+      "view": "back"
+    },
+    {
+      "file": "inspect-cover-cradle-plate/left.png",
+      "ink": 0.0056,
+      "view": "left"
+    },
+    {
+      "file": "inspect-cover-cradle-plate/right.png",
+      "ink": 0.0056,
+      "view": "right"
+    },
+    {
+      "file": "inspect-cover-cradle-plate/top.png",
+      "ink": 0.2817,
+      "view": "top"
+    },
+    {
+      "file": "inspect-cover-cradle-plate/bottom.png",
+      "ink": 0.2817,
+      "view": "bottom"
+    },
+    {
+      "file": "inspect-cover-cradle-plate/iso.png",
+      "ink": 0.0752,
+      "view": "iso"
+    },
+    {
+      "file": "inspect-cover-cradle-plate/iso-under.png",
+      "ink": 0.0865,
+      "view": "iso-under"
+    },
+    {
+      "file": "inspect-cover-cradle-plate/cut-x@-60.3.png",
+      "ink": 0.0162,
+      "view": "cut-x@-60.3"
+    },
+    {
+      "file": "inspect-cover-cradle-plate/cut-z@3.8.png",
+      "ink": 0.1314,
+      "view": "cut-z@3.8"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+#!/bin/sh
+# huey-sim: run Huey in simulation with one command. How to use it: sim/HUEY-SIM.md
+#   sim/huey-sim walk  [--seconds 10] [--vx 0.25] ...   walking policy, headless MuJoCo, prints the measured numbers
+#   sim/huey-sim video                                   renders the last walk to out/sim/huey/huey_walk.mp4 (+ .gif)
+#   sim/huey-sim train-setup                             creates the trainer venv (Pollen microduck_rl, uv)
+#   sim/huey-sim train-smoke [--iters 3] [--envs 16]     a short CPU training run that proves the trainer starts
+set -eu
+HERE=$(cd "$(dirname "$0")" && pwd)
+DESIGN=$(dirname "$HERE")
+PY=${HUEY_SIM_PY:-/Applications/FreeCAD.app/Contents/Resources/bin/python}
+OUT=$DESIGN/out/sim/huey
+RL=${HUEY_RL_DIR:-$DESIGN/../microduckling/simulation/third-party/microduck_rl}
+cd "$DESIGN"
+mkdir -p "$OUT"
+cmd=${1:-walk}; [ $# -gt 0 ] && shift
+
+case "$cmd" in
+walk)
+  "$PY" sim/run_policy.py --policy walking --robot ours --seconds 10 --vx 0.25 \
+        --name huey_walk --out "$OUT" "$@" > "$OUT/huey_walk.log" 2>&1 || { cat "$OUT/huey_walk.log"; exit 1; }
+  "$PY" - "$OUT/huey_walk_summary.json" <<'EOF'
+import json, sys
+d = json.load(open(sys.argv[1]))
+c = d["command"]
+print(f"Huey walk, {d['seconds']} s at {d['control_hz']:.0f} Hz, command vx {c['vx']} m/s, policy {d['policy_file']}")
+print(f"  walked        {d['walked_m']:.3f} m (x {d['walked_x_m']:.3f}, y {d['walked_y_m']:.3f})")
+print(f"  mean speed    {d['mean_speed_m_s_commanded_window']:.3f} m/s in the commanded window")
+print(f"  yaw drift     {d['final_yaw_deg']:.1f} deg")
+print(f"  max tilt      {d['max_tilt_deg']:.1f} deg, fell: {d['fell']} ({d['fall_rule']})")
+print(f"  trunk height  min {d['trunk_z_m']['min']:.4f} m, end {d['trunk_z_m']['end']:.4f} m")
+print(f"  joint speed   max {d['max_joint_speed_rad_s']:.2f} rad/s ({d['max_joint_speed_joint']})")
+print(f"  limits        {len(d['joints_beyond_limit'])} joints beyond limit, {len(d['joints_within_1deg_of_limit'])} within 1 deg")
+print(f"  self contacts {d['contacts']['self_max']}, NaN: {d['nan']}")
+print(f"  summary       {sys.argv[1]}")
+sys.exit(1 if d["nan"] or d["fell"] else 0)
+EOF
+  ;;
+video)
+  [ -f "$OUT/huey_walk_traj.npz" ] || { echo "no walk yet: run sim/huey-sim walk first"; exit 2; }
+  MUJOCO_GL=${MUJOCO_GL:-glfw} "$PY" sim/render_video.py --traj "$OUT/huey_walk_traj.npz" \
+        --mp4 "$OUT/huey_walk.mp4" --gif "$OUT/huey_walk.gif" --png-dir "$OUT/frames" "$@"
+  ;;
+train-setup)
+  [ -d "$RL" ] || { echo "trainer not cloned at $RL; see sim/HUEY-SIM.md step 3"; exit 2; }
+  cd "$RL" && UV_HTTP_TIMEOUT=600 uv sync
+  ;;
+train-smoke)
+  [ -x "$RL/.venv/bin/python" ] || { echo "no trainer venv: run sim/huey-sim train-setup first"; exit 2; }
+  exec "$RL/.venv/bin/python" "$HERE/huey_train_smoke.py" "$@"
+  ;;
+*)
+  sed -n 2,7p "$0"; exit 2 ;;
+esac

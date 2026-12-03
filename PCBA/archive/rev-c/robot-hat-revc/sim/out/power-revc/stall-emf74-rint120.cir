@@ -1,0 +1,44 @@
+* rev C head power path at one operating point, stall
+* why: all 15 stalled at the nominal pack voltage
+* Each branch's servos draw at ONE node rather than distributed along the chain: optimistic for the servos further down, binding for the neck and the connector currents, which is what rows 8 and 9 turn on.
+* Copper and wire at 20 C: resistances scaled by 1.0000 from their 20 C values, 0.393 %/K.
+* const   emf_V = 7.4 V  [electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V]
+* ASSUMED r_pack_ohm = 0.12 ohm  [NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI]
+* ASSUMED r_trunk_fuse_ohm = 0.005 ohm  [the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet]
+* ASSUMED awg_lead = 22 AWG  [the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied — state the temperature if it matters]
+* ASSUMED len_leg_m = 0.25 m  [the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route]
+* const   awg_neck = 18 AWG  [rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied — state the temperature if it matters]
+* const   len_neck_m = 0.2 m  [../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw']
+* ASSUMED r_vh_contact_ohm = 0.01 ohm  [JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact]
+* const   r_fets_ohm = 0.012 ohm  [AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm]
+* ASSUMED r_plane_ohm = 0.0012 ohm  [the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve]
+* ASSUMED r_f1_ohm = 0.05 ohm  [the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max]
+* const   p_conv_in_W = 11.3636 W  [../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read]
+* const   r_servo_stall_ohm = 3.7 ohm  [research/hd1910-servo-2026-09-17/README.md section 2, from HD-1910-C001-spec-A0-20260907.pdf p.3/7, the 7.4 V column: 2 A stall at 7.4 V, so 3.70 ohm of winding, driver and internal wiring. Per servo]
+*
+vcell vcell 0 DC 7.4
+vipack vcell vcellb DC 0
+rint vcellb vpack 0.12
+rtrunk vpack vstar 0.005
+rlegout vstar vlegs 0.0132405548359
+rlegret glegs 0 0.0132405548359
+vineck vstar vnecka DC 0
+rneckhot vnecka vhead 0.00709477751367
+rneckret ghead gns 0.00709477751367
+vineckret gns 0 DC 0
+rfets vhead vsw 0.012
+rplanea vsw j3v 0.0012
+rplaneb vsw j4v 0.0012
+rca j3v va 0.01
+rcb j4v vb 0.01
+rf1 vsw f1b 0.05
+vif1 f1b convin DC 0
+bconv convin ghead i=11.363636/sqrt((v(convin)-v(ghead))*(v(convin)-v(ghead))+1)
+ehead_a vheada 0 va ghead 1
+ehead_b vheadb 0 vb ghead 1
+econv_d convd 0 convin ghead 1
+rlegsstall vlegs glegs 0.37
+rastall va ghead 1.23333333333
+rbstall vb ghead 1.85
+.tran 2e-06 0.0004 0
+.end

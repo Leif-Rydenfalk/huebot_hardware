@@ -1,0 +1,17 @@
+{
+  "scope": "Known servo pull-up topology, conditional backfeed and RC sensitivity only",
+  "verdict": "CANNOT DETERMINE",
+  "overall_manufacturing": "HOLD",
+  "known_topology_and_values": true,
+  "direct_resistor_backfeed_path": false,
+  "isolation_diode_polarity_verified": true,
+  "reversed_diode": false,
+  "reason": "D40 isolates the known resistor path; temperature, residual rail voltage, timing and PCB qualification remain open.",
+  "source_limits_25C_only": {
+    "BAT54H_max_reverse_uA_at_25V": 2,
+    "BAT54H_max_forward_V_at_10mA_pulsed": 0.4,
+    "limitation": "Manufacturer values at stated test conditions, not a full-temperature bus or rail test."
+  },
+  "netlist_sha256": "25c7f2b359d40d813b9571db0fd7e72adff844d65dae7767e791b6056c5acbda",
+  "author": "huebot-team"
+}

@@ -1,0 +1,55 @@
+Designator,Value,Footprint,LCSC Part #,Fitted,Side
+H1,M2.5,MountingHole:MountingHole_2.7mm_M2.5,,yes,top
+H2,M2.5,MountingHole:MountingHole_2.7mm_M2.5,,yes,top
+H3,M2.5,MountingHole:MountingHole_2.7mm_M2.5,,yes,top
+H4,M2.5,MountingHole:MountingHole_2.7mm_M2.5,,yes,top
+J3,TE 292133-3 head branch A (id30-32),robot_hat_revc:AMP_CT_292133-3_Vertical,C590678,yes,top
+J4,TE 292133-3 head branch B (id33-34),robot_hat_revc:AMP_CT_292133-3_Vertical,C590678,yes,top
+J7,TE 292133-3 bench bus tap,robot_hat_revc:AMP_CT_292133-3_Vertical,C590678,yes,top
+J2,JST B6P-VH neck feed 6P 3.96 mm,Connector_JST:JST_VH_B6P-VH_1x06_P3.96mm_Vertical,C160314,yes,top
+Q2,"AON6407 P-ch, input side",Package_SO:PowerPAK_SO-8_Single,C13899,yes,top
+Q3,"AON6407 P-ch, load side",Package_SO:PowerPAK_SO-8_Single,C13899,yes,top
+JP2,head power OFF when bridged,Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,,yes,top
+R20,100k gate pull-down,Resistor_SMD:R_0402_1005Metric,C25741,yes,top
+C20,100nF gate soft-start,Capacitor_SMD:C_0402_1005Metric,C307331,yes,top
+F1,SMD1812P300TF/16 PTC 3 A,Fuse:Fuse_1812_4532Metric,C702820,yes,top
+U1,TPS62933DRLR 3.8-30V 3A,Package_TO_SOT_SMD:SOT-583-8,C3200405,yes,top
+L1,FNR6045S6R8MT 6.8uH 4.3A,robot_hat_revc:FNR6045_6.0x6.0mm,C168072,yes,top
+C1,10uF 25V Cin,Capacitor_SMD:C_1206_3216Metric,C77090,yes,top
+C2,10uF 25V Cin,Capacitor_SMD:C_1206_3216Metric,C77090,yes,top
+C3,100nF Cin,Capacitor_SMD:C_0402_1005Metric,C307331,yes,top
+C4,22uF 25V Cout,Capacitor_SMD:C_1210_3225Metric,C52306,yes,top
+C6,100nF bootstrap,Capacitor_SMD:C_0402_1005Metric,C307331,yes,top
+C7,10nF soft-start,Capacitor_SMD:C_0402_1005Metric,C60133,yes,top
+R27,523k FB top,Resistor_SMD:R_0402_1005Metric,C27011,yes,top
+R28,100k FB bottom,Resistor_SMD:R_0402_1005Metric,C25741,yes,top
+C5,10uF 25V bulk at the feed,Capacitor_SMD:C_1206_3216Metric,C77090,yes,top
+TP1,V5,TestPoint:TestPoint_Pad_D1.0mm,,yes,top
+TP2,VBAT_SW,TestPoint:TestPoint_Pad_D1.0mm,,yes,top
+U2,SN74LVC1G126DBVR TX driver,Package_TO_SOT_SMD:SOT-23-5,C7834,yes,top
+U3,SN74LVC1G125DBVR RX buffer,Package_TO_SOT_SMD:SOT-23-5,C23654,yes,top
+Q1,MMBT3906 auto-direction,Package_TO_SOT_SMD:SOT-23,C727128,yes,top
+JP1,bridged 1-2 = AUTO,Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm_NumberLabels,,yes,top
+C12,100nF U2,Capacitor_SMD:C_0402_1005Metric,C307331,yes,top
+R5,20k TXEN_AUTO pull-down,Resistor_SMD:R_0402_1005Metric,C25765,yes,top
+C13,100nF U3,Capacitor_SMD:C_0402_1005Metric,C307331,yes,top
+R1,10k bus pull-up,Resistor_SMD:R_0402_1005Metric,C25744,yes,top
+R7,1k auto-mode pull-up,Resistor_SMD:R_0402_1005Metric,C11702,yes,top
+R2,10k TXEN pull-down,Resistor_SMD:R_0402_1005Metric,C25744,yes,top
+R3,10k RX pull-up,Resistor_SMD:R_0402_1005Metric,C25744,yes,top
+R4,10k Q1 base,Resistor_SMD:R_0402_1005Metric,C25744,yes,top
+R6,33R bus series,Resistor_SMD:R_0402_1005Metric,C25105,yes,top
+D1,BZT52C5V1S 5V1 clamp,Diode_SMD:D_SOD-323,C151348,yes,top
+TP3,dxl/DATA,TestPoint:TestPoint_Pad_D1.0mm,,yes,top
+J5,JST BM06B-SRSS-TB ToF 6P,Connector_JST:JST_SH_BM06B-SRSS-TB_1x06-1MP_P1.00mm_Vertical,C160392,yes,top
+C10,10uF 3V3 bulk,Capacitor_SMD:C_0805_2012Metric,C15850,yes,top
+C11,100nF 3V3,Capacitor_SMD:C_0402_1005Metric,C307331,yes,top
+U4,MAX98357AETE+T,Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm,C910544,yes,top
+C14,100nF U4 VDD,Capacitor_SMD:C_0402_1005Metric,C307331,yes,top
+C15,10uF U4 VDD,Capacitor_SMD:C_0805_2012Metric,C15850,yes,top
+R22,620k SD_MODE mono mix,Resistor_SMD:R_0402_1005Metric,C270590,yes,top
+J6,JST B2B-PH-K speaker 8 ohm,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,C5251182,yes,top
+U5,ICS-43434 mic,Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm,C5656610,yes,bottom
+C16,100nF mic VDD,Capacitor_SMD:C_0402_1005Metric,C307331,yes,bottom
+R23,100k SD pull-down,Resistor_SMD:R_0402_1005Metric,C25741,yes,bottom
+J1,2x20 socket 2.54 mm (Radxa Zero 3W),Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical,C5124634,yes,bottom

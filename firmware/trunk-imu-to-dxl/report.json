@@ -1,0 +1,635 @@
+{
+  "firmware_repository": "ScrapMeta/microduck-diy",
+  "commit": "14ebc239f8f4fae2e287a554e4b6f60afa1359e2",
+  "original_pollen_firmware": "CANNOT DETERMINE; community replacement explicitly labels diagnostic layout its own extension",
+  "counter_as_sensor_freshness": "FAIL:30 empty-FIFO polls advance counter while quaternion and live status remain unchanged",
+  "gyro_read_failure": "FAIL as acquisition health: poll returns success, counter advances, status remains3",
+  "counter_rollover": [
+    65535,
+    0,
+    1
+  ],
+  "registers": [
+    {
+      "address": 0,
+      "bytes": 2,
+      "encoding": "u16LE",
+      "meaning": "model number10200"
+    },
+    {
+      "address": 2,
+      "bytes": 1,
+      "encoding": "u8",
+      "meaning": "firmware version1"
+    },
+    {
+      "address": 7,
+      "bytes": 1,
+      "encoding": "u8",
+      "meaning": "ID200"
+    },
+    {
+      "address": 8,
+      "bytes": 1,
+      "encoding": "u8",
+      "meaning": "baud encoding3"
+    },
+    {
+      "address": 9,
+      "bytes": 1,
+      "encoding": "u8",
+      "meaning": "return delay initialized0"
+    },
+    {
+      "address": 124,
+      "bytes": 6,
+      "encoding": "i16LE x3",
+      "meaning": "gyro rawXYZ"
+    },
+    {
+      "address": 130,
+      "bytes": 6,
+      "encoding": "binary16LE x3",
+      "meaning": "SFLP quaternionXYZ"
+    },
+    {
+      "address": 136,
+      "bytes": 2,
+      "encoding": "u16LE",
+      "meaning": "successful-poll heartbeat modulo65536; not new-sample counter"
+    },
+    {
+      "address": 138,
+      "bytes": 1,
+      "encoding": "u8",
+      "meaning": "bit0present/probe; bit1latched SFLP-live; bit2written on configuration failure but ordinary poll overwrites status"
+    },
+    {
+      "address": 139,
+      "bytes": 1,
+      "encoding": "u8",
+      "meaning": "reserved zero"
+    },
+    {
+      "address": 140,
+      "bytes": 2,
+      "encoding": "i16LE",
+      "meaning": "accel rawX"
+    },
+    {
+      "address": 142,
+      "bytes": 2,
+      "encoding": "i16LE",
+      "meaning": "accel rawY; Z not packed"
+    }
+  ],
+  "build": {
+    "text_bytes": 4348,
+    "data_bytes": 0,
+    "bss_bytes": 1512,
+    "bss_detail": {
+      "variables": 488,
+      "reserved_heap": 1024
+    },
+    "toolchain": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623",
+    "artifacts": {
+      "imu_to_dxl.bin": "431e5a26fc3ed1c35b4990ca40978ffee96f1e698e6e406ab59392b16bd5dc90",
+      "imu_to_dxl.elf": "cbf7a41c9b2a5e9be5410a3c94e17d116413fc0c59f6d743526bacfca66b5e3c"
+    }
+  },
+  "probe_rows": [
+    {
+      "scenario": "new_sflp",
+      "index": 0,
+      "poll_success": 1,
+      "counter": 1,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 1,
+      "poll_success": 1,
+      "counter": 2,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 2,
+      "poll_success": 1,
+      "counter": 3,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 3,
+      "poll_success": 1,
+      "counter": 4,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 4,
+      "poll_success": 1,
+      "counter": 5,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 5,
+      "poll_success": 1,
+      "counter": 6,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 6,
+      "poll_success": 1,
+      "counter": 7,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 7,
+      "poll_success": 1,
+      "counter": 8,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 8,
+      "poll_success": 1,
+      "counter": 9,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 9,
+      "poll_success": 1,
+      "counter": 10,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 10,
+      "poll_success": 1,
+      "counter": 11,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 11,
+      "poll_success": 1,
+      "counter": 12,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 12,
+      "poll_success": 1,
+      "counter": 13,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 13,
+      "poll_success": 1,
+      "counter": 14,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 14,
+      "poll_success": 1,
+      "counter": 15,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 15,
+      "poll_success": 1,
+      "counter": 16,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 16,
+      "poll_success": 1,
+      "counter": 17,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 17,
+      "poll_success": 1,
+      "counter": 18,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 18,
+      "poll_success": 1,
+      "counter": 19,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 19,
+      "poll_success": 1,
+      "counter": 20,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 20,
+      "poll_success": 1,
+      "counter": 21,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 21,
+      "poll_success": 1,
+      "counter": 22,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 22,
+      "poll_success": 1,
+      "counter": 23,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 23,
+      "poll_success": 1,
+      "counter": 24,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 24,
+      "poll_success": 1,
+      "counter": 25,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 25,
+      "poll_success": 1,
+      "counter": 26,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 26,
+      "poll_success": 1,
+      "counter": 27,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 27,
+      "poll_success": 1,
+      "counter": 28,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 28,
+      "poll_success": 1,
+      "counter": 29,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 29,
+      "poll_success": 1,
+      "counter": 30,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "empty_fifo",
+      "index": 30,
+      "poll_success": 1,
+      "counter": 31,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "gyro_read_failure",
+      "index": 31,
+      "poll_success": 1,
+      "counter": 32,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "rollover",
+      "index": 32,
+      "poll_success": 1,
+      "counter": 65535,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "rollover",
+      "index": 33,
+      "poll_success": 1,
+      "counter": 0,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    },
+    {
+      "scenario": "rollover",
+      "index": 34,
+      "poll_success": 1,
+      "counter": 1,
+      "status": 3,
+      "quat_x": 0,
+      "quat_y": 14760,
+      "quat_z": 0
+    }
+  ],
+  "board": {
+    "source": "electronics/imu-to-dxl/out/fab/microduck_imu_to_dxl.kicad_pcb",
+    "sha256": "2601c25827fe860cc7c4376145e3940f665181dc447fe6637fa6ad1d9c8ecfc0",
+    "components": [
+      {
+        "reference": "U1",
+        "value": "LSM6DSV16X",
+        "pads": [
+          {
+            "pin": "1",
+            "net": "SPI_MISO"
+          },
+          {
+            "pin": "2",
+            "net": "GND"
+          },
+          {
+            "pin": "3",
+            "net": "GND"
+          },
+          {
+            "pin": "4",
+            "net": "IMU_INT1"
+          },
+          {
+            "pin": "5",
+            "net": "V3V3"
+          },
+          {
+            "pin": "6",
+            "net": "GND"
+          },
+          {
+            "pin": "7",
+            "net": "GND"
+          },
+          {
+            "pin": "8",
+            "net": "V3V3"
+          },
+          {
+            "pin": "9",
+            "net": null
+          },
+          {
+            "pin": "10",
+            "net": "V3V3"
+          },
+          {
+            "pin": "11",
+            "net": "V3V3"
+          },
+          {
+            "pin": "12",
+            "net": "SPI_NSS"
+          },
+          {
+            "pin": "13",
+            "net": "SPI_SCK"
+          },
+          {
+            "pin": "14",
+            "net": "SPI_MOSI"
+          }
+        ]
+      },
+      {
+        "reference": "U2",
+        "value": "STM32G031F6P6",
+        "pads": [
+          {
+            "pin": "1",
+            "net": null
+          },
+          {
+            "pin": "2",
+            "net": null
+          },
+          {
+            "pin": "3",
+            "net": null
+          },
+          {
+            "pin": "4",
+            "net": "V3V3"
+          },
+          {
+            "pin": "5",
+            "net": "GND"
+          },
+          {
+            "pin": "6",
+            "net": "NRST"
+          },
+          {
+            "pin": "7",
+            "net": "DIR"
+          },
+          {
+            "pin": "8",
+            "net": "IMU_INT1"
+          },
+          {
+            "pin": "9",
+            "net": "MCU_TX"
+          },
+          {
+            "pin": "10",
+            "net": "MCU_RX"
+          },
+          {
+            "pin": "11",
+            "net": "SPI_NSS"
+          },
+          {
+            "pin": "12",
+            "net": "SPI_SCK"
+          },
+          {
+            "pin": "13",
+            "net": "SPI_MISO"
+          },
+          {
+            "pin": "14",
+            "net": "SPI_MOSI"
+          },
+          {
+            "pin": "15",
+            "net": null
+          },
+          {
+            "pin": "16",
+            "net": null
+          },
+          {
+            "pin": "17",
+            "net": null
+          },
+          {
+            "pin": "18",
+            "net": "SWDIO"
+          },
+          {
+            "pin": "19",
+            "net": "SWCLK"
+          },
+          {
+            "pin": "20",
+            "net": null
+          }
+        ]
+      },
+      {
+        "reference": "U3",
+        "value": "74LVC1G125",
+        "pads": [
+          {
+            "pin": "1",
+            "net": "DIR"
+          },
+          {
+            "pin": "2",
+            "net": "MCU_TX"
+          },
+          {
+            "pin": "3",
+            "net": "GND"
+          },
+          {
+            "pin": "4",
+            "net": "DXL_DRV"
+          },
+          {
+            "pin": "5",
+            "net": "V3V3"
+          }
+        ]
+      }
+    ],
+    "scope": "Local reconstructed candidate, not original Pollen board or fabricated-unit proof",
+    "compatibility": "FAIL: local PA0/pin7=DIR, PA1/pin8=IMU_INT1; source firmware uses PA1=DIR and PA0=IMU_INT",
+    "firmware_target": "STM32G031F8P6,64KiB flash linker; local candidate value STM32G031F6P6"
+  }
+}

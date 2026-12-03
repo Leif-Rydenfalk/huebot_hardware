@@ -1,0 +1,220 @@
+{
+ "cases": [
+  {
+   "id": "beam-thigh",
+   "model": "beam",
+   "params": [
+    {
+     "name": "force_n",
+     "value": 6.9
+    },
+    {
+     "name": "length_mm",
+     "value": 35
+    },
+    {
+     "name": "width_mm",
+     "value": 12
+    },
+    {
+     "name": "height_mm",
+     "value": 5
+    },
+    {
+     "name": "modulus_gpa",
+     "value": 3.5
+    },
+    {
+     "name": "yield_mpa",
+     "value": 50
+    },
+    {
+     "name": "max_deflection_mm",
+     "value": 0.3
+    },
+    {
+     "name": "safety",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "beam-hip-bracket",
+   "model": "beam",
+   "params": [
+    {
+     "name": "force_n",
+     "value": 6.9
+    },
+    {
+     "name": "length_mm",
+     "value": 30
+    },
+    {
+     "name": "width_mm",
+     "value": 14
+    },
+    {
+     "name": "height_mm",
+     "value": 2.5
+    },
+    {
+     "name": "modulus_gpa",
+     "value": 3.5
+    },
+    {
+     "name": "yield_mpa",
+     "value": 50
+    },
+    {
+     "name": "max_deflection_mm",
+     "value": 0.5
+    },
+    {
+     "name": "safety",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "thermal-servo-buck",
+   "model": "thermal",
+   "params": [
+    {
+     "name": "power_w",
+     "value": 1.4
+    },
+    {
+     "name": "theta_ja_c_per_w",
+     "value": 40
+    },
+    {
+     "name": "ambient_c",
+     "value": 45
+    },
+    {
+     "name": "tj_max_c",
+     "value": 125
+    }
+   ]
+  },
+  {
+   "id": "thermal-servo-hbridge",
+   "model": "thermal",
+   "params": [
+    {
+     "name": "power_w",
+     "value": 0.2
+    },
+    {
+     "name": "theta_ja_c_per_w",
+     "value": 200
+    },
+    {
+     "name": "ambient_c",
+     "value": 50
+    },
+    {
+     "name": "tj_max_c",
+     "value": 150
+    }
+   ]
+  },
+  {
+   "id": "trace-servo-rail",
+   "model": "trace",
+   "params": [
+    {
+     "name": "current_a",
+     "value": 5.2
+    },
+    {
+     "name": "width_mm",
+     "value": 3.5
+    },
+    {
+     "name": "copper_oz",
+     "value": 1
+    },
+    {
+     "name": "temp_rise_c",
+     "value": 10
+    },
+    {
+     "name": "external",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "report": {
+  "checks": [
+   {
+    "case": "beam-thigh",
+    "formula": "F L^3 / (3 E I)",
+    "limit": 0.3,
+    "pass": true,
+    "quantity": "deflection",
+    "unit": "mm",
+    "value": 0.225
+   },
+   {
+    "case": "beam-thigh",
+    "formula": "F L (h/2) / I <= yield / safety",
+    "limit": 25.0,
+    "pass": true,
+    "quantity": "bending stress",
+    "unit": "MPa",
+    "value": 4.83
+   },
+   {
+    "case": "beam-hip-bracket",
+    "formula": "F L^3 / (3 E I)",
+    "limit": 0.5,
+    "pass": false,
+    "quantity": "deflection",
+    "unit": "mm",
+    "value": 0.973
+   },
+   {
+    "case": "beam-hip-bracket",
+    "formula": "F L (h/2) / I <= yield / safety",
+    "limit": 25.0,
+    "pass": true,
+    "quantity": "bending stress",
+    "unit": "MPa",
+    "value": 14.194
+   },
+   {
+    "case": "thermal-servo-buck",
+    "formula": "Ta + P theta-JA",
+    "limit": 125.0,
+    "pass": true,
+    "quantity": "junction temperature",
+    "unit": "C",
+    "value": 101.0
+   },
+   {
+    "case": "thermal-servo-hbridge",
+    "formula": "Ta + P theta-JA",
+    "limit": 150.0,
+    "pass": true,
+    "quantity": "junction temperature",
+    "unit": "C",
+    "value": 90.0
+   },
+   {
+    "case": "trace-servo-rail",
+    "formula": "IPC-2221 width for the current",
+    "limit": 2.919,
+    "pass": true,
+    "quantity": "trace width",
+    "unit": "mm (min)",
+    "value": 3.5
+   }
+  ],
+  "not_simulated": [],
+  "part": "microduckling",
+  "pass": false
+ }
+}

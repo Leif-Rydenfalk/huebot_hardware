@@ -1,0 +1,74 @@
+{
+ "evidence": "checked",
+ "ok": true,
+ "refs": [
+  {
+   "kind": "cell",
+   "label": "pcb.netlist ERC",
+   "to": "pcb.netlist/Check"
+  }
+ ],
+ "rules": [
+  {
+   "checked": 9,
+   "holds": true,
+   "rule": "part-has-pin-table",
+   "says": "every component's part is in the library with a pin table"
+  },
+  {
+   "checked": 23,
+   "holds": true,
+   "rule": "pin-exists",
+   "says": "every net pin exists in its part's pin table"
+  },
+  {
+   "checked": 23,
+   "holds": true,
+   "rule": "pin-on-one-net",
+   "says": "no pin sits on two nets"
+  },
+  {
+   "checked": 6,
+   "holds": true,
+   "rule": "no-single-pin-net",
+   "says": "every net joins at least two pins"
+  },
+  {
+   "checked": 6,
+   "holds": true,
+   "rule": "one-driver-per-net",
+   "says": "no net has two outputs or two power outputs"
+  },
+  {
+   "checked": 2,
+   "holds": true,
+   "rule": "supply-in-range",
+   "says": "every power pin sits on a rail inside its datasheet range"
+  },
+  {
+   "checked": 2,
+   "holds": true,
+   "rule": "rail-driven",
+   "says": "every net with power inputs has a power output"
+  },
+  {
+   "checked": 1,
+   "holds": true,
+   "rule": "decoupling",
+   "says": "every IC supply pin has its own capacitor from that rail to ground"
+  },
+  {
+   "checked": 0,
+   "holds": true,
+   "rule": "pull-up",
+   "says": "every open-drain or I2C net has a resistor up to a supply rail"
+  },
+  {
+   "checked": 24,
+   "holds": true,
+   "rule": "all-pins-connected",
+   "says": "every pin is on a net or marked no-connect on purpose"
+  }
+ ],
+ "violations": []
+}

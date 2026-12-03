@@ -1,0 +1,14 @@
+# Huey: every servo sweeps 5 deg at 1 deg/s all night (Leif 2026-10-04 04:58). Stop: touch ~/microduck-leg/STOP_SWEEP
+[Unit]
+Description=Huey all servos slow 5 deg sweep (servo_sweep_forever.py)
+After=default.target
+
+[Service]
+WorkingDirectory=/home/arduino/microduck-leg
+Environment=PYTHONPATH=py
+ExecStart=/usr/bin/python3 -u /home/arduino/microduck-leg/sim/servo_sweep_forever.py
+Restart=on-failure
+RestartSec=20
+
+[Install]
+WantedBy=default.target

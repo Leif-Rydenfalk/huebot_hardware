@@ -1,0 +1,19 @@
+# Contributing
+
+Start with a small, reproducible issue or focused pull request. Documentation corrections, translations, reproducible build reports and hardware measurements are welcome.
+
+## Report a problem
+
+Include repository commit, print set and board revision, servo model, host environment, exact steps, expected result and observed result. For firmware issues add the bus log; for simulation add the script, model file and MuJoCo version; for hardware add the affected part and labelled photos. Remove credentials and private data.
+
+## Propose a change
+
+1. Branch from the revision you tested and explain the problem.
+2. Keep the change focused. Preserve upstream attribution and existing license files.
+3. Update the relevant instructions and project entry points when behavior changes.
+4. State exactly what was checked: documentation only, simulation, bench test or real-robot test. Include failures and untested environments.
+5. For a hardware change, identify the revision and its effect on fit, wiring and calibration. For a part change, add an inspection sheet (six sides, two iso views, two section cuts).
+
+Submit only material you have permission to contribute under the applicable terms in [LICENSING.md](LICENSING.md). Identify the source and license of any upstream or third-party material you include.
+
+Use clear, respectful communication and credit the people whose work you build on. For commercial licensing or private reports, open an issue asking for a private contact. There is no promised support response time.

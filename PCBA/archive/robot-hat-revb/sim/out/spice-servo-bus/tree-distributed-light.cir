@@ -1,0 +1,62 @@
+* robot-hat rev B servo bus at 1 Mbps
+* why: the light end: least load and least damping, which is where ringing and overshoot live rather than where slowness does
+* const   rdrv_high_ohm = 29.1667 ohm  [TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.5: VOH min 2.3 V at IOH = -24 mA, VCC = 3 V. (3.0 - 2.3) / 0.024]
+* const   rdrv_low_ohm = 22.9167 ohm  [TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.5: VOL max 0.55 V at IOL = 24 mA, VCC = 3 V. 0.55 / 0.024]
+* const   ci_lvc_pF = 4 pF  [TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf) and TI SN74LVC1G125 datasheet SCES223U, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g125-SCES223.pdf (sha256 65afa3f9...994e4c), section 5.5: Ci = 4 pF typ at VI = VCC or GND, VCC = 3.3 V]
+* const   vih_servo_V = 2 V  [Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 'Signal high Voltage | 2V-5V']
+* const   vil_servo_V = 0.45 V  [Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 'Signal Low Voltage | 0.0V-0.45V']
+* const   bit_ns = 1000 ns  [1 Mbps, HD-1910-C001 default baud (research/hd1910-servo-2026-09-17/README.md section 3)]
+* ASSUMED c_servo_in_pF = 10 pF  [the HD-1910-C001 spec sheet states no input capacitance (its page 7/7 gives levels and 1 kHz update rate only), so this is swept over 10 to 30 pF per DESIGN.md 6.2 and the task. An LCR meter on one servo lead replaces it]
+* ASSUMED c_clamp_pF = 0 pF  [D1 is BZT52C5V1S-7-F, Diodes, SOD-323 (LCSC C151348 page fetched 2026-09-18). Its own datasheet was not obtained; the same maker's 500 mW SOD-123 family MMSZ5221B-MMSZ5259B (DS18010 Rev 28-2, research/bzt52c-zener-2026-09-18/, Figure 4 Total Capacitance vs Nominal Zener Voltage, TJ 25 C, f 1 MHz) puts a 5.1 V zener near 90 pF at VR = 1 V. Swept 0 to 100 pF]
+* ASSUMED cable_z0_ohm = 150 ohm  [electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: Z0 swept 60 to 150 ohm. No TDR has been run on a servo lead]
+* ASSUMED cable_delay_ns_per_m = 4 ns/m  [electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: delay swept 4 to 6 ns/m]
+* const   cable_length_m = 1.155 m  [wiring/CABLES.md, the 2026-09-02 measure.py run: hop lengths 35, 60, 50, 165, 35, 120 mm down the head string and 40, 65, 125, 20, 95 mm down each leg, 1155 mm of chain in all]
+* const   r6_ohm = 0 ohm  [R6, the 0402 series link between the buffer node and J3.1/J4.1. notes/04-skeptic.md S4 demand 3: run 6.2 at 0, 33 and 150 ohm and choose the fitted value from the result]
+* const   r_pullup_ohm = 10000 ohm  [R1. DESIGN.md R8: 10 k in pin-7 mode, 1 k in auto mode]
+* ASSUMED t_driver_edge_ns = 2 ns  [SCES224S gives tpd (1 to 4.5 ns at 3.3 V) and an INPUT slew limit, and no output transition time. Swept 1 to 4 ns: a fast edge is the pessimistic case for ringing and the optimistic one for rise time, so both ends are run]
+* ASSUMED c_board_pF = 1.4 pF  [22.23 + 9.97 = 32.20 mm of 0.25 mm track (measured 2026-09-18 off out/microduck_head_board_revb.kicad_pcb through ce-pcb/bin/pcb (pcbnew GetLength per track, summed per net)) as microstrip over the B.Cu pour: w/h = 0.25/1.53, er 4.3 assumed for FR-4, Z0 = (87/sqrt(er+1.41))*ln(5.98h/(0.8w+t)) = 133 ohm and eps_eff 3.0, so 43 pF/m x 32.2 mm = 1.4 pF. The stackup and er are not from a fetched JLCPCB page]
+*
+vcc vcc 0 DC 3.3
+vch ctlh 0 PWL(0 0 9.99e-07 0 1.001e-06 3.3 1.999e-06 3.3 2.001e-06 0 4e-06 0)
+vcl ctll 0 PWL(0 3.3 9.99e-07 3.3 1.001e-06 0 1.999e-06 0 2.001e-06 3.3 2.999e-06 3.3 3.001e-06 0 4e-06 0)
+vu2_sense vcc u2_mid DC 0
+bu2h u2_mid y i=(v(u2_mid)-v(y))*v(ctlh)/3.3/29.166667
+bu2l y 0 i=v(y)*v(ctll)/3.3/22.916667
+rpu vcc y 10000
+cboard y 0 1.4e-12
+cu3in y 0 4e-12
+r6 y data 0.001
+cd1 data 0 0
+thn34 data 0 n34 0 Z0=150 TD=1.4e-10
+thn33 n34 0 n33 0 Z0=150 TD=2.4e-10
+thn32 n33 0 n32 0 Z0=150 TD=2e-10
+thn31 n32 0 n31 0 Z0=150 TD=6.6e-10
+thn30 n31 0 n30 0 Z0=150 TD=1.4e-10
+thhub n30 0 hub 0 Z0=150 TD=4.8e-10
+tln20 hub 0 n20 0 Z0=150 TD=1.6e-10
+tln21 n20 0 n21 0 Z0=150 TD=2.6e-10
+tln22 n21 0 n22 0 Z0=150 TD=5e-10
+tln23 n22 0 n23 0 Z0=150 TD=8e-11
+tln24 n23 0 n24 0 Z0=150 TD=3.8e-10
+trn10 hub 0 n10 0 Z0=150 TD=1.6e-10
+trn11 n10 0 n11 0 Z0=150 TD=2.6e-10
+trn12 n11 0 n12 0 Z0=150 TD=5e-10
+trn13 n12 0 n13 0 Z0=150 TD=8e-11
+trn14 n13 0 n14 0 Z0=150 TD=3.8e-10
+ctn34 n34 0 1e-11
+ctn33 n33 0 1e-11
+ctn32 n32 0 1e-11
+ctn31 n31 0 1e-11
+ctn30 n30 0 1e-11
+ctn20 n20 0 1e-11
+ctn21 n21 0 1e-11
+ctn22 n22 0 1e-11
+ctn23 n23 0 1e-11
+ctn24 n24 0 1e-11
+ctn10 n10 0 1e-11
+ctn11 n11 0 1e-11
+ctn12 n12 0 1e-11
+ctn13 n13 0 1e-11
+ctn14 n14 0 1e-11
+.tran 1e-10 2.6e-06 0 4e-11
+.end

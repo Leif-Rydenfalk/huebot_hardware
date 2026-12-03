@@ -1,0 +1,32 @@
+rev C head board power simulation, 15 scenarios, 7 limits each
+scenarios all-limits-pass: 2 of 15
+assertions: {'PASS': 84, 'FAIL': 21}  (total 105)
+
+i_branch_a_A       {'PASS': 14, 'FAIL': 1}
+      FAIL stall-emf66-rint50         4.113
+i_branch_b_A       {'PASS': 15}
+i_f1_A             {'PASS': 12, 'FAIL': 3}
+      FAIL cont-emf66-rint250         10.46
+      FAIL stall-emf66-rint250        4.428
+      FAIL headstall-emf66-rint250    6.064
+i_neck_contact_A   {'PASS': 14, 'FAIL': 1}
+      FAIL cont-emf66-rint250         7.48
+p_fets_W           {'PASS': 14, 'FAIL': 1}
+      FAIL cont-emf66-rint250         2.686
+v_conv_in_V        {'PASS': 12, 'FAIL': 3}
+      FAIL cont-emf66-rint250         -0.425
+      FAIL stall-emf66-rint250        2.363
+      FAIL headstall-emf66-rint250    1.585
+v_head_servo_V     {'PASS': 3, 'FAIL': 12}
+      FAIL cont-emf66-rint30          5.861
+      FAIL cont-emf66-rint50          5.544
+      FAIL cont-emf66-rint120         4.373
+      FAIL cont-emf66-rint250         0.068
+      FAIL cont-emf74-rint120         5.238
+      FAIL cont-emf66-hot60           4.368
+      FAIL stall-emf66-rint120        3.984
+      FAIL stall-emf66-rint250        2.562
+      FAIL stall-emf74-rint120        4.539
+      FAIL stall-emf66-hot60          3.989
+      FAIL headstall-emf66-rint120    4.174
+      FAIL headstall-emf66-rint250    1.871

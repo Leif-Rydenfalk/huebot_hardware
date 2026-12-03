@@ -1,0 +1,20 @@
+* robot-hat rev B servo bus at 1 Mbps
+* why: the driver model must reproduce SCES224S's own VOH figure under SCES224S's own load and its own 3.0 V, or nothing downstream of it means anything
+* const   rdrv_high_ohm = 29.1667 ohm  [TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.5: VOH min 2.3 V at IOH = -24 mA, VCC = 3 V. (3.0 - 2.3) / 0.024]
+* const   rdrv_low_ohm = 22.9167 ohm  [TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.5: VOL max 0.55 V at IOL = 24 mA, VCC = 3 V. 0.55 / 0.024]
+* const   ci_lvc_pF = 4 pF  [TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf) and TI SN74LVC1G125 datasheet SCES223U, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g125-SCES223.pdf (sha256 65afa3f9...994e4c), section 5.5: Ci = 4 pF typ at VI = VCC or GND, VCC = 3.3 V]
+* const   vih_servo_V = 2 V  [Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 'Signal high Voltage | 2V-5V']
+* const   vil_servo_V = 0.45 V  [Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 'Signal Low Voltage | 0.0V-0.45V']
+* const   bit_ns = 1000 ns  [1 Mbps, HD-1910-C001 default baud (research/hd1910-servo-2026-09-17/README.md section 3)]
+* const   vcc_test_V = 3 V  [TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.5: the -24 mA and 24 mA rows are specified at VCC = 3 V, not at 3.3 V]
+* const   load_ohm = 95.8333 ohm  [TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.5: the load that draws -24 mA at the stated VOH. High side: 2.3 V across it to ground. Low side: the rest of the 3.0 V rail above 0.55 V]
+*
+vcc vcc 0 DC 3
+vch ctlh 0 PWL(0 3 1.999e-06 3 2.001e-06 0 3e-06 0)
+vcl ctll 0 PWL(0 0 3e-06 0)
+vu2_sense vcc u2_mid DC 0
+bu2h u2_mid y i=(v(u2_mid)-v(y))*v(ctlh)/3/29.166667
+bu2l y 0 i=v(y)*v(ctll)/3/22.916667
+rload y 0 95.8333333333
+.tran 1e-09 1.5e-06 0 5e-09
+.end

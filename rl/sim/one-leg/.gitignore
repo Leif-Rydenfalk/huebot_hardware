@@ -1,0 +1,4 @@
+.venv/
+out/*/ckpt*.pt
+out/*/ckpt.tmp
+out/*/*.log

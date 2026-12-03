@@ -1,0 +1,80 @@
+{
+  "blank": [],
+  "bounds_mm": {
+    "max": [
+      117.09001922607422,
+      122.0,
+      281.4614562988281
+    ],
+    "min": [
+      -150.0,
+      -122.0,
+      0.0
+    ],
+    "size": [
+      267.09002685546875,
+      244.0,
+      281.4614562988281
+    ]
+  },
+  "parts": [
+    "dock.stl",
+    "back-cover.stl",
+    "/tmp/docked-robot.stl"
+  ],
+  "sheet": "inspect-docked/sheet.png",
+  "thin": [],
+  "triangles": 1322452,
+  "views": [
+    {
+      "file": "inspect-docked/front.png",
+      "ink": 0.2023,
+      "view": "front"
+    },
+    {
+      "file": "inspect-docked/back.png",
+      "ink": 0.2024,
+      "view": "back"
+    },
+    {
+      "file": "inspect-docked/left.png",
+      "ink": 0.2514,
+      "view": "left"
+    },
+    {
+      "file": "inspect-docked/right.png",
+      "ink": 0.2514,
+      "view": "right"
+    },
+    {
+      "file": "inspect-docked/top.png",
+      "ink": 0.3635,
+      "view": "top"
+    },
+    {
+      "file": "inspect-docked/bottom.png",
+      "ink": 0.3635,
+      "view": "bottom"
+    },
+    {
+      "file": "inspect-docked/iso.png",
+      "ink": 0.2001,
+      "view": "iso"
+    },
+    {
+      "file": "inspect-docked/iso-under.png",
+      "ink": 0.1785,
+      "view": "iso-under"
+    },
+    {
+      "file": "inspect-docked/cut-y@46.0.png",
+      "ink": 0.0462,
+      "view": "cut-y@46.0"
+    },
+    {
+      "file": "inspect-docked/cut-x@0.0.png",
+      "ink": 0.1247,
+      "view": "cut-x@0.0"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+ {
+  "group": "pet",
+  "key": "pet-huey-kitchen-day",
+  "title": "A day in the kitchen",
+  "what": "39 s: wanders, comes to your hand, asks at its feeding time, runs to its dock when the battery dies.",
+  "url": "(private media link removed)",
+  "poster": "out/sim/huey/day/posters/huey-kitchen-day.jpg",
+  "source": "sim/huey_day.py + sim/huey_reel.py, MuJoCo, pet/brain at 10 Hz",
+  "media": "ce-media put --days 365, 2026-10-05"
+ },
+ {
+  "group": "pet",
+  "key": "pet-morning",
+  "title": "Good morning",
+  "what": "Wakes on its charger at 07:00, yawns, steps off and has a look round.",
+  "url": "(private media link removed)",
+  "poster": "out/sim/huey/day/posters/morning.jpg",
+  "source": "sim/huey_day.py + sim/huey_reel.py, MuJoCo, pet/brain at 10 Hz",
+  "media": "ce-media put --days 365, 2026-10-05"
+ },
+ {
+  "group": "pet",
+  "key": "pet-petted",
+  "title": "Pet it",
+  "what": "Walks to your hand, gets its head stroked, purrs.",
+  "url": "(private media link removed)",
+  "poster": "out/sim/huey/day/posters/petted.jpg",
+  "source": "sim/huey_day.py + sim/huey_reel.py, MuJoCo, pet/brain at 10 Hz",
+  "media": "ce-media put --days 365, 2026-10-05"
+ },
+ {
+  "group": "pet",
+  "key": "pet-feeding",
+  "title": "Knows its feeding time",
+  "what": "A week of 08:00 charges taught it breakfast. Nobody comes, so it asks, then walks to its dock.",
+  "url": "(private media link removed)",
+  "poster": "out/sim/huey/day/posters/feeding.jpg",
+  "source": "sim/huey_day.py + sim/huey_reel.py, MuJoCo, pet/brain at 10 Hz",
+  "media": "ce-media put --days 365, 2026-10-05"
+ },
+ {
+  "group": "pet",
+  "key": "pet-hungry",
+  "title": "Battery dying",
+  "what": "Under 10 %: frantic beeps, runs to the dock, eats.",
+  "url": "(private media link removed)",
+  "poster": "out/sim/huey/day/posters/hungry.jpg",
+  "source": "sim/huey_day.py + sim/huey_reel.py, MuJoCo, pet/brain at 10 Hz",
+  "media": "ce-media put --days 365, 2026-10-05"
+ }
+]

@@ -1,0 +1,287 @@
+{
+ "vars": [
+  {
+   "name": "servo",
+   "domain": {
+    "kind": "enum",
+    "options": [
+     "sg90_smart",
+     "mg90s_smart",
+     "scs0009",
+     "hd1910"
+    ]
+   },
+   "says": "Servo at all 12 joints. sg90/mg90s_smart are third-party conversions; scs0009 and hd1910 are reference points"
+  },
+  {
+   "name": "battery",
+   "domain": {
+    "kind": "enum",
+    "options": [
+     "lipo_2s_800",
+     "liion_2s_18650",
+     "npf550"
+    ]
+   },
+   "says": "Battery pack"
+  },
+  {
+   "name": "mcu",
+   "domain": {
+    "kind": "enum",
+    "options": [
+     "esp32s3",
+     "rp2040",
+     "uno_q"
+    ]
+   },
+   "says": "Main controller"
+  },
+  {
+   "name": "reg",
+   "domain": {
+    "kind": "enum",
+    "options": [
+     "buck_5a",
+     "buck_10a"
+    ]
+   },
+   "says": "6 V servo rail regulator"
+  }
+ ],
+ "constraints": [
+  {
+   "id": "leif_thomas_servos",
+   "says": "Leif: use third-party converted small servos (drop this line to compare the reference servos)",
+   "rule": "linear",
+   "terms": [
+    {
+     "var": "servo",
+     "table": [
+      1,
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "cmp": ">=",
+   "rhs": 1
+  },
+  {
+   "id": "mass_cap",
+   "says": "servo set (12 x mass + 1.5 g board each if converted) + battery + mcu <= 400 g - 123 g fixed (frame 100, pcb 8, wiring 15); grams x10",
+   "rule": "linear",
+   "terms": [
+    {
+     "var": "servo",
+     "table": [
+      1260,
+      1788,
+      1152,
+      2520
+     ]
+    },
+    {
+     "var": "battery",
+     "table": [
+      450,
+      1020,
+      800
+     ]
+    },
+    {
+     "var": "mcu",
+     "table": [
+      60,
+      30,
+      250
+     ]
+    }
+   ],
+   "cmp": "<=",
+   "rhs": 2770
+  },
+  {
+   "id": "torque_margin_worst_joint",
+   "says": "1000 x stall torque (N\u00b7cm x10) >= 45 x total mass (g x10): mass x g x 2 cm x 1.5 dynamic x 1.5 safety; fixed 1230 x 45 = 55350 on the right",
+   "rule": "linear",
+   "terms": [
+    {
+     "var": "servo",
+     "table": [
+      118000,
+      216000,
+      226000,
+      1177000
+     ]
+    },
+    {
+     "var": "servo",
+     "table": [
+      -56700,
+      -80460,
+      -51840,
+      -113400
+     ]
+    },
+    {
+     "var": "battery",
+     "table": [
+      -20250,
+      -45900,
+      -36000
+     ]
+    },
+    {
+     "var": "mcu",
+     "table": [
+      -2700,
+      -1350,
+      -11250
+     ]
+    }
+   ],
+   "cmp": ">=",
+   "rhs": 55350
+  },
+  {
+   "id": "regulator_stall",
+   "says": "2 x all-servo stall mA <= 3 x regulator mA (2/3 of servos stalled at once)",
+   "rule": "linear",
+   "terms": [
+    {
+     "var": "servo",
+     "table": [
+      8640,
+      15600,
+      24000,
+      38400
+     ]
+    },
+    {
+     "var": "reg",
+     "table": [
+      -15000,
+      -30000
+     ]
+    }
+   ],
+   "cmp": "<=",
+   "rhs": 0
+  },
+  {
+   "id": "battery_peak_current",
+   "says": "3 x battery continuous mA >= 2 x all-servo stall mA",
+   "rule": "linear",
+   "terms": [
+    {
+     "var": "battery",
+     "table": [
+      48000,
+      30000,
+      15000
+     ]
+    },
+    {
+     "var": "servo",
+     "table": [
+      -8640,
+      -15600,
+      -24000,
+      -38400
+     ]
+    }
+   ],
+   "cmp": ">=",
+   "rhs": 0
+  },
+  {
+   "id": "runtime_20min",
+   "says": "60 x mAh >= 20 min x average mA, as 3 x mAh - servo avg - mcu avg >= 0",
+   "rule": "linear",
+   "terms": [
+    {
+     "var": "battery",
+     "table": [
+      2400,
+      9000,
+      7800
+     ]
+    },
+    {
+     "var": "servo",
+     "table": [
+      -1440,
+      -1800,
+      -1800,
+      -3600
+     ]
+    },
+    {
+     "var": "mcu",
+     "table": [
+      -120,
+      -40,
+      -600
+     ]
+    }
+   ],
+   "cmp": ">=",
+   "rhs": 0
+  },
+  {
+   "id": "wifi_required",
+   "says": "The phone app needs Wi-Fi on the controller",
+   "rule": "linear",
+   "terms": [
+    {
+     "var": "mcu",
+     "table": [
+      1,
+      0,
+      1
+     ]
+    }
+   ],
+   "cmp": ">=",
+   "rhs": 1
+  }
+ ],
+ "objective": {
+  "terms": [
+   {
+    "var": "servo",
+    "table": [
+     6600,
+     8400,
+     12000,
+     24000
+    ]
+   },
+   {
+    "var": "battery",
+    "table": [
+     800,
+     1000,
+     1600
+    ]
+   },
+   {
+    "var": "mcu",
+    "table": [
+     400,
+     150,
+     4400
+    ]
+   },
+   {
+    "var": "reg",
+    "table": [
+     300,
+     600
+    ]
+   }
+  ]
+ }
+}

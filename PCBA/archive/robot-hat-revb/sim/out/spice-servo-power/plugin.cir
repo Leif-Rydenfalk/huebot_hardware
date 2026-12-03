@@ -1,0 +1,23 @@
+* hat plug-in onto a charged star
+* why: DESIGN.md R5: 'an undamped plug-in ring reaches 2 x 8.2 = 16.4 V. That is above F1's 16 V rating, so C1 must damp it'
+* const   emf_V = 8.2 V  [electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V (full pack, the worst case)]
+* ASSUMED l_feed_H = 6e-07 H  [DESIGN.md 6.1 sweeps the feed wire 0.2 to 0.6 uH; 0.6 uH is the end that rings hardest. Not measured]
+* const   r_hat_wire_ohm = 0.00781592 ohm  [DESIGN.md R5: J2 is KiCad footprint SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm, so the hat's own feed wire is 0.75 mm2 by the footprint chosen for it, 340 mm, one conductor]
+* ASSUMED c1_F = 0.0001 F  [DESIGN.md R5: C1 100 uF polymer plus C2 10 uF X7R, 'our practice, unsourced']
+* ASSUMED c1_esr_ohm = 0.025 ohm  [no part number chosen; 25 milliohm is a 7343 polymer's order of magnitude]
+*
+.model plug SW(ron=0.01 roff=1000000000 vt=0.5 vh=0)
+vstar vstar 0 DC 8.2
+vgate gate 0 PULSE(0 1 1e-06 1e-09 1e-09 1 2)
+splug vstar lin gate 0 plug OFF
+lfeed lin j2 6e-07
+rwire j2 j2b 0.01563184
+rvbat j2b f1a 0.000705
+rf1 f1a f1b 0.045
+rc1esr f1b c1m 0.025
+c1 c1m 0 0.0001 ic=0
+rc2esr f1b c2m 0.005
+c2 c2m 0 1e-05 ic=0
+rload f1b 0 2.5
+.tran 5e-08 0.0002 0 uic
+.end

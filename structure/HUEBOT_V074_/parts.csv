@@ -1,0 +1,35 @@
+part,version,qty_per_robot,material,colour,g_per_piece,min_per_piece,files
+trunk-shell-right,v0.1.3-kit,1,Bambu PLA Basic,White,19.62,84.8,parts/trunk-shell-right/
+trunk-shell-left,v0.1.3-kit,1,Bambu PLA Basic,White,20.25,88.4,parts/trunk-shell-left/
+trunk-base,v0.1.2,1,Bambu PLA Basic,White,2.52,19.3,parts/trunk-base/
+power-support,as-printed,1,Bambu PLA Basic,White,20.84,88.4,parts/power-support/
+banana-pcb-locker,as-printed,1,Bambu PLA Basic,White,0.64,10.6,parts/banana-pcb-locker/
+neck-plate,v0.2.1-kit,2,Bambu PLA Basic,White,0.53,12.9,parts/neck-plate/
+neck-pitch,as-printed,1,Bambu PLA Basic,White,6.27,38.9,parts/neck-pitch/
+yaw2roll,v0.3.2-kit,2,Bambu PLA Basic,White,2.9,23,parts/yaw2roll/
+hip-left,as-printed,1,Bambu PLA Basic,White,3.85,23.9,parts/hip-left/
+hip-right,as-printed,1,Bambu PLA Basic,White,3.84,24,parts/hip-right/
+bearing-roll-left,as-printed,1,Bambu PLA Basic,White,1.66,26.5,parts/bearing-roll-left/
+bearing-roll-right,as-printed,1,Bambu PLA Basic,White,1.66,26.5,parts/bearing-roll-right/
+upper-leg-left,as-printed,1,Bambu PLA Basic,White,9.46,66.1,parts/upper-leg-left/
+upper-leg-right,as-printed,1,Bambu PLA Basic,White,9.47,66.5,parts/upper-leg-right/
+upper-leg-rigidity-plate-left,as-printed,1,Bambu PLA Basic,White,4.64,40.1,parts/upper-leg-rigidity-plate-left/
+upper-leg-rigidity-plate-right,as-printed,1,Bambu PLA Basic,White,4.64,40.2,parts/upper-leg-rigidity-plate-right/
+shin-left,v0.3.1-kit,1,Bambu PLA Basic,White,3.46,43.5,parts/shin-left/
+shin-right,v0.3.1-kit,1,Bambu PLA Basic,White,3.46,43.5,parts/shin-right/
+ankle-left,v0.3.1-kit,1,Bambu PLA Basic,White,8.61,43.8,parts/ankle-left/
+ankle-right,v0.3.2-kit,1,Bambu PLA Basic,White,8.55,43.8,parts/ankle-right/
+foot-left,as-printed,1,Bambu PLA Basic,White,15.88,60.4,parts/foot-left/
+foot-right,as-printed,1,Bambu PLA Basic,White,15.87,60.3,parts/foot-right/
+sole-left,as-printed,1,Bambu TPU 95A HF,Black,8.74,52.6,parts/sole-left/
+sole-right,as-printed,1,Bambu TPU 95A HF,Black,8.75,52.5,parts/sole-right/
+top-head-shell,v0.4.3-own,1,Bambu PLA Basic,White,82.98,293.5,parts/top-head-shell/
+bottom-head-shell,v0.2.2-kit,1,Bambu PLA Basic,White,37.12,127.2,parts/bottom-head-shell/
+yaw-roll-motion,v0.3.1-kit,1,Bambu PLA Basic,White,6.65,40.5,parts/yaw-roll-motion/
+motor-support,as-printed,1,Bambu PLA Basic,White,12.6,52.9,parts/motor-support/
+face-part,as-printed,1,Bambu PLA Basic,White,9.09,47.9,parts/face-part/
+eye-ring,as-printed,1,Bambu PLA Basic,White,2.77,25.1,parts/eye-ring/
+m12-lens-holder,v0.1.0-kit,1,Bambu PLA Basic,White,1.77,19.2,parts/m12-lens-holder/
+jaw,v0.2.1-kit,1,Bambu PLA Basic,White,11.84,46.1,parts/jaw/
+jaw-soft,as-printed,1,Bambu TPU 95A HF,Black,9.51,48.8,parts/jaw-soft/
+soft-mouth-top,as-printed,1,Bambu TPU 95A HF,Black,5.72,34.8,parts/soft-mouth-top/

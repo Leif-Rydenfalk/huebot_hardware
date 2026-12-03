@@ -1,0 +1,45 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+BT1,NP-F550 contact,np-f-contact-2p4,30.0000mm,2.3000mm,0.00,bottom
+BT2,NP-F550 contact,np-f-contact-2p4,34.0000mm,2.3000mm,0.00,bottom
+BT3,NP-F550 contact,np-f-contact-2p4,38.0000mm,2.3000mm,0.00,bottom
+F1,10 A fuse + holder,fuse-holder-9p7x5,8.0000mm,18.5000mm,0.00,top
+Q1,AON6407,aos-dfn5x6-8l,20.0000mm,18.5000mm,180.00,top
+Q2,AON6407,aos-dfn5x6-8l,29.0000mm,18.5000mm,0.00,top
+C1,220u 16V polymer,polymer-d6p3-smd,39.0000mm,18.5000mm,0.00,top
+C2,220u 16V polymer,polymer-d6p3-smd,47.5000mm,18.5000mm,0.00,top
+C3,22u 25V,1210,53.5000mm,18.5000mm,0.00,top
+C4,22u 25V,1210,59.5000mm,18.5000mm,0.00,top
+D1,SMBJ8.5A TVS,do-214aa-smb,67.0000mm,18.0000mm,0.00,top
+F2,3 A PTC,chip-1812,72.5000mm,23.0000mm,0.00,top
+SW1,SS-12D00-G3,slide-spdt-8p8x3p9,60.0000mm,25.0000mm,0.00,top
+R1,100k R_G,0603,64.5000mm,29.0000mm,0.00,top
+C5,100n C_G,0402,56.0000mm,29.0000mm,0.00,top
+R2,100k,0603,46.5000mm,23.0000mm,0.00,top
+R3,47k,0603,49.5000mm,23.0000mm,0.00,top
+C15,100n ADC,0402,52.5000mm,23.0000mm,0.00,top
+U3,LP2985A-33DBVR,sot-23-5,17.5000mm,24.5000mm,0.00,top
+C6,1u CIN,0402,21.0000mm,24.5000mm,0.00,top
+C7,10u COUT,0805,25.0000mm,24.5000mm,0.00,top
+C8,10n BYPASS,0402,15.5000mm,20.8000mm,0.00,top
+U2,STM32G031F6P6,tssop-20,9.0000mm,28.0000mm,0.00,top
+C9,100n VDD,0402,15.0000mm,28.0000mm,0.00,top
+C10,100n NRST,0402,15.0000mm,30.5000mm,0.00,top
+U1,LSM6DSV16X,lga-14l-2p5x3,20.5000mm,28.5000mm,0.00,top
+C11,100n Vdd,0402,20.5000mm,30.8000mm,0.00,top
+C12,100n VddIO,0402,24.0000mm,30.8000mm,0.00,top
+U4,SN74LVC1G126,sot753,29.0000mm,28.5000mm,0.00,top
+U5,SN74LVC1G125,sot753,34.5000mm,28.5000mm,0.00,top
+C13,100n,0402,29.0000mm,31.3000mm,0.00,top
+C14,100n,0402,34.5000mm,31.3000mm,0.00,top
+R6,33R,0402,34.0000mm,23.0000mm,0.00,top
+R4,10k OE pull-down,0402,31.0000mm,23.0000mm,0.00,top
+R7,0R sel A (fitted),0402,28.0000mm,23.0000mm,0.00,top
+J1,neck -> head board,te-292133-6,9.0000mm,10.5000mm,0.00,top
+J2,left leg id20..24,te-292133-5,23.0000mm,10.5000mm,0.00,top
+J3,right leg id10..14,te-292133-5,37.0000mm,10.5000mm,0.00,top
+J4,bench / bring-up,te-292133-3,50.0000mm,10.5000mm,0.00,top
+TP1,SWDIO,test-point,56.5000mm,8.6000mm,0.00,top
+TP2,SWCLK,test-point,59.1000mm,8.6000mm,0.00,top
+TP3,NRST,test-point,61.7000mm,8.6000mm,0.00,top
+TP4,3V3,test-point,64.3000mm,8.6000mm,0.00,top
+TP5,GND,test-point,66.9000mm,8.6000mm,0.00,top

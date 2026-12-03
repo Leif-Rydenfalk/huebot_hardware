@@ -1,0 +1,23 @@
+{
+  "scope": "5 V source path only; excludes complete circuit/PCB qualification",
+  "verdict": "FAIL",
+  "feed_contacts": [
+    "J2.54",
+    "J2.56"
+  ],
+  "direct_buck_to_header": true,
+  "family_contact_rating_A": 1.0,
+  "optimistic_contact_sum_A": 2.0,
+  "arduino_recommended_source_A": 3.0,
+  "contact_budget_shortfall_A": 1.0,
+  "converter_rating_A": 3.0,
+  "hat_audio_shares_converter": true,
+  "findings": [
+    "Two nominal 1 A family contacts do not substantiate a 3 A board supply; ideal equal sharing is not qualification.",
+    "The 3 A converter also powers the HAT amplifier, so a 3 A UNO allowance leaves no amplifier allowance.",
+    "Direct connection to JMISC54/56 has no series isolation in this netlist. Official schematic ties these pins to USB VBUS; USB coexistence remains unresolved."
+  ],
+  "overall_manufacturing": "HOLD",
+  "netlist_sha256": "25c7f2b359d40d813b9571db0fd7e72adff844d65dae7767e791b6056c5acbda",
+  "author": "huebot-team"
+}

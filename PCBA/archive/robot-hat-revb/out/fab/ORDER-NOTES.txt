@@ -1,0 +1,49 @@
+microduck head board rev B: order notes
+=======================================
+
+VERDICT: FAIL. Do not order this board.
+
+Measured on this exact file (out/meter.md has every row, out/drc.json
+is KiCad's own report):
+  KiCad DRC errors:           0
+  KiCad DRC warnings:         0
+  unrouted connections:       0
+  meter rows over a drc type: 0 (the meter grades some of KiCad's
+                              warnings FAIL; the reason is on each row)
+  layout meter summary:       FAIL
+  fitted BOM lines with no part number: 14
+
+Every row the meter FAILED:
+  - pour_islands/GND@B.Cu = 3: 3 separate copper outline(s), exact polygons from the zone fill (not a raster): [(1447.24, (34.4, 15.48)), (5.97, (18.57, 25.16)), (5.97, (38.89, 25.16))]
+  - layer_budget/B.Cu = 104.57: non-plane copper on B.Cu outside 1 exempt rect(s): total 104.57 mm (limit 30.0), longest run 7.21 mm (limit 7.5): [('uart2/TX', 7.21), ('i2s3/BCLK', 4.8), ('HAT_3V3', 4.7), ('TXEN_GPIO', 3.6), ('HAT_1V8', 3.4), ('AVDD_3V3', 3.1)]. why: DESIGN.md R17: at most 30 mm of non-GND copper on B.Cu and no ru
+  - detour = 3.19: limit 2.00 (our limit: routed copper at most 2x the pads' MST); worst (ratio, net, copper mm, MST mm): [(3.19, 'MICBIAS', 40.3, 12.6), (2.8, 'HAT_1V8', 39.1, 14.0), (2.43, 'SPK_N', 28.5, 11.7), (2.15, 'DATA_BUF', 22.2, 10.3), (2.13, 'i2c3/SDA', 137.1, 64.2), (2.03, 'MIC_RAW', 30.5, 15.0)]; over: [('
+
+Every row the meter could not determine:
+  - decoupling: over limit: none | within, limit unsourced: ['C4-U2.5 2.99/3.0', 'C5-U3.5 1.56/3.0', 'C6-U4.7 2.21/3.0', 'C7-U4.11 2.18/3.0', 'C10-U5.7 2.90/3.0', 'C11-U5.18 2.44/3.0', 'C12-U5.24 2.33/3.0', 'C8-U5.25 1.33/3.0', 'C13-U5.
+  - silk: 16 reference(s) readable on their own part; too small (min 1.0 mm): none; further than 3.0 mm from their part: none; printed on another part: none; hidden: 36 ['C12', 'C13', 'C15', 'C16', 'C17', 'C18', 'C19', 'C20', 'C4'
+  - place/room: F1 in 12.0 mm room, height undeclared
+
+Assembly drawing: out/assembly-top.svg (F.Fab + Edge.Cuts) names every
+part, including the 36 reference(s) with no readable silkscreen spot.
+BOM-NOTES.txt beside this file says which lines can be ordered.
+
+Open before any order, each one a reason on its own:
+  1. U1 placement is skeptic S2 option 1. Leif has not chosen between
+     the D30V30F5 in the middle and an on-board buck under the shelf.
+  2. J1 socket part number and height (S3). The land takes any
+     2.54 mm THT socket; the stack must equal 7.3 mm.
+  3. U1 mounted height: 9 mm without headers against 12 mm of room,
+     and its underside is CANNOT DETERMINE: the 5 V run and the
+     feed pass under the module body.
+  4. AMP CT pitch and mating: calipers and one test plug (DESIGN 7.1).
+  5. C1 part number (S18). Speaker amplifier choice (S6).
+  6. Radxa hole-to-pin-1 caliper check (S14). Tail length (S15).
+  7. Decoupling distances are our practice; no datasheet number.
+
+Board: 65.0 x 30.0 mm, 2 layers, 1.6 mm, 1 oz, corner R3.5, 4 x M2.5.
+Fab rules used: 0.15 mm track/space, 0.3/0.6 mm vias (0.25/0.5 at the
+IMU's ground pins and inside the codec's exposed pad, 0.3/0.8 on the
+5 V lane), 0.3 mm copper to a routed edge, 1.0 mm silkscreen text.
+JLCPCB's page allows 0.10/0.10 track/space and 0.15/0.25 vias.
+
+5 V path resistance from the copper: 14.9 mOhm, 41.0 mV at 2.75 A.

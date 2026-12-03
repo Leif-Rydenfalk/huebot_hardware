@@ -1,0 +1,17 @@
+{
+  "scope": "Offline expanded device-tree compile/readback with two restored upstream pin nodes",
+  "verdict": "PASS",
+  "USART3_pinmux": {
+    "PD8_AF7": "0x707",
+    "PD9_AF7": "0x727"
+  },
+  "baud": 1000000,
+  "USART1_and_RouterBridge_pinctrl_unchanged": true,
+  "negative_control": "Installed PB10/PB11 route rejected",
+  "baseline_warning_lines": 0,
+  "candidate_warning_lines": 0,
+  "limits": "Not a Zephyr schema check, loader build, sketch link or hardware test. Upstream pin sources are not pinned to the installed loader revision.",
+  "baseline_sha256": "e25f0f0e7ab441488505baca17c470fa1ec549294076d17318c53e5414ef759d",
+  "overlay_sha256": "f2e5426ca336b8198236edabb970978d0fc7a94dfb325063b12ad9964c6ef9e2",
+  "author": "huebot-team"
+}

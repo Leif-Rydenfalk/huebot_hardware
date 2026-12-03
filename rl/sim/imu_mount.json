@@ -1,0 +1,29 @@
+{
+ "what": "Huey's MPU-6050 as mounted: the rotation from the chip's axes to the body frame (X forward, Y left, Z up), and the gyro bias measured while still. Produced by sim/imu.py, never hand-written.",
+ "R": [
+  [
+   1.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   1.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "gyro_bias_rad_s": [
+  -0.027871977537870407,
+  -0.02338208630681038,
+  -0.013522972352802753
+ ],
+ "yaw_measured": false,
+ "r_measured": false,
+ "when": "2026-10-05 01:19:34 UTC",
+ "note": "gyro bias from still: 1.66 deg/s of rotation, 0.0053 of wobble, over 2.0 s"
+}

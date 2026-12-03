@@ -1,0 +1,39 @@
+VALIDATE: PASS (with CANNOT DETERMINE)
+  ok   M1  1 sliced plate(s) in the file
+  ok   M2  filament rows 1, tray_info_idx ['GFA00'], used_g [212.3]
+  ok   M3  printer_model_id ['O1D'] vs machine O1D
+  ok   M7  generator 'BambuStudio 02.08.02.61': only Bambu Studio's engine may generate a plate (Leif 2026-09-23)
+  ok   P1  supported motion and explicit model/support features
+  ok   S1  no support structures
+  ok   L1  850 layers, Z 0.2..170.0, step 0.2
+  ok   L2  header says 850, counted 850, max_z/layer_height gives 850
+  ok   L3  every layer extrudes
+  ok   M6  1 object on the plate, unlabelled — BambuStudio writes no object label for a single-object plate (measured 2026-09-24); every model path is attributed to it
+  ok   L4  1 objects, model extrusion contiguous (support excluded)
+  ok   L6  1 embedded meshes checked for omitted model layers (terminal limits reported separately)
+  ok   L5  no object layer hangs in the air
+  ok   B1  all extrusion inside extruder 1's reach and under 325.0 mm
+  ?    M4  CANNOT DETERMINE — the printer reported no nozzle
+  ?    M5  CANNOT DETERMINE — no AMS report
+  ok   E5  start_script: lines 1..1105 are the vendor's own start script, verbatim: template of Bambu Lab H2D 0.2 nozzle (+3 more presets), sha256 72ae17954111, BambuStudio 02.08.02.61 resources/profiles/BBL/machine (include then inherits); cold_extrusion, bounds and travel_envelope judge the moves after it
+  ok   E6  cold_extrusion: every extruding move happens hot
+  ok   E7  hotend_temp: hotend peak 220 C vs limit 240 (material table (PLA) via declared in file: filament_type)
+  ok   E8  bed_temp: bed peak 65 C vs limit 70 (material table (PLA) via declared in file: filament_type)
+  ok   E9  feedrate: peak feed 60000 <= 60000 mm/min (printer profile 'Bambu Lab H2D' (target given by config) machine_max_speed_x)
+  ok   E10  volumetric_flow: peak 24.643 mm^3/s vs nozzle ceiling 25 (declared in file: filament_max_volumetric_speed)
+  ok   E12  nozzle_reach: every extrusion within its nozzle's reach (printer profile 'Bambu Lab H2D' (target given by config)): nozzle 1 reach X0..325 Y0..320, its extent {'x': [51.244, 298.756], 'y': [32.751, 287.254], 'z': [0.2, 170.0]}
+  ok   E13  travel_envelope: all moves within X0..350 Y-16..320 Z<=325; extent {'x': [0.0, 298.756], 'y': [-1.717, 295.0], 'z': [0.0, 185.0]}
+  ok   E14  retraction: 9976 retraction(s) in the print, all <= 2.01 mm (declared in file: max of retraction_length / retract_length_toolchange); start script retracts up to 3 mm
+  ok   E17  machine_match: file sliced for 'Bambu Lab H2D' vs target 'Bambu Lab H2D'
+  ok   E18  end_state: final setpoints: hotend {0: 0.0, 1: 0.0}, bed 0.0
+  ok   A1  first-layer footprints: 1: 41160 mm² / widest solid 166.5 mm / 170 tall
+  ok   A2  no object is tall for its footprint
+  ok   A9  layer-1 contact share: 1 71.5%
+  ok   A3  WARN longest bridge move 122.7 mm at layer 21 (> 25.0): a long bridge PATH, which may be a ring rather than a span — A10 says how far over air it actually is
+  ok   A10  worst distance over air 5.92 mm at layer 401
+  ok   A4  layer cooling on, minimum layer time 4.0 s
+  ?    A5  CANNOT DETERMINE — no AMS report
+  ok   A7  PLA: warp advisory applies to PETG only
+  ?    A8  CANNOT DETERMINE — no AMS report or no grams in the file
+  ok   A6  first layers in the file: initial_layer_speed 20, initial_layer_infill_speed 30, slow_down_layers 0 (<= 20 / <= 30, ramp written as M220 into layers 2-4: the ADHESION group is in the G-code)
+  info  layers 850 · 0.2 mm (first 0.2) · max Z 170.00 · brim outer_only 6 · supports 0 tree(auto) · 5h 23m 41s; total estimated time: 5h 28m 58s · [212.3] g · nozzles ['0.4', '0.6'] ['Standard', 'Standard']

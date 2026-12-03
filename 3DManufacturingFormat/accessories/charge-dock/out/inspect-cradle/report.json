@@ -1,0 +1,78 @@
+{
+  "blank": [],
+  "bounds_mm": {
+    "max": [
+      17.799999237060547,
+      10.300000190734863,
+      7.599999904632568
+    ],
+    "min": [
+      -17.799999237060547,
+      -10.300000190734863,
+      0.0
+    ],
+    "size": [
+      35.599998474121094,
+      20.600000381469727,
+      7.599999904632568
+    ]
+  },
+  "parts": [
+    "charger-cradle.stl"
+  ],
+  "sheet": "inspect-cradle/sheet.png",
+  "thin": [],
+  "triangles": 624,
+  "views": [
+    {
+      "file": "inspect-cradle/front.png",
+      "ink": 0.139,
+      "view": "front"
+    },
+    {
+      "file": "inspect-cradle/back.png",
+      "ink": 0.139,
+      "view": "back"
+    },
+    {
+      "file": "inspect-cradle/left.png",
+      "ink": 0.0685,
+      "view": "left"
+    },
+    {
+      "file": "inspect-cradle/right.png",
+      "ink": 0.0685,
+      "view": "right"
+    },
+    {
+      "file": "inspect-cradle/top.png",
+      "ink": 0.3721,
+      "view": "top"
+    },
+    {
+      "file": "inspect-cradle/bottom.png",
+      "ink": 0.3721,
+      "view": "bottom"
+    },
+    {
+      "file": "inspect-cradle/iso.png",
+      "ink": 0.1662,
+      "view": "iso"
+    },
+    {
+      "file": "inspect-cradle/iso-under.png",
+      "ink": 0.1664,
+      "view": "iso-under"
+    },
+    {
+      "file": "inspect-cradle/cut-x@0.0.png",
+      "ink": 0.058,
+      "view": "cut-x@0.0"
+    },
+    {
+      "file": "inspect-cradle/cut-y@0.0.png",
+      "ink": 0.0873,
+      "view": "cut-y@0.0"
+    }
+  ]
+}

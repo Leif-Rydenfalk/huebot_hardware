@@ -1,0 +1,235 @@
+{
+ "extra_rows": [
+  {
+   "row": "place/room",
+   "verdict": "CANNOT DETERMINE",
+   "detail": "F1 in 12.0 mm room, height undeclared"
+  },
+  {
+   "row": "join_closer",
+   "verdict": "PASS",
+   "value": 0,
+   "detail": "every one of the 1 join(s) the router left open was drawn and measured: [('i2c3/SDA', 'F.Cu', 0.655)]"
+  },
+  {
+   "row": "reproducible/placement",
+   "verdict": "PASS",
+   "value": 4,
+   "detail": "the placer stopped on converged: a full sweep accepted nothing, with PLACE_SWEEPS=12 and no wall clock in it. MEASURED: builds 7 and 8 of round 4, identical source, gave identical part positions for all 56 parts and identical placement/outline, placement/courtyards, decoupling and gnd_via rows. Round 3's placer took a time budget and stopped mid-sweep at whichever part the machine reached"
+  },
+  {
+   "row": "copper_fingerprint",
+   "verdict": "PASS",
+   "value": "b19fc3aac6502421",
+   "detail": "sha256 over every track, via and pad, sorted and rounded to 1 nm. Expected b19fc3aac6502421, the value builds 9 and 10 of round 4 both produced from this source with 0 of 27 meter rows differing. Same board."
+  },
+  {
+   "row": "reproducible/routing",
+   "verdict": "PASS",
+   "value": null,
+   "detail": "MEASURED BY RUNNING THE SAME SOURCE TWICE, not asserted. Round 3's build was a random process with no seed and its numbers moved by more than any fix it claimed. Two causes were found: the placer took a wall clock (fixed with PLACE_SWEEPS), and RoutePlan.repair() iterated `victims`, a set of net-name STRINGS, while Python randomises string hashing per process, so same-class victims were rerouted in a different order every run (fixed by making that order total: class index, then net name). Before the second fix, builds 7 and 8 disagreed about `unrouted` itself, 5 against 4. After it, builds 9 and 10 printed the same copper fingerprint and 0 of 27 rows differed. notes/08-round4.md has every number"
+  }
+ ],
+ "currents": {
+  "VBAT": {
+   "mA": 3790,
+   "cite": "notes/02-revb-requirements.md section 2: 4 A out, 80 %, 6.6 V pack",
+   "exempt_pads": []
+  },
+  "VBAT_F": {
+   "mA": 3790,
+   "cite": "same",
+   "exempt_pads": [
+    "C1.1",
+    "C2.1"
+   ]
+  },
+  "V5_HAT": {
+   "mA": 2750,
+   "cite": "DESIGN.md R6: F1 hold 2.60 A at 20 degC, at 5 V",
+   "exempt_pads": []
+  },
+  "SERVO_V": {
+   "mA": 2000,
+   "cite": "research/hd1910-servo-2026-09-17 HD p.3/7: 2 A stall at 7.4 V, one bench servo",
+   "exempt_pads": []
+  }
+ },
+ "decoupling": [
+  {
+   "cap": "C4",
+   "pin": "U2.5",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C5",
+   "pin": "U3.5",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C6",
+   "pin": "U4.7",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C7",
+   "pin": "U4.11",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C10",
+   "pin": "U5.7",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C11",
+   "pin": "U5.18",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C12",
+   "pin": "U5.24",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C8",
+   "pin": "U5.25",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C13",
+   "pin": "U5.32",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C15",
+   "pin": "U6.1",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C16",
+   "pin": "U6.5",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  },
+  {
+   "cap": "C17",
+   "pin": "Y1.4",
+   "max_mm": 3.0,
+   "cite": null,
+   "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+  }
+ ],
+ "widths": {
+  "VBAT": 2.0,
+  "VBAT_F": 2.0,
+  "V5_HAT": 0.6,
+  "SERVO_V": 1.0,
+  "HAT_3V3": 0.26,
+  "AVDD_3V3": 0.3,
+  "HAT_1V8": 0.3,
+  "HAT:Y1_OUT": 0.15,
+  "i2s3/BCLK": 0.15,
+  "i2s3/WCLK": 0.15,
+  "dxl/DATA": 0.25,
+  "DATA_BUF": 0.25,
+  "SPK_P_C": 0.25,
+  "SPK_N_C": 0.25,
+  "SPK_P": 0.25,
+  "SPK_N": 0.25,
+  "MIC_RAW": 0.2,
+  "MIC_IN": 0.2,
+  "MICBIAS": 0.2
+ },
+ "neck_mm": 1.0,
+ "gnd_via": {
+  "net": "GND",
+  "max_mm": 1.0,
+  "exempt": {
+   "U4.4": "the IMU's north row is NC, GND, 3V3, GND, NC, GND, 3V3 on a 0.5 mm pitch. A via of its own for each ground pin leaves 0.4 mm between the via pads and pin 3's 3.3 V escape needs 0.45 mm to thread them, so pins 4 and 6 stub into the solid F.Cu ground fill, which the flanking vias and the stitching lattice tie to the plane. DESIGN.md R17 revised for this land, with these numbers",
+   "U4.6": "same land, same reason: its stub joins the F.Cu ground fill and the nearer flanking via is 1.05 mm away",
+   "J5.MP": "the ToF connector's two mounting tabs are solder anchors, not a return path: the ground pin of that cable is J5 pad 1. bond() put a via 1.05 mm from the tab's copper, which is as close as the tab's own 1.2 x 1.8 mm pad allows"
+  },
+  "why": "DESIGN.md R17: every surface ground pad within 1.0 mm of a layer change, measured to the pad's copper edge"
+ },
+ "via_current": [
+  {
+   "name": "V5-lane",
+   "net": "V5_HAT",
+   "rect": [
+    6.4,
+    22.0,
+    7.6,
+    23.8
+   ],
+   "mA": 1375,
+   "plating_um": 18,
+   "cite": "JLCPCB capability page, fetched to ce-pcb/data/pages/jlcpcb-capabilities.txt: \"Average Hole Plating Thickness 18um\"",
+   "why": "the 0.6 mm 5 V lane beside H3 is the same length and width on both layers between the same two nodes (J1.2's plated hole and these vias), so the B.Cu half carries half of the fuse's 2.60 A hold current at 5 V"
+  }
+ ],
+ "silk": {
+  "max_mm": 3.0,
+  "min_height_mm": 1.0,
+  "skip_refs": [
+   "H1",
+   "H2",
+   "H3",
+   "H4"
+  ],
+  "fab_drawing": "~/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/out/assembly-top.svg",
+  "why": "JLCPCB capability page, fetched to ce-pcb/data/pages/jlcpcb-capabilities.txt: \"Minimum text height 40 mil (1.0mm)\""
+ },
+ "planes": [
+  {
+   "net": "GND",
+   "layer": "B.Cu"
+  }
+ ],
+ "layer_budget": {
+  "layer": "B.Cu",
+  "exclude_nets": [
+   "GND"
+  ],
+  "max_total_mm": 30.0,
+  "max_run_mm": 7.5,
+  "exempt": [
+   [
+    5.0,
+    23.4,
+    60.0,
+    30.0
+   ]
+  ],
+  "why": "DESIGN.md R17: at most 30 mm of non-GND copper on B.Cu and no run over 7.5 mm, outside the socket pin field (40 THT pads already cut the plane there)"
+ },
+ "detour": {
+  "max_ratio": 2.0,
+  "min_mst_mm": 3.0,
+  "why": "our limit: routed copper at most 2x the pads' MST",
+  "skip_nets": [
+   "GND"
+  ]
+ }
+}

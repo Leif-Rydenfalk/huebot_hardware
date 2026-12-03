@@ -1,0 +1,6462 @@
+{
+ "what": "Huey V2 two-screw-type plan, every placed screw fastener-checked as planned",
+ "generated_by": "assembly-guide/tools/kit_screws.py (huebot-team)",
+ "goal": "microduck-assembly-10041400-201",
+ "bill": "ce-designs/microduck-v2/v2-cad/v2-screws.json",
+ "before": {
+  "M2×5": 67,
+  "M2×10": 8,
+  "M2×6": 21,
+  "M2×8": 13,
+  "M2.5 standoff 7": 4,
+  "M2.5×4": 4
+ },
+ "after": {
+  "M2×5": 91,
+  "M2×8": 22,
+  "M2 standoff 7+3": 4
+ },
+ "rows": [
+  {
+   "v1_id": 0,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_hip_yaw",
+   "servo_hole": "horn",
+   "part_rows": [
+    10
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    6.0,
+    23.5,
+    114.0
+   ],
+   "parts": [
+    "yaw2roll"
+   ],
+   "scene_screw": "10",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 1,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_hip_yaw",
+   "servo_hole": "horn",
+   "part_rows": [
+    10
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    12.0,
+    17.5,
+    113.999
+   ],
+   "parts": [
+    "yaw2roll"
+   ],
+   "scene_screw": "9",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 2,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_hip_yaw",
+   "servo_hole": "horn",
+   "part_rows": [
+    10
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    6.0,
+    11.5,
+    113.998
+   ],
+   "parts": [
+    "yaw2roll"
+   ],
+   "scene_screw": "8",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 3,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_hip_yaw",
+   "servo_hole": "horn",
+   "part_rows": [
+    10
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    -0.0,
+    17.5,
+    114.0
+   ],
+   "parts": [
+    "yaw2roll"
+   ],
+   "scene_screw": "7",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 4,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "left_hip_yaw",
+   "servo_hole": "case corner",
+   "part_rows": [
+    3
+   ],
+   "now": "M2×5",
+   "grip": 1.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 4.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat left_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    -16.5,
+    9.5,
+    119.0
+   ],
+   "parts": [
+    "trunk_base"
+   ]
+  },
+  {
+   "v1_id": 6,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "left_hip_yaw",
+   "servo_hole": "case corner",
+   "part_rows": [
+    3
+   ],
+   "now": "M2×5",
+   "grip": 1.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 4.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat left_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    -16.5,
+    25.5,
+    119.0
+   ],
+   "parts": [
+    "trunk_base"
+   ]
+  },
+  {
+   "v1_id": 7,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "right_hip_yaw",
+   "servo_hole": "horn",
+   "part_rows": [
+    53
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat right_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    6.0,
+    -11.5,
+    114.0
+   ],
+   "parts": [
+    "yaw2roll"
+   ],
+   "scene_screw": "14",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 8,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "right_hip_yaw",
+   "servo_hole": "horn",
+   "part_rows": [
+    53
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat right_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    12.0,
+    -17.5,
+    113.999
+   ],
+   "parts": [
+    "yaw2roll"
+   ],
+   "scene_screw": "13",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 9,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "right_hip_yaw",
+   "servo_hole": "horn",
+   "part_rows": [
+    53
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat right_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    6.0,
+    -23.5,
+    113.998
+   ],
+   "parts": [
+    "yaw2roll"
+   ],
+   "scene_screw": "12",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 10,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "right_hip_yaw",
+   "servo_hole": "horn",
+   "part_rows": [
+    53
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat right_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    -0.0,
+    -17.5,
+    114.0
+   ],
+   "parts": [
+    "yaw2roll"
+   ],
+   "scene_screw": "11",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 11,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "right_hip_yaw",
+   "servo_hole": "case corner",
+   "part_rows": [
+    3
+   ],
+   "now": "M2×5",
+   "grip": 1.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 4.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat right_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    -16.5,
+    -25.5,
+    119.0
+   ],
+   "parts": [
+    "trunk_base"
+   ]
+  },
+  {
+   "v1_id": 12,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "right_hip_yaw",
+   "servo_hole": "case corner",
+   "part_rows": [
+    3
+   ],
+   "now": "M2×5",
+   "grip": 1.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 4.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat right_hip_yaw (servo-screws.json)",
+   "head_mm": [
+    -16.5,
+    -9.5,
+    119.0
+   ],
+   "parts": [
+    "trunk_base"
+   ]
+  },
+  {
+   "v1_id": 13,
+   "kind": "servo horn",
+   "was": "M2×10",
+   "seat": "left_hip_roll",
+   "servo_hole": "horn",
+   "part_rows": [
+    15
+   ],
+   "now": "M2×5",
+   "grip": 8.33,
+   "depth": 2.5,
+   "deeper": 5.4,
+   "raise_mm": 0.0,
+   "eng": 2.07,
+   "eng_min": 1.6,
+   "change": "counterbore 5.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_hip_roll (servo-screws.json)",
+   "head_mm": [
+    28.826,
+    23.5,
+    102.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "16",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 14,
+   "kind": "servo horn",
+   "was": "M2×10",
+   "seat": "left_hip_roll",
+   "servo_hole": "horn",
+   "part_rows": [
+    15
+   ],
+   "now": "M2×5",
+   "grip": 8.32,
+   "depth": 2.5,
+   "deeper": 5.4,
+   "raise_mm": 0.0,
+   "eng": 2.08,
+   "eng_min": 1.6,
+   "change": "counterbore 5.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_hip_roll (servo-screws.json)",
+   "head_mm": [
+    28.817,
+    17.5,
+    108.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "15",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 15,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_hip_roll",
+   "servo_hole": "horn",
+   "part_rows": [
+    15
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_hip_roll (servo-screws.json)",
+   "head_mm": [
+    23.5,
+    11.5,
+    102.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "48",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 16,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_hip_roll",
+   "servo_hole": "horn",
+   "part_rows": [
+    15
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_hip_roll (servo-screws.json)",
+   "head_mm": [
+    23.5,
+    17.5,
+    96.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "47",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 17,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "left_hip_roll",
+   "servo_hole": "case corner",
+   "part_rows": [
+    10
+   ],
+   "now": "M2×5",
+   "grip": 2.99,
+   "depth": 6.0,
+   "deeper": 1.0,
+   "raise_mm": 0.0,
+   "eng": 3.01,
+   "eng_min": 3.0,
+   "change": "counterbore 1.0 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_hip_roll (servo-screws.json)",
+   "head_mm": [
+    -8.494,
+    9.5,
+    110.0
+   ],
+   "parts": [
+    "yaw2roll"
+   ]
+  },
+  {
+   "v1_id": 18,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "left_hip_roll",
+   "servo_hole": "case corner",
+   "part_rows": [
+    13
+   ],
+   "now": "M2×5",
+   "grip": 1.25,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.75,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat left_hip_roll (servo-screws.json)",
+   "head_mm": [
+    18.747,
+    9.5,
+    80.0
+   ],
+   "parts": [
+    "bearing_roll"
+   ]
+  },
+  {
+   "v1_id": 19,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "left_hip_roll",
+   "servo_hole": "case corner",
+   "part_rows": [
+    10
+   ],
+   "now": "M2×5",
+   "grip": 2.99,
+   "depth": 6.0,
+   "deeper": 1.0,
+   "raise_mm": 0.0,
+   "eng": 3.01,
+   "eng_min": 3.0,
+   "change": "counterbore 1.0 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_hip_roll (servo-screws.json)",
+   "head_mm": [
+    -8.491,
+    25.5,
+    110.0
+   ],
+   "parts": [
+    "yaw2roll"
+   ]
+  },
+  {
+   "v1_id": 20,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "left_hip_roll",
+   "servo_hole": "case corner",
+   "part_rows": [
+    13
+   ],
+   "now": "M2×5",
+   "grip": 1.23,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.77,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat left_hip_roll (servo-screws.json)",
+   "head_mm": [
+    18.729,
+    25.5,
+    80.0
+   ],
+   "parts": [
+    "bearing_roll"
+   ]
+  },
+  {
+   "v1_id": 21,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_knee",
+   "servo_hole": "horn",
+   "part_rows": [
+    21
+   ],
+   "now": "M2×5",
+   "grip": 2.8,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.2,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_knee (servo-screws.json)",
+   "head_mm": [
+    -36.02,
+    37.698,
+    76.257
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 22,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_knee",
+   "servo_hole": "horn",
+   "part_rows": [
+    21
+   ],
+   "now": "M2×5",
+   "grip": 2.8,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.2,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_knee (servo-screws.json)",
+   "head_mm": [
+    -27.534,
+    37.703,
+    76.257
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 23,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_knee",
+   "servo_hole": "horn",
+   "part_rows": [
+    21
+   ],
+   "now": "M2×5",
+   "grip": 2.8,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.2,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_knee (servo-screws.json)",
+   "head_mm": [
+    -27.534,
+    37.701,
+    84.743
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 24,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_knee",
+   "servo_hole": "horn",
+   "part_rows": [
+    21
+   ],
+   "now": "M2×5",
+   "grip": 2.8,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.2,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_knee (servo-screws.json)",
+   "head_mm": [
+    -36.02,
+    37.697,
+    84.743
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 25,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "left_knee",
+   "servo_hole": "case corner",
+   "part_rows": [
+    18
+   ],
+   "now": "M2×5",
+   "grip": 2.3,
+   "depth": 6.0,
+   "deeper": 0.3,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "counterbore 0.3 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_knee (servo-screws.json)",
+   "head_mm": [
+    -23.777,
+    41.205,
+    103.0
+   ],
+   "parts": [
+    "upper_leg_rigidity_plate"
+   ]
+  },
+  {
+   "v1_id": 26,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "left_knee",
+   "servo_hole": "case corner",
+   "part_rows": [
+    18
+   ],
+   "now": "M2×5",
+   "grip": 2.39,
+   "depth": 6.0,
+   "deeper": 0.4,
+   "raise_mm": 0.0,
+   "eng": 3.01,
+   "eng_min": 3.0,
+   "change": "counterbore 0.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_knee (servo-screws.json)",
+   "head_mm": [
+    -39.777,
+    41.112,
+    103.0
+   ],
+   "parts": [
+    "upper_leg_rigidity_plate"
+   ]
+  },
+  {
+   "v1_id": 27,
+   "kind": "servo horn",
+   "was": "M2×8",
+   "seat": "left_hip_pitch",
+   "servo_hole": "horn",
+   "part_rows": [
+    15
+   ],
+   "now": "M2×5",
+   "grip": 6.3,
+   "depth": 2.5,
+   "deeper": 3.3,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "counterbore 3.3 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    4.0,
+    34.2,
+    96.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "18",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 28,
+   "kind": "servo horn",
+   "was": "M2×8",
+   "seat": "left_hip_pitch",
+   "servo_hole": "horn",
+   "part_rows": [
+    15
+   ],
+   "now": "M2×5",
+   "grip": 6.3,
+   "depth": 2.5,
+   "deeper": 3.3,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "counterbore 3.3 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    10.0,
+    34.205,
+    102.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "0",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 29,
+   "kind": "servo horn",
+   "was": "M2×8",
+   "seat": "left_hip_pitch",
+   "servo_hole": "horn",
+   "part_rows": [
+    15
+   ],
+   "now": "M2×5",
+   "grip": 6.33,
+   "depth": 2.5,
+   "deeper": 3.4,
+   "raise_mm": 0.0,
+   "eng": 2.07,
+   "eng_min": 1.6,
+   "change": "counterbore 3.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    4.0,
+    34.174,
+    108.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "21",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 30,
+   "kind": "servo horn",
+   "was": "M2×8",
+   "seat": "left_hip_pitch",
+   "servo_hole": "horn",
+   "part_rows": [
+    15
+   ],
+   "now": "M2×5",
+   "grip": 6.32,
+   "depth": 2.5,
+   "deeper": 3.4,
+   "raise_mm": 0.0,
+   "eng": 2.08,
+   "eng_min": 1.6,
+   "change": "counterbore 3.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    -2.0,
+    34.179,
+    102.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "1",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 31,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "left_hip_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    18
+   ],
+   "now": "M2×5",
+   "grip": 2.18,
+   "depth": 6.0,
+   "deeper": 0.2,
+   "raise_mm": 0.0,
+   "eng": 3.02,
+   "eng_min": 3.0,
+   "change": "counterbore 0.2 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    -18.5,
+    41.32,
+    110.5
+   ],
+   "parts": [
+    "upper_leg_rigidity_plate"
+   ]
+  },
+  {
+   "v1_id": 32,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "left_hip_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    18
+   ],
+   "now": "M2×5",
+   "grip": 2.36,
+   "depth": 6.0,
+   "deeper": 0.4,
+   "raise_mm": 0.0,
+   "eng": 3.04,
+   "eng_min": 3.0,
+   "change": "counterbore 0.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    -18.5,
+    41.137,
+    94.5
+   ],
+   "parts": [
+    "upper_leg_rigidity_plate"
+   ]
+  },
+  {
+   "v1_id": 33,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_ankle",
+   "servo_hole": "horn",
+   "part_rows": [
+    26
+   ],
+   "now": "M2×5",
+   "grip": 2.51,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.49,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_ankle (servo-screws.json)",
+   "head_mm": [
+    -25.777,
+    67.013,
+    38.5
+   ],
+   "parts": [
+    "ankle_left"
+   ]
+  },
+  {
+   "v1_id": 34,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_ankle",
+   "servo_hole": "horn",
+   "part_rows": [
+    26
+   ],
+   "now": "M2×5",
+   "grip": 2.53,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.47,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_ankle (servo-screws.json)",
+   "head_mm": [
+    -31.777,
+    67.028,
+    32.5
+   ],
+   "parts": [
+    "ankle_left"
+   ]
+  },
+  {
+   "v1_id": 35,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_ankle",
+   "servo_hole": "horn",
+   "part_rows": [
+    26
+   ],
+   "now": "M2×5",
+   "grip": 2.52,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.48,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_ankle (servo-screws.json)",
+   "head_mm": [
+    -37.777,
+    67.022,
+    38.5
+   ],
+   "parts": [
+    "ankle_left"
+   ]
+  },
+  {
+   "v1_id": 36,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "left_ankle",
+   "servo_hole": "horn",
+   "part_rows": [
+    26
+   ],
+   "now": "M2×5",
+   "grip": 2.51,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.49,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat left_ankle (servo-screws.json)",
+   "head_mm": [
+    -31.777,
+    67.007,
+    44.5
+   ],
+   "parts": [
+    "ankle_left"
+   ]
+  },
+  {
+   "v1_id": 37,
+   "kind": "servo case corner",
+   "was": "M2×10",
+   "seat": "left_ankle",
+   "servo_hole": "case corner",
+   "part_rows": [
+    21
+   ],
+   "now": "M2×5",
+   "grip": 5.1,
+   "depth": 6.0,
+   "deeper": 3.1,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "counterbore 3.1 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_ankle (servo-screws.json)",
+   "head_mm": [
+    -39.777,
+    33.397,
+    61.0
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 38,
+   "kind": "servo case corner",
+   "was": "M2×10",
+   "seat": "left_ankle",
+   "servo_hole": "case corner",
+   "part_rows": [
+    21
+   ],
+   "now": "M2×5",
+   "grip": 5.1,
+   "depth": 6.0,
+   "deeper": 3.1,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "counterbore 3.1 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat left_ankle (servo-screws.json)",
+   "head_mm": [
+    -23.777,
+    33.405,
+    61.0
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 39,
+   "kind": "servo idler",
+   "was": "M2×5",
+   "seat": "neck_pitch",
+   "servo_hole": "idler",
+   "part_rows": [
+    8
+   ],
+   "now": "M2×5",
+   "grip": 3.4,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 1.6,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat neck_pitch (servo-screws.json)",
+   "head_mm": [
+    20.0,
+    17.9,
+    152.422
+   ],
+   "parts": [
+    "left_shell"
+   ]
+  },
+  {
+   "v1_id": 41,
+   "kind": "servo idler",
+   "was": "M2×5",
+   "seat": "neck_pitch",
+   "servo_hole": "idler",
+   "part_rows": [
+    8
+   ],
+   "now": "M2×5",
+   "grip": 3.4,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 1.6,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat neck_pitch (servo-screws.json)",
+   "head_mm": [
+    32.0,
+    17.9,
+    152.422
+   ],
+   "parts": [
+    "left_shell"
+   ]
+  },
+  {
+   "v1_id": 43,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "neck_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    27
+   ],
+   "now": "M2×5",
+   "grip": 2.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat neck_pitch (servo-screws.json)",
+   "head_mm": [
+    34.0,
+    -13.5,
+    174.922
+   ],
+   "parts": [
+    "neck"
+   ]
+  },
+  {
+   "v1_id": 44,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "neck_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    30
+   ],
+   "now": "M2×5",
+   "grip": 2.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat neck_pitch (servo-screws.json)",
+   "head_mm": [
+    34.0,
+    13.5,
+    174.922
+   ],
+   "parts": [
+    "neck"
+   ]
+  },
+  {
+   "v1_id": 45,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "neck_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    27
+   ],
+   "now": "M2×5",
+   "grip": 2.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat neck_pitch (servo-screws.json)",
+   "head_mm": [
+    18.0,
+    -13.5,
+    174.922
+   ],
+   "parts": [
+    "neck"
+   ]
+  },
+  {
+   "v1_id": 46,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "neck_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    30
+   ],
+   "now": "M2×5",
+   "grip": 2.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat neck_pitch (servo-screws.json)",
+   "head_mm": [
+    18.0,
+    13.5,
+    174.922
+   ],
+   "parts": [
+    "neck"
+   ]
+  },
+  {
+   "v1_id": 47,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "head_pitch",
+   "servo_hole": "horn",
+   "part_rows": [
+    31
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat head_pitch (servo-screws.json)",
+   "head_mm": [
+    32.0,
+    -17.5,
+    202.422
+   ],
+   "parts": [
+    "neck_pitch"
+   ],
+   "scene_screw": "32",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 48,
+   "kind": "servo idler",
+   "was": "M2×5",
+   "seat": "head_pitch",
+   "servo_hole": "idler",
+   "part_rows": [
+    31
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat head_pitch (servo-screws.json)",
+   "head_mm": [
+    32.0,
+    17.5,
+    202.422
+   ],
+   "parts": [
+    "neck_pitch"
+   ]
+  },
+  {
+   "v1_id": 51,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "head_pitch",
+   "servo_hole": "horn",
+   "part_rows": [
+    31
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat head_pitch (servo-screws.json)",
+   "head_mm": [
+    20.0,
+    -17.5,
+    202.422
+   ],
+   "parts": [
+    "neck_pitch"
+   ],
+   "scene_screw": "34",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 52,
+   "kind": "servo idler",
+   "was": "M2×5",
+   "seat": "head_pitch",
+   "servo_hole": "idler",
+   "part_rows": [
+    31
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat head_pitch (servo-screws.json)",
+   "head_mm": [
+    20.0,
+    17.5,
+    202.422
+   ],
+   "parts": [
+    "neck_pitch"
+   ]
+  },
+  {
+   "v1_id": 55,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "head_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    27
+   ],
+   "now": "M2×5",
+   "grip": 2.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat head_pitch (servo-screws.json)",
+   "head_mm": [
+    18.0,
+    -13.5,
+    179.922
+   ],
+   "parts": [
+    "neck"
+   ]
+  },
+  {
+   "v1_id": 56,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "head_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    30
+   ],
+   "now": "M2×5",
+   "grip": 2.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat head_pitch (servo-screws.json)",
+   "head_mm": [
+    18.0,
+    13.5,
+    179.922
+   ],
+   "parts": [
+    "neck"
+   ]
+  },
+  {
+   "v1_id": 57,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "head_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    27
+   ],
+   "now": "M2×5",
+   "grip": 2.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat head_pitch (servo-screws.json)",
+   "head_mm": [
+    34.0,
+    -13.5,
+    179.922
+   ],
+   "parts": [
+    "neck"
+   ]
+  },
+  {
+   "v1_id": 58,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "head_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    30
+   ],
+   "now": "M2×5",
+   "grip": 2.0,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat head_pitch (servo-screws.json)",
+   "head_mm": [
+    34.0,
+    13.5,
+    179.922
+   ],
+   "parts": [
+    "neck"
+   ]
+  },
+  {
+   "v1_id": 59,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "head_yaw",
+   "servo_hole": "horn",
+   "part_rows": [
+    31
+   ],
+   "now": "M2×5",
+   "grip": 2.9,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.1,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat head_yaw (servo-screws.json)",
+   "head_mm": [
+    20.0,
+    0.0,
+    218.215
+   ],
+   "parts": [
+    "neck_pitch"
+   ],
+   "scene_screw": "50",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 61,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "head_yaw",
+   "servo_hole": "horn",
+   "part_rows": [
+    31
+   ],
+   "now": "M2×5",
+   "grip": 2.9,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.1,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat head_yaw (servo-screws.json)",
+   "head_mm": [
+    32.0,
+    0.0,
+    218.215
+   ],
+   "parts": [
+    "neck_pitch"
+   ],
+   "scene_screw": "37",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 63,
+   "kind": "servo horn",
+   "was": "M2×6",
+   "seat": "mouth",
+   "servo_hole": "horn",
+   "part_rows": [
+    48
+   ],
+   "now": "M2×5",
+   "grip": 3.69,
+   "depth": 2.5,
+   "deeper": 0.7,
+   "raise_mm": 0.0,
+   "eng": 2.01,
+   "eng_min": 1.6,
+   "change": "counterbore 0.7 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat mouth (servo-screws.json)",
+   "head_mm": [
+    26.1,
+    43.694,
+    232.615
+   ],
+   "parts": [
+    "jaw"
+   ],
+   "scene_screw": "54",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 65,
+   "kind": "servo horn",
+   "was": "M2×6",
+   "seat": "mouth",
+   "servo_hole": "horn",
+   "part_rows": [
+    48
+   ],
+   "now": "M2×5",
+   "grip": 4.32,
+   "depth": 2.5,
+   "deeper": 1.4,
+   "raise_mm": 0.0,
+   "eng": 2.08,
+   "eng_min": 1.6,
+   "change": "counterbore 1.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat mouth (servo-screws.json)",
+   "head_mm": [
+    26.1,
+    44.324,
+    244.615
+   ],
+   "parts": [
+    "jaw"
+   ],
+   "scene_screw": "52",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 67,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "head_roll",
+   "servo_hole": "horn",
+   "part_rows": [
+    33
+   ],
+   "now": "M2×5",
+   "grip": 3.39,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 1.61,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat head_roll (servo-screws.json)",
+   "head_mm": [
+    11.493,
+    -0.0,
+    229.615
+   ],
+   "parts": [
+    "yaw_roll_motion"
+   ],
+   "scene_screw": "41",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 68,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    33,
+    43
+   ],
+   "now": "M2×5",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE: no HD-1910 seat measured for this hole; fastener_check what-if decides where it is placed",
+   "source": "none",
+   "head_mm": [
+    11.49,
+    6.0,
+    235.615
+   ],
+   "parts": [
+    "yaw_roll_motion",
+    "xl330"
+   ],
+   "scene_screw": "39",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 69,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    33,
+    43
+   ],
+   "now": "M2×5",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE: no HD-1910 seat measured for this hole; fastener_check what-if decides where it is placed",
+   "source": "none",
+   "head_mm": [
+    11.49,
+    0.0,
+    241.615
+   ],
+   "parts": [
+    "yaw_roll_motion",
+    "xl330"
+   ],
+   "scene_screw": "38",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 70,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    33,
+    43
+   ],
+   "now": "M2×5",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE: no HD-1910 seat measured for this hole; fastener_check what-if decides where it is placed",
+   "source": "none",
+   "head_mm": [
+    11.49,
+    -6.0,
+    235.615
+   ],
+   "parts": [
+    "yaw_roll_motion",
+    "xl330"
+   ],
+   "scene_screw": "40",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 71,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "right_hip_roll",
+   "servo_hole": "horn",
+   "part_rows": [
+    57
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat right_hip_roll (servo-screws.json)",
+   "head_mm": [
+    23.5,
+    -11.5,
+    102.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "57",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 72,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "right_hip_roll",
+   "servo_hole": "horn",
+   "part_rows": [
+    57
+   ],
+   "now": "M2×5",
+   "grip": 3.0,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat right_hip_roll (servo-screws.json)",
+   "head_mm": [
+    23.5,
+    -17.5,
+    108.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "56",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 73,
+   "kind": "servo horn",
+   "was": "M2×10",
+   "seat": "right_hip_roll",
+   "servo_hole": "horn",
+   "part_rows": [
+    57
+   ],
+   "now": "M2×5",
+   "grip": 8.33,
+   "depth": 2.5,
+   "deeper": 5.4,
+   "raise_mm": 0.0,
+   "eng": 2.07,
+   "eng_min": 1.6,
+   "change": "counterbore 5.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_hip_roll (servo-screws.json)",
+   "head_mm": [
+    28.826,
+    -23.5,
+    102.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "45",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 74,
+   "kind": "servo horn",
+   "was": "M2×10",
+   "seat": "right_hip_roll",
+   "servo_hole": "horn",
+   "part_rows": [
+    57
+   ],
+   "now": "M2×5",
+   "grip": 8.32,
+   "depth": 2.5,
+   "deeper": 5.4,
+   "raise_mm": 0.0,
+   "eng": 2.08,
+   "eng_min": 1.6,
+   "change": "counterbore 5.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_hip_roll (servo-screws.json)",
+   "head_mm": [
+    28.817,
+    -17.5,
+    96.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "44",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 75,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "right_hip_roll",
+   "servo_hole": "case corner",
+   "part_rows": [
+    53
+   ],
+   "now": "M2×5",
+   "grip": 2.99,
+   "depth": 6.0,
+   "deeper": 1.0,
+   "raise_mm": 0.0,
+   "eng": 3.01,
+   "eng_min": 3.0,
+   "change": "counterbore 1.0 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_hip_roll (servo-screws.json)",
+   "head_mm": [
+    -8.494,
+    -25.5,
+    110.0
+   ],
+   "parts": [
+    "yaw2roll"
+   ]
+  },
+  {
+   "v1_id": 76,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "right_hip_roll",
+   "servo_hole": "case corner",
+   "part_rows": [
+    55
+   ],
+   "now": "M2×5",
+   "grip": 1.25,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.75,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat right_hip_roll (servo-screws.json)",
+   "head_mm": [
+    18.747,
+    -25.5,
+    80.0
+   ],
+   "parts": [
+    "bearing_roll"
+   ]
+  },
+  {
+   "v1_id": 77,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "right_hip_roll",
+   "servo_hole": "case corner",
+   "part_rows": [
+    53
+   ],
+   "now": "M2×5",
+   "grip": 2.99,
+   "depth": 6.0,
+   "deeper": 1.0,
+   "raise_mm": 0.0,
+   "eng": 3.01,
+   "eng_min": 3.0,
+   "change": "counterbore 1.0 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_hip_roll (servo-screws.json)",
+   "head_mm": [
+    -8.491,
+    -9.5,
+    110.0
+   ],
+   "parts": [
+    "yaw2roll"
+   ]
+  },
+  {
+   "v1_id": 78,
+   "kind": "servo case corner",
+   "was": "M2×5",
+   "seat": "right_hip_roll",
+   "servo_hole": "case corner",
+   "part_rows": [
+    55
+   ],
+   "now": "M2×5",
+   "grip": 1.23,
+   "depth": 6.0,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 3.77,
+   "eng_min": 3.0,
+   "change": "none",
+   "source": "HD-1910 seat right_hip_roll (servo-screws.json)",
+   "head_mm": [
+    18.729,
+    -9.5,
+    80.0
+   ],
+   "parts": [
+    "bearing_roll"
+   ]
+  },
+  {
+   "v1_id": 79,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "right_knee",
+   "servo_hole": "horn",
+   "part_rows": [
+    65
+   ],
+   "now": "M2×5",
+   "grip": 2.8,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.2,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat right_knee (servo-screws.json)",
+   "head_mm": [
+    -27.534,
+    -37.699,
+    76.257
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 80,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "right_knee",
+   "servo_hole": "horn",
+   "part_rows": [
+    65
+   ],
+   "now": "M2×5",
+   "grip": 2.8,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.2,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat right_knee (servo-screws.json)",
+   "head_mm": [
+    -36.02,
+    -37.703,
+    76.257
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 81,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "right_knee",
+   "servo_hole": "horn",
+   "part_rows": [
+    65
+   ],
+   "now": "M2×5",
+   "grip": 2.8,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.2,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat right_knee (servo-screws.json)",
+   "head_mm": [
+    -36.02,
+    -37.701,
+    84.743
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 82,
+   "kind": "servo horn",
+   "was": "M2×5",
+   "seat": "right_knee",
+   "servo_hole": "horn",
+   "part_rows": [
+    65
+   ],
+   "now": "M2×5",
+   "grip": 2.8,
+   "depth": 2.5,
+   "deeper": 0.0,
+   "raise_mm": 0.0,
+   "eng": 2.2,
+   "eng_min": 1.6,
+   "change": "none",
+   "source": "HD-1910 seat right_knee (servo-screws.json)",
+   "head_mm": [
+    -27.534,
+    -37.698,
+    84.743
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 83,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "right_knee",
+   "servo_hole": "case corner",
+   "part_rows": [
+    61
+   ],
+   "now": "M2×5",
+   "grip": 2.35,
+   "depth": 6.0,
+   "deeper": 0.4,
+   "raise_mm": 0.0,
+   "eng": 3.05,
+   "eng_min": 3.0,
+   "change": "counterbore 0.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_knee (servo-screws.json)",
+   "head_mm": [
+    -39.777,
+    -41.148,
+    103.0
+   ],
+   "parts": [
+    "upper_leg_rigidity_plate"
+   ]
+  },
+  {
+   "v1_id": 84,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "right_knee",
+   "servo_hole": "case corner",
+   "part_rows": [
+    61
+   ],
+   "now": "M2×5",
+   "grip": 2.44,
+   "depth": 6.0,
+   "deeper": 0.5,
+   "raise_mm": 0.0,
+   "eng": 3.06,
+   "eng_min": 3.0,
+   "change": "counterbore 0.5 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_knee (servo-screws.json)",
+   "head_mm": [
+    -23.777,
+    -41.056,
+    103.0
+   ],
+   "parts": [
+    "upper_leg_rigidity_plate"
+   ]
+  },
+  {
+   "v1_id": 85,
+   "kind": "servo horn",
+   "was": "M2×8",
+   "seat": "right_hip_pitch",
+   "servo_hole": "horn",
+   "part_rows": [
+    57
+   ],
+   "now": "M2×5",
+   "grip": 6.3,
+   "depth": 2.5,
+   "deeper": 3.3,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "counterbore 3.3 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    4.0,
+    -34.2,
+    108.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "20",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 86,
+   "kind": "servo horn",
+   "was": "M2×8",
+   "seat": "right_hip_pitch",
+   "servo_hole": "horn",
+   "part_rows": [
+    57
+   ],
+   "now": "M2×5",
+   "grip": 6.3,
+   "depth": 2.5,
+   "deeper": 3.3,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "counterbore 3.3 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    10.0,
+    -34.205,
+    102.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "19",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 87,
+   "kind": "servo horn",
+   "was": "M2×8",
+   "seat": "right_hip_pitch",
+   "servo_hole": "horn",
+   "part_rows": [
+    57
+   ],
+   "now": "M2×5",
+   "grip": 6.33,
+   "depth": 2.5,
+   "deeper": 3.4,
+   "raise_mm": 0.0,
+   "eng": 2.07,
+   "eng_min": 1.6,
+   "change": "counterbore 3.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    4.0,
+    -34.174,
+    96.5
+   ],
+   "parts": [
+    "hip_l"
+   ],
+   "scene_screw": "17",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 88,
+   "kind": "servo horn",
+   "was": "M2×8",
+   "seat": "right_hip_pitch",
+   "servo_hole": "horn",
+   "part_rows": [
+    57
+   ],
+   "now": "M2×5",
+   "grip": 6.32,
+   "depth": 2.5,
+   "deeper": 3.4,
+   "raise_mm": 0.0,
+   "eng": 2.08,
+   "eng_min": 1.6,
+   "change": "counterbore 3.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    -2.0,
+    -34.179,
+    102.5
+   ],
+   "parts": [
+    "hip_l"
+   ]
+  },
+  {
+   "v1_id": 89,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "right_hip_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    61
+   ],
+   "now": "M2×5",
+   "grip": 2.38,
+   "depth": 6.0,
+   "deeper": 0.4,
+   "raise_mm": 0.0,
+   "eng": 3.02,
+   "eng_min": 3.0,
+   "change": "counterbore 0.4 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    -18.5,
+    -41.123,
+    94.5
+   ],
+   "parts": [
+    "upper_leg_rigidity_plate"
+   ]
+  },
+  {
+   "v1_id": 90,
+   "kind": "servo case corner",
+   "was": "M2×6",
+   "seat": "right_hip_pitch",
+   "servo_hole": "case corner",
+   "part_rows": [
+    61
+   ],
+   "now": "M2×5",
+   "grip": 2.56,
+   "depth": 6.0,
+   "deeper": 0.6,
+   "raise_mm": 0.0,
+   "eng": 3.04,
+   "eng_min": 3.0,
+   "change": "counterbore 0.6 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_hip_pitch (servo-screws.json)",
+   "head_mm": [
+    -18.5,
+    -40.94,
+    110.5
+   ],
+   "parts": [
+    "upper_leg_rigidity_plate"
+   ]
+  },
+  {
+   "v1_id": 91,
+   "kind": "servo horn",
+   "was": "M2×6",
+   "seat": "right_ankle",
+   "servo_hole": "horn",
+   "part_rows": [
+    66
+   ],
+   "now": "M2×5",
+   "grip": 4.5,
+   "depth": 2.5,
+   "deeper": 1.5,
+   "raise_mm": 0.0,
+   "eng": 2.0,
+   "eng_min": 1.6,
+   "change": "counterbore 1.5 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_ankle (servo-screws.json)",
+   "head_mm": [
+    -37.777,
+    -69.001,
+    38.5
+   ],
+   "parts": [
+    "ankle_right"
+   ]
+  },
+  {
+   "v1_id": 92,
+   "kind": "servo horn",
+   "was": "M2×6",
+   "seat": "right_ankle",
+   "servo_hole": "horn",
+   "part_rows": [
+    66
+   ],
+   "now": "M2×5",
+   "grip": 5.03,
+   "depth": 2.5,
+   "deeper": 2.1,
+   "raise_mm": 0.0,
+   "eng": 2.07,
+   "eng_min": 1.6,
+   "change": "counterbore 2.1 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_ankle (servo-screws.json)",
+   "head_mm": [
+    -31.777,
+    -69.527,
+    32.5
+   ],
+   "parts": [
+    "ankle_right"
+   ]
+  },
+  {
+   "v1_id": 93,
+   "kind": "servo horn",
+   "was": "M2×6",
+   "seat": "right_ankle",
+   "servo_hole": "horn",
+   "part_rows": [
+    66
+   ],
+   "now": "M2×5",
+   "grip": 4.49,
+   "depth": 2.5,
+   "deeper": 1.5,
+   "raise_mm": 0.0,
+   "eng": 2.01,
+   "eng_min": 1.6,
+   "change": "counterbore 1.5 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_ankle (servo-screws.json)",
+   "head_mm": [
+    -25.777,
+    -68.994,
+    38.5
+   ],
+   "parts": [
+    "ankle_right"
+   ]
+  },
+  {
+   "v1_id": 94,
+   "kind": "servo horn",
+   "was": "M2×6",
+   "seat": "right_ankle",
+   "servo_hole": "horn",
+   "part_rows": [
+    66
+   ],
+   "now": "M2×5",
+   "grip": 3.96,
+   "depth": 2.5,
+   "deeper": 1.0,
+   "raise_mm": 0.0,
+   "eng": 2.04,
+   "eng_min": 1.6,
+   "change": "counterbore 1.0 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_ankle (servo-screws.json)",
+   "head_mm": [
+    -31.777,
+    -68.462,
+    44.5
+   ],
+   "parts": [
+    "ankle_right"
+   ]
+  },
+  {
+   "v1_id": 95,
+   "kind": "servo case corner",
+   "was": "M2×10",
+   "seat": "right_ankle",
+   "servo_hole": "case corner",
+   "part_rows": [
+    65
+   ],
+   "now": "M2×5",
+   "grip": 5.1,
+   "depth": 6.0,
+   "deeper": 3.1,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "counterbore 3.1 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_ankle (servo-screws.json)",
+   "head_mm": [
+    -23.777,
+    -33.398,
+    61.0
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 96,
+   "kind": "servo case corner",
+   "was": "M2×10",
+   "seat": "right_ankle",
+   "servo_hole": "case corner",
+   "part_rows": [
+    65
+   ],
+   "now": "M2×5",
+   "grip": 5.1,
+   "depth": 6.0,
+   "deeper": 3.1,
+   "raise_mm": 0.0,
+   "eng": 3.0,
+   "eng_min": 3.0,
+   "change": "counterbore 3.1 mm deeper (Ø4.2) in the part under the head",
+   "source": "HD-1910 seat right_ankle (servo-screws.json)",
+   "head_mm": [
+    -39.777,
+    -33.404,
+    61.0
+   ],
+   "parts": [
+    "leg"
+   ]
+  },
+  {
+   "v1_id": 97,
+   "kind": "part to part",
+   "was": "M2×6",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    1,
+    8
+   ],
+   "now": "M2×8",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE from the bill; fastener_check what-if decides where it is placed",
+   "source": "no measured window",
+   "head_mm": [
+    -38.0,
+    2.0,
+    154.922
+   ],
+   "parts": [
+    "right_shell",
+    "left_shell"
+   ]
+  },
+  {
+   "v1_id": 98,
+   "kind": "part to part",
+   "was": "M2×6",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    24,
+    26
+   ],
+   "now": "M2×8",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE from the bill; fastener_check what-if decides where it is placed",
+   "source": "no measured window",
+   "head_mm": [
+    -14.279,
+    49.77,
+    30.389
+   ],
+   "parts": [
+    "foot_left",
+    "ankle_left"
+   ],
+   "scene_screw": "30",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 99,
+   "kind": "part to part",
+   "was": "M2×8",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    42,
+    49
+   ],
+   "now": "M2×8",
+   "grip": 2.8,
+   "depth": 11.2,
+   "deeper": 0.0,
+   "eng": 5.2,
+   "eng_min": 5.0,
+   "pilot_need_mm": 5.7,
+   "change": "none",
+   "source": "V1 measured window 5.80-14.00",
+   "head_mm": [
+    -23.4,
+    0.0,
+    232.311
+   ],
+   "parts": [
+    "top_head_shell",
+    "bottom_head_shell"
+   ],
+   "scene_screw": "55",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 100,
+   "kind": "part to part",
+   "was": "M2×8",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    42,
+    49
+   ],
+   "now": "M2×8",
+   "grip": 2.8,
+   "depth": 11.2,
+   "deeper": 0.0,
+   "eng": 5.2,
+   "eng_min": 5.0,
+   "pilot_need_mm": 5.7,
+   "change": "none",
+   "source": "V1 measured window 5.80-14.00",
+   "head_mm": [
+    75.6,
+    -39.0,
+    232.311
+   ],
+   "parts": [
+    "top_head_shell",
+    "bottom_head_shell"
+   ],
+   "scene_screw": "42",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 101,
+   "kind": "part to part",
+   "was": "M2×8",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    42,
+    49
+   ],
+   "now": "M2×8",
+   "grip": 2.8,
+   "depth": 11.2,
+   "deeper": 0.0,
+   "eng": 5.2,
+   "eng_min": 5.0,
+   "pilot_need_mm": 5.7,
+   "change": "none",
+   "source": "V1 measured window 5.80-14.00",
+   "head_mm": [
+    75.6,
+    39.0,
+    232.311
+   ],
+   "parts": [
+    "top_head_shell",
+    "bottom_head_shell"
+   ],
+   "scene_screw": "43",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 102,
+   "kind": "part to part",
+   "was": "M2×6",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    66,
+    69
+   ],
+   "now": "M2×8",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE from the bill; fastener_check what-if decides where it is placed",
+   "source": "no measured window",
+   "head_mm": [
+    -14.303,
+    -49.77,
+    30.389
+   ],
+   "parts": [
+    "ankle_right",
+    "foot_right"
+   ],
+   "scene_screw": "46",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 103,
+   "kind": "part to part",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    2,
+    5
+   ],
+   "now": "M2×8",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE from the bill; fastener_check what-if decides where it is placed",
+   "source": "no measured window",
+   "head_mm": [
+    -32.3,
+    25.0,
+    156.078
+   ],
+   "parts": [
+    "banana_pcb_locker",
+    "power_support"
+   ],
+   "scene_screw": "58",
+   "whatif_geometry": "FAIL"
+  },
+  {
+   "v1_id": 104,
+   "kind": "part to part",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    2,
+    5
+   ],
+   "now": "M2×8",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE from the bill; fastener_check what-if decides where it is placed",
+   "source": "no measured window",
+   "head_mm": [
+    -32.3,
+    -25.0,
+    156.078
+   ],
+   "parts": [
+    "banana_pcb_locker",
+    "power_support"
+   ],
+   "scene_screw": "59",
+   "whatif_geometry": "PASS"
+  },
+  {
+   "v1_id": 105,
+   "kind": "part to part",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    38
+   ],
+   "now": "M2×8",
+   "grip": 0.75,
+   "depth": 4.25,
+   "deeper": 0.0,
+   "eng": 7.25,
+   "eng_min": 5.0,
+   "pilot_need_mm": 7.75,
+   "change": "pilot Ø1.65 drilled 7.8 mm deep in a boss >= Ø6.7",
+   "source": "V1 measured window 3.75-5.00",
+   "head_mm": [
+    72.9,
+    -6.841,
+    261.615
+   ],
+   "parts": [
+    "face_part"
+   ],
+   "scene_screw": "60",
+   "whatif_geometry": "FAIL"
+  },
+  {
+   "v1_id": 106,
+   "kind": "part to part",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    38
+   ],
+   "now": "M2×8",
+   "grip": 0.75,
+   "depth": 4.25,
+   "deeper": 0.0,
+   "eng": 7.25,
+   "eng_min": 5.0,
+   "pilot_need_mm": 7.75,
+   "change": "pilot Ø1.65 drilled 7.8 mm deep in a boss >= Ø6.7",
+   "source": "V1 measured window 3.75-5.00",
+   "head_mm": [
+    72.9,
+    6.659,
+    261.615
+   ],
+   "parts": [
+    "face_part"
+   ],
+   "scene_screw": "61",
+   "whatif_geometry": "FAIL"
+  },
+  {
+   "v1_id": 107,
+   "kind": "part to part",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    38
+   ],
+   "now": "M2×8",
+   "grip": 0.75,
+   "depth": 4.25,
+   "deeper": 0.0,
+   "eng": 7.25,
+   "eng_min": 5.0,
+   "pilot_need_mm": 7.75,
+   "change": "pilot Ø1.65 drilled 7.8 mm deep in a boss >= Ø6.7",
+   "source": "V1 measured window 3.75-5.00",
+   "head_mm": [
+    72.9,
+    6.659,
+    240.615
+   ],
+   "parts": [
+    "face_part"
+   ],
+   "scene_screw": "62",
+   "whatif_geometry": "FAIL"
+  },
+  {
+   "v1_id": 108,
+   "kind": "part to part",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    38
+   ],
+   "now": "M2×8",
+   "grip": 0.75,
+   "depth": 4.25,
+   "deeper": 0.0,
+   "eng": 7.25,
+   "eng_min": 5.0,
+   "pilot_need_mm": 7.75,
+   "change": "pilot Ø1.65 drilled 7.8 mm deep in a boss >= Ø6.7",
+   "source": "V1 measured window 3.75-5.00",
+   "head_mm": [
+    72.9,
+    -6.841,
+    240.615
+   ],
+   "parts": [
+    "face_part"
+   ],
+   "scene_screw": "63",
+   "whatif_geometry": "FAIL"
+  },
+  {
+   "v1_id": 109,
+   "kind": "servo case",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    33,
+    34
+   ],
+   "now": "M2×5",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE: no HD-1910 seat measured for this hole; fastener_check what-if decides where it is placed",
+   "source": "none",
+   "head_mm": [
+    33.995,
+    7.503,
+    248.624
+   ],
+   "parts": [
+    "yaw_roll_motion",
+    "xl330"
+   ]
+  },
+  {
+   "v1_id": 110,
+   "kind": "part to part",
+   "was": "M2×8",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    41,
+    49
+   ],
+   "now": "M2×8",
+   "grip": 2.6,
+   "depth": 9.2,
+   "deeper": 0.0,
+   "eng": 5.4,
+   "eng_min": 5.0,
+   "pilot_need_mm": 5.9,
+   "change": "none",
+   "source": "V1 measured window 5.60-11.80",
+   "head_mm": [
+    3.1,
+    -30.0,
+    233.215
+   ],
+   "parts": [
+    "motor_support",
+    "bottom_head_shell"
+   ]
+  },
+  {
+   "v1_id": 111,
+   "kind": "part to part",
+   "was": "M2×8",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    41,
+    49
+   ],
+   "now": "M2×8",
+   "grip": 2.6,
+   "depth": 9.2,
+   "deeper": 0.0,
+   "eng": 5.4,
+   "eng_min": 5.0,
+   "pilot_need_mm": 5.9,
+   "change": "none",
+   "source": "V1 measured window 5.60-11.80",
+   "head_mm": [
+    49.1,
+    9.35,
+    233.215
+   ],
+   "parts": [
+    "motor_support",
+    "bottom_head_shell"
+   ]
+  },
+  {
+   "v1_id": 114,
+   "kind": "part to part",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    10,
+    13
+   ],
+   "now": "M2×8",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE from the bill; fastener_check what-if decides where it is placed",
+   "source": "no measured window",
+   "head_mm": [
+    18.76,
+    26.503,
+    114.999
+   ],
+   "parts": [
+    "yaw2roll",
+    "bearing_roll"
+   ]
+  },
+  {
+   "v1_id": 115,
+   "kind": "part to part",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    10,
+    13
+   ],
+   "now": "M2×8",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE from the bill; fastener_check what-if decides where it is placed",
+   "source": "no measured window",
+   "head_mm": [
+    18.779,
+    8.502,
+    114.997
+   ],
+   "parts": [
+    "yaw2roll",
+    "bearing_roll"
+   ]
+  },
+  {
+   "v1_id": 116,
+   "kind": "part to part",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    10,
+    13
+   ],
+   "now": "M2×8",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE from the bill; fastener_check what-if decides where it is placed",
+   "source": "no measured window",
+   "head_mm": [
+    18.76,
+    -8.497,
+    114.999
+   ],
+   "parts": [
+    "yaw2roll",
+    "bearing_roll"
+   ]
+  },
+  {
+   "v1_id": 117,
+   "kind": "part to part",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    10,
+    13
+   ],
+   "now": "M2×8",
+   "grip": null,
+   "deeper": null,
+   "change": "CANNOT DETERMINE from the bill; fastener_check what-if decides where it is placed",
+   "source": "no measured window",
+   "head_mm": [
+    18.779,
+    -26.498,
+    114.997
+   ],
+   "parts": [
+    "yaw2roll",
+    "bearing_roll"
+   ]
+  },
+  {
+   "v1_id": 126,
+   "kind": "board (not in CAD)",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    38
+   ],
+   "now": "M2×8",
+   "grip": 1.6,
+   "depth": null,
+   "deeper": 0.0,
+   "eng": 6.4,
+   "eng_min": 5.0,
+   "pilot_need_mm": 6.9,
+   "change": "pilot Ø1.65 drilled 6.9 mm deep in a boss >= Ø6.7",
+   "source": "board not in CAD: grip = PCB 1.6 mm ASSUMED",
+   "head_mm": [
+    77.1,
+    32.309,
+    251.115
+   ],
+   "parts": [
+    "face_part"
+   ]
+  },
+  {
+   "v1_id": 127,
+   "kind": "board (not in CAD)",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    38
+   ],
+   "now": "M2×8",
+   "grip": 1.6,
+   "depth": null,
+   "deeper": 0.0,
+   "eng": 6.4,
+   "eng_min": 5.0,
+   "pilot_need_mm": 6.9,
+   "change": "pilot Ø1.65 drilled 6.9 mm deep in a boss >= Ø6.7",
+   "source": "board not in CAD: grip = PCB 1.6 mm ASSUMED",
+   "head_mm": [
+    77.1,
+    12.509,
+    251.115
+   ],
+   "parts": [
+    "face_part"
+   ]
+  },
+  {
+   "v1_id": 128,
+   "kind": "board (not in CAD)",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    50
+   ],
+   "now": "M2×8",
+   "grip": 1.6,
+   "depth": null,
+   "deeper": 0.0,
+   "eng": 6.4,
+   "eng_min": 5.0,
+   "pilot_need_mm": 6.9,
+   "change": "pilot Ø1.65 drilled 6.9 mm deep in a boss >= Ø6.7",
+   "source": "board not in CAD: grip = PCB 1.6 mm ASSUMED",
+   "head_mm": [
+    63.68,
+    9.909,
+    251.115
+   ],
+   "parts": [
+    "m12_lens_holder"
+   ]
+  },
+  {
+   "v1_id": 129,
+   "kind": "board (not in CAD)",
+   "was": "M2×5",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    50
+   ],
+   "now": "M2×8",
+   "grip": 1.6,
+   "depth": null,
+   "deeper": 0.0,
+   "eng": 6.4,
+   "eng_min": 5.0,
+   "pilot_need_mm": 6.9,
+   "change": "pilot Ø1.65 drilled 6.9 mm deep in a boss >= Ø6.7",
+   "source": "board not in CAD: grip = PCB 1.6 mm ASSUMED",
+   "head_mm": [
+    63.68,
+    -10.091,
+    251.115
+   ],
+   "parts": [
+    "m12_lens_holder"
+   ]
+  },
+  {
+   "v1_id": 130,
+   "kind": "standoff",
+   "was": "M2.5 standoff 7",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    38,
+    51
+   ],
+   "now": "M2 standoff 7+3",
+   "change": "M2.5 -> M2 standoff; face pilot re-drilled to 1.65 mm for its M2 male end",
+   "grip": null,
+   "eng": null,
+   "source": "board hardware",
+   "head_mm": [
+    59.6,
+    29.0,
+    239.5
+   ],
+   "parts": [
+    "face_part",
+    "pcb__raspberry_pi_zero_2_w"
+   ]
+  },
+  {
+   "v1_id": 131,
+   "kind": "board",
+   "was": "M2.5×4",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    45,
+    51
+   ],
+   "now": "M2×5",
+   "change": "HAT onto M2 standoff: M2.5x4 -> M2x5, HAT hole stays (M2 passes a 2.7 hole)",
+   "grip": 1.6,
+   "eng": 3.4,
+   "source": "PCB 1.6 mm ASSUMED; brass female thread",
+   "head_mm": [
+    58.76,
+    29.0,
+    239.5
+   ],
+   "parts": [
+    "elec_rpi_robot_hat_pcb",
+    "pcb__raspberry_pi_zero_2_w"
+   ]
+  },
+  {
+   "v1_id": 132,
+   "kind": "standoff",
+   "was": "M2.5 standoff 7",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    38,
+    51
+   ],
+   "now": "M2 standoff 7+3",
+   "change": "M2.5 -> M2 standoff; face pilot re-drilled to 1.65 mm for its M2 male end",
+   "grip": null,
+   "eng": null,
+   "source": "board hardware",
+   "head_mm": [
+    59.6,
+    29.0,
+    262.5
+   ],
+   "parts": [
+    "face_part",
+    "pcb__raspberry_pi_zero_2_w"
+   ]
+  },
+  {
+   "v1_id": 133,
+   "kind": "board",
+   "was": "M2.5×4",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    45,
+    51
+   ],
+   "now": "M2×5",
+   "change": "HAT onto M2 standoff: M2.5x4 -> M2x5, HAT hole stays (M2 passes a 2.7 hole)",
+   "grip": 1.6,
+   "eng": 3.4,
+   "source": "PCB 1.6 mm ASSUMED; brass female thread",
+   "head_mm": [
+    58.76,
+    29.0,
+    262.5
+   ],
+   "parts": [
+    "elec_rpi_robot_hat_pcb",
+    "pcb__raspberry_pi_zero_2_w"
+   ]
+  },
+  {
+   "v1_id": 134,
+   "kind": "standoff",
+   "was": "M2.5 standoff 7",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    38,
+    51
+   ],
+   "now": "M2 standoff 7+3",
+   "change": "M2.5 -> M2 standoff; face pilot re-drilled to 1.65 mm for its M2 male end",
+   "grip": null,
+   "eng": null,
+   "source": "board hardware",
+   "head_mm": [
+    59.6,
+    -29.0,
+    239.5
+   ],
+   "parts": [
+    "face_part",
+    "pcb__raspberry_pi_zero_2_w"
+   ]
+  },
+  {
+   "v1_id": 135,
+   "kind": "board",
+   "was": "M2.5×4",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    45,
+    51
+   ],
+   "now": "M2×5",
+   "change": "HAT onto M2 standoff: M2.5x4 -> M2x5, HAT hole stays (M2 passes a 2.7 hole)",
+   "grip": 1.6,
+   "eng": 3.4,
+   "source": "PCB 1.6 mm ASSUMED; brass female thread",
+   "head_mm": [
+    58.76,
+    -29.0,
+    239.5
+   ],
+   "parts": [
+    "elec_rpi_robot_hat_pcb",
+    "pcb__raspberry_pi_zero_2_w"
+   ]
+  },
+  {
+   "v1_id": 136,
+   "kind": "standoff",
+   "was": "M2.5 standoff 7",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    38,
+    51
+   ],
+   "now": "M2 standoff 7+3",
+   "change": "M2.5 -> M2 standoff; face pilot re-drilled to 1.65 mm for its M2 male end",
+   "grip": null,
+   "eng": null,
+   "source": "board hardware",
+   "head_mm": [
+    59.6,
+    -29.0,
+    262.5
+   ],
+   "parts": [
+    "face_part",
+    "pcb__raspberry_pi_zero_2_w"
+   ]
+  },
+  {
+   "v1_id": 137,
+   "kind": "board",
+   "was": "M2.5×4",
+   "seat": null,
+   "servo_hole": null,
+   "part_rows": [
+    45,
+    51
+   ],
+   "now": "M2×5",
+   "change": "HAT onto M2 standoff: M2.5x4 -> M2x5, HAT hole stays (M2 passes a 2.7 hole)",
+   "grip": 1.6,
+   "eng": 3.4,
+   "source": "PCB 1.6 mm ASSUMED; brass female thread",
+   "head_mm": [
+    58.76,
+    -29.0,
+    262.5
+   ],
+   "parts": [
+    "elec_rpi_robot_hat_pcb",
+    "pcb__raspberry_pi_zero_2_w"
+   ]
+  }
+ ],
+ "placed": [
+  {
+   "screw": "0",
+   "step": 39,
+   "bill_v1_id": 28,
+   "bill_kind": "servo horn",
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.65,
+     "clearance_d_mm": 2.56,
+     "engagement_mm": 5.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "20 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.66,
+     "clearance_d_mm": 2.55,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "20 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "1",
+   "step": 39,
+   "bill_v1_id": 30,
+   "bill_kind": "servo horn",
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.64,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "20 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.64,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "20 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "2",
+   "step": 45,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×10",
+   "now": "M2×8",
+   "deeper": 2.3,
+   "scene_grip_mm": 5.25,
+   "before": {
+    "spec": "M2×10",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.68,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 4.75,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 4.75 mm < 2.5 x d = 5.00 mm (default); head (dia 3.8) collides with 8 left_shell 1.75 mm above its seat",
+    "part_a": "8 left_shell",
+    "part_b": "1 right_shell",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 2.3,
+    "measured": {
+     "pilot_d_mm": 1.68,
+     "clearance_d_mm": null,
+     "engagement_mm": 4.75,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 4.75 mm < 2.5 x d = 5.00 mm (default); note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?); head (dia 3.8) collides with 8 left_shell 1.75 mm above its seat; no material under the head within 0.6 mm: the head has no seat",
+    "part_a": "1 right_shell",
+    "part_b": "1 right_shell",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "3",
+   "step": 45,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 2.0,
+   "scene_grip_mm": 4.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 4.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "1 right_shell",
+    "part_b": "28 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 2.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "1 right_shell",
+    "part_b": "28 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "4",
+   "step": 45,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 2.0,
+   "scene_grip_mm": 4.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 4.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "1 right_shell",
+    "part_b": "28 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 2.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "1 right_shell",
+    "part_b": "28 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "5",
+   "step": 45,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 2.0,
+   "scene_grip_mm": 4.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 4.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "1 right_shell",
+    "part_b": "28 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 2.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "1 right_shell",
+    "part_b": "28 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "6",
+   "step": 45,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 2.0,
+   "scene_grip_mm": 4.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 4.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "1 right_shell",
+    "part_b": "28 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 2.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "1 right_shell",
+    "part_b": "28 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "7",
+   "step": 37,
+   "bill_v1_id": 3,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "10 yaw2roll",
+    "part_b": "4 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "10 yaw2roll",
+    "part_b": "4 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "8",
+   "step": 37,
+   "bill_v1_id": 2,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "10 yaw2roll",
+    "part_b": "4 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "10 yaw2roll",
+    "part_b": "4 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "9",
+   "step": 37,
+   "bill_v1_id": 1,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "10 yaw2roll",
+    "part_b": "4 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "10 yaw2roll",
+    "part_b": "4 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "10",
+   "step": 37,
+   "bill_v1_id": 0,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "10 yaw2roll",
+    "part_b": "4 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "10 yaw2roll",
+    "part_b": "4 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "11",
+   "step": 38,
+   "bill_v1_id": 10,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "53 yaw2roll",
+    "part_b": "7 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "53 yaw2roll",
+    "part_b": "7 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "12",
+   "step": 38,
+   "bill_v1_id": 9,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "53 yaw2roll",
+    "part_b": "7 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "53 yaw2roll",
+    "part_b": "7 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "13",
+   "step": 38,
+   "bill_v1_id": 8,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "53 yaw2roll",
+    "part_b": "7 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "53 yaw2roll",
+    "part_b": "7 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "14",
+   "step": 38,
+   "bill_v1_id": 7,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "53 yaw2roll",
+    "part_b": "7 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "53 yaw2roll",
+    "part_b": "7 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "15",
+   "step": 17,
+   "bill_v1_id": 14,
+   "bill_kind": "servo horn",
+   "was": "M2×10",
+   "now": "M2×5",
+   "deeper": 1.3,
+   "scene_grip_mm": 3.25,
+   "before": {
+    "spec": "M2×10",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.41,
+     "engagement_mm": 6.5,
+     "bottoms_out_at_mm": 9.75
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "screw bottoms out 9.75 mm below the head, it is 10 mm long",
+    "part_a": "15 hip_l",
+    "part_b": "11 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.3,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.41,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "11 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "16",
+   "step": 17,
+   "bill_v1_id": 13,
+   "bill_kind": "servo horn",
+   "was": "M2×10",
+   "now": "M2×5",
+   "deeper": 1.3,
+   "scene_grip_mm": 3.25,
+   "before": {
+    "spec": "M2×10",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 6.25,
+     "bottoms_out_at_mm": 9.5
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "screw bottoms out 9.50 mm below the head, it is 10 mm long",
+    "part_a": "15 hip_l",
+    "part_b": "11 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.3,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "11 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "17",
+   "step": 40,
+   "bill_v1_id": 87,
+   "bill_kind": "servo horn",
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "63 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "63 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "18",
+   "step": 39,
+   "bill_v1_id": 27,
+   "bill_kind": "servo horn",
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "20 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "20 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "19",
+   "step": 40,
+   "bill_v1_id": 86,
+   "bill_kind": "servo horn",
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "63 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "63 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "20",
+   "step": 40,
+   "bill_v1_id": 85,
+   "bill_kind": "servo horn",
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "63 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "63 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "21",
+   "step": 39,
+   "bill_v1_id": 29,
+   "bill_kind": "servo horn",
+   "was": "M2×8",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "20 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "20 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "22",
+   "step": 12,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.75,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "66 ankle_right",
+    "part_b": "64 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "66 ankle_right",
+    "part_b": "64 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "23",
+   "step": 5,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.75,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "26 ankle_left",
+    "part_b": "22 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "26 ankle_left",
+    "part_b": "22 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "24",
+   "step": 12,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.75,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "66 ankle_right",
+    "part_b": "64 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "66 ankle_right",
+    "part_b": "64 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "25",
+   "step": 5,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.75,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "26 ankle_left",
+    "part_b": "22 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "26 ankle_left",
+    "part_b": "22 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "26",
+   "step": 12,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.75,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "66 ankle_right",
+    "part_b": "64 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "66 ankle_right",
+    "part_b": "64 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "27",
+   "step": 5,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.75,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "26 ankle_left",
+    "part_b": "22 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "26 ankle_left",
+    "part_b": "22 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "28",
+   "step": 12,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.75,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "66 ankle_right",
+    "part_b": "64 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "66 ankle_right",
+    "part_b": "64 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "29",
+   "step": 5,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.75,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "26 ankle_left",
+    "part_b": "22 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.18,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "26 ankle_left",
+    "part_b": "22 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "30",
+   "step": 6,
+   "bill_v1_id": 98,
+   "bill_kind": "part to part",
+   "was": "M2×6",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.75,
+   "before": {
+    "spec": "M2×6",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.69,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 4.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 4.25 mm < 2.5 x d = 5.00 mm (default)",
+    "part_a": "26 ankle_left",
+    "part_b": "24 foot_left",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.69,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 5.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "26 ankle_left",
+    "part_b": "24 foot_left",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "32",
+   "step": 42,
+   "bill_v1_id": 47,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "31 neck_pitch",
+    "part_b": "29 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "31 neck_pitch",
+    "part_b": "29 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "34",
+   "step": 42,
+   "bill_v1_id": 51,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "31 neck_pitch",
+    "part_b": "29 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "31 neck_pitch",
+    "part_b": "29 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "37",
+   "step": 30,
+   "bill_v1_id": 61,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "31 neck_pitch",
+    "part_b": "34 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "31 neck_pitch",
+    "part_b": "34 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "38",
+   "step": 31,
+   "bill_v1_id": 69,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.5,
+   "scene_grip_mm": 3.5,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 1.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 1.50 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "33 yaw_roll_motion",
+    "part_b": "43 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.5,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "33 yaw_roll_motion",
+    "part_b": "43 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "39",
+   "step": 31,
+   "bill_v1_id": 68,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.5,
+   "scene_grip_mm": 3.5,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 1.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 1.50 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "33 yaw_roll_motion",
+    "part_b": "43 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.5,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "33 yaw_roll_motion",
+    "part_b": "43 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "40",
+   "step": 31,
+   "bill_v1_id": 70,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.5,
+   "scene_grip_mm": 3.5,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 1.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 1.50 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "33 yaw_roll_motion",
+    "part_b": "43 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.5,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "33 yaw_roll_motion",
+    "part_b": "43 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "41",
+   "step": 31,
+   "bill_v1_id": 67,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.5,
+   "scene_grip_mm": 3.5,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 1.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 1.50 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "33 yaw_roll_motion",
+    "part_b": "43 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.5,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "33 yaw_roll_motion",
+    "part_b": "43 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "42",
+   "step": 35,
+   "bill_v1_id": 100,
+   "bill_kind": "part to part",
+   "was": "M2×8",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 2.5,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "49 bottom_head_shell",
+    "part_b": "42 top_head_shell",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "49 bottom_head_shell",
+    "part_b": "42 top_head_shell",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "43",
+   "step": 35,
+   "bill_v1_id": 101,
+   "bill_kind": "part to part",
+   "was": "M2×8",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 2.5,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "49 bottom_head_shell",
+    "part_b": "42 top_head_shell",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "49 bottom_head_shell",
+    "part_b": "42 top_head_shell",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "44",
+   "step": 21,
+   "bill_v1_id": 74,
+   "bill_kind": "servo horn",
+   "was": "M2×10",
+   "now": "M2×5",
+   "deeper": 1.3,
+   "scene_grip_mm": 3.25,
+   "before": {
+    "spec": "M2×10",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.41,
+     "engagement_mm": 6.25,
+     "bottoms_out_at_mm": 9.5
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "screw bottoms out 9.50 mm below the head, it is 10 mm long",
+    "part_a": "57 hip_l",
+    "part_b": "54 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.3,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.41,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "54 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "45",
+   "step": 21,
+   "bill_v1_id": 73,
+   "bill_kind": "servo horn",
+   "was": "M2×10",
+   "now": "M2×5",
+   "deeper": 1.3,
+   "scene_grip_mm": 3.25,
+   "before": {
+    "spec": "M2×10",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 6.5,
+     "bottoms_out_at_mm": 9.75
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "screw bottoms out 9.75 mm below the head, it is 10 mm long",
+    "part_a": "57 hip_l",
+    "part_b": "54 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.3,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 3.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "54 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "46",
+   "step": 13,
+   "bill_v1_id": 102,
+   "bill_kind": "part to part",
+   "was": "M2×6",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.75,
+   "before": {
+    "spec": "M2×6",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.69,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 4.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 4.25 mm < 2.5 x d = 5.00 mm (default)",
+    "part_a": "66 ankle_right",
+    "part_b": "69 foot_right",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.69,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 5.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "66 ankle_right",
+    "part_b": "69 foot_right",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "47",
+   "step": 17,
+   "bill_v1_id": 16,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "15 hip_l",
+    "part_b": "11 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "11 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "48",
+   "step": 17,
+   "bill_v1_id": 15,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "15 hip_l",
+    "part_b": "11 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "15 hip_l",
+    "part_b": "11 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "49",
+   "step": 40,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×6",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×6",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "63 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "63 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "50",
+   "step": 30,
+   "bill_v1_id": 59,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "31 neck_pitch",
+    "part_b": "34 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "31 neck_pitch",
+    "part_b": "34 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "52",
+   "step": 32,
+   "bill_v1_id": 65,
+   "bill_kind": "servo horn",
+   "was": "M2×6",
+   "now": "M2×5",
+   "deeper": 2.3,
+   "scene_grip_mm": 4.25,
+   "before": {
+    "spec": "M2×6",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 1.75,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 1.75 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "48 jaw",
+    "part_b": "39 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 2.3,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "48 jaw",
+    "part_b": "39 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "54",
+   "step": 32,
+   "bill_v1_id": 63,
+   "bill_kind": "servo horn",
+   "was": "M2×6",
+   "now": "M2×5",
+   "deeper": 1.8,
+   "scene_grip_mm": 3.75,
+   "before": {
+    "spec": "M2×6",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 2.25,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 2.25 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "48 jaw",
+    "part_b": "39 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.8,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.17,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "48 jaw",
+    "part_b": "39 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "55",
+   "step": 35,
+   "bill_v1_id": 99,
+   "bill_kind": "part to part",
+   "was": "M2×8",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 2.5,
+   "before": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "49 bottom_head_shell",
+    "part_b": "42 top_head_shell",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.57,
+     "engagement_mm": 5.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "49 bottom_head_shell",
+    "part_b": "42 top_head_shell",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "56",
+   "step": 21,
+   "bill_v1_id": 72,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "57 hip_l",
+    "part_b": "54 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "54 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "57",
+   "step": 21,
+   "bill_v1_id": 71,
+   "bill_kind": "servo horn",
+   "was": "M2×5",
+   "now": "M2×5",
+   "deeper": 1.0,
+   "scene_grip_mm": 3.0,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 2.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 2.00 mm < 1.5 x d = 3.00 mm (default)",
+    "part_a": "57 hip_l",
+    "part_b": "54 xl330",
+    "joint": "threaded-m2"
+   },
+   "after": {
+    "spec": "M2×5",
+    "deeper": 1.0,
+    "measured": {
+     "pilot_d_mm": 1.63,
+     "clearance_d_mm": 2.4,
+     "engagement_mm": 3.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "PASS",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "57 hip_l",
+    "part_b": "54 xl330",
+    "joint": "threaded-m2"
+   }
+  },
+  {
+   "screw": "58",
+   "step": 25,
+   "bill_v1_id": 103,
+   "bill_kind": "part to part",
+   "was": "M2×5",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.5,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.73,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 3.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 3.50 mm < 2.5 x d = 5.00 mm (default); head (dia 3.8) collides with 8 left_shell 1.75 mm above its seat",
+    "part_a": "2 banana_pcb_locker",
+    "part_b": "5 power_support",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 6.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "head (dia 3.8) collides with 8 left_shell 1.75 mm above its seat",
+    "part_a": "2 banana_pcb_locker",
+    "part_b": "5 power_support",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "59",
+   "step": 25,
+   "bill_v1_id": 104,
+   "bill_kind": "part to part",
+   "was": "M2×5",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 1.5,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.73,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 3.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "thread engagement 3.50 mm < 2.5 x d = 5.00 mm (default)",
+    "part_a": "2 banana_pcb_locker",
+    "part_b": "5 power_support",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": 2.16,
+     "engagement_mm": 6.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "PASS",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "PASS"
+    },
+    "geometry_why": "hole, engagement, head seat and length fit the joint",
+    "part_a": "2 banana_pcb_locker",
+    "part_b": "5 power_support",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "60",
+   "step": 33,
+   "bill_v1_id": 105,
+   "bill_kind": "part to part",
+   "was": "M2×5",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 0.5,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": null,
+     "engagement_mm": 4.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 4.50 mm < 2.5 x d = 5.00 mm (default); note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?)",
+    "part_a": "38 face_part",
+    "part_b": "38 face_part",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": null,
+     "engagement_mm": 4.75,
+     "bottoms_out_at_mm": 5.5
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 4.75 mm < 2.5 x d = 5.00 mm (default); screw bottoms out 5.50 mm below the head, it is 8 mm long; note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?)",
+    "part_a": "38 face_part",
+    "part_b": "38 face_part",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "61",
+   "step": 33,
+   "bill_v1_id": 106,
+   "bill_kind": "part to part",
+   "was": "M2×5",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 0.5,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": null,
+     "engagement_mm": 4.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "FAIL",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 4.50 mm < 2.5 x d = 5.00 mm (default); note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?)",
+    "part_a": "38 face_part",
+    "part_b": "38 face_part",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": null,
+     "engagement_mm": 4.75,
+     "bottoms_out_at_mm": 5.5
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "FAIL",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 4.75 mm < 2.5 x d = 5.00 mm (default); screw bottoms out 5.50 mm below the head, it is 8 mm long; note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?)",
+    "part_a": "38 face_part",
+    "part_b": "38 face_part",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "62",
+   "step": 33,
+   "bill_v1_id": 107,
+   "bill_kind": "part to part",
+   "was": "M2×5",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 0.5,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": null,
+     "engagement_mm": 4.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 4.50 mm < 2.5 x d = 5.00 mm (default); note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?)",
+    "part_a": "38 face_part",
+    "part_b": "38 face_part",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": null,
+     "engagement_mm": 4.75,
+     "bottoms_out_at_mm": 5.5
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 4.75 mm < 2.5 x d = 5.00 mm (default); screw bottoms out 5.50 mm below the head, it is 8 mm long; note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?)",
+    "part_a": "38 face_part",
+    "part_b": "38 face_part",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "63",
+   "step": 33,
+   "bill_v1_id": 108,
+   "bill_kind": "part to part",
+   "was": "M2×5",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": 0.5,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": null,
+     "engagement_mm": 4.5,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 4.50 mm < 2.5 x d = 5.00 mm (default); note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?)",
+    "part_a": "38 face_part",
+    "part_b": "38 face_part",
+    "joint": "self-tap-m2-pla"
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": 1.61,
+     "clearance_d_mm": null,
+     "engagement_mm": 4.75,
+     "bottoms_out_at_mm": 5.5
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "FAIL",
+     "layers": "FAIL",
+     "structure": "PASS",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 4.75 mm < 2.5 x d = 5.00 mm (default); screw bottoms out 5.50 mm below the head, it is 8 mm long; note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?)",
+    "part_a": "38 face_part",
+    "part_b": "38 face_part",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "1128",
+   "step": 33,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": null,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": null,
+     "clearance_d_mm": 1.96,
+     "engagement_mm": 0.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "CANNOT DETERMINE",
+     "wall": "FAIL",
+     "layers": "CANNOT DETERMINE",
+     "structure": "CANNOT DETERMINE",
+     "step": "FAIL"
+    },
+    "geometry_why": "no part narrower than the screw around the shank: the thread bites nothing the CAD shows (a nut, a moulded insert or a missing hole)",
+    "part_a": "50 m12_lens_holder",
+    "part_b": null,
+    "joint": null
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": null,
+     "clearance_d_mm": 1.96,
+     "engagement_mm": 0.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "CANNOT DETERMINE",
+     "wall": "FAIL",
+     "layers": "CANNOT DETERMINE",
+     "structure": "CANNOT DETERMINE",
+     "step": "FAIL"
+    },
+    "geometry_why": "no part narrower than the screw around the shank: the thread bites nothing the CAD shows (a nut, a moulded insert or a missing hole)",
+    "part_a": "50 m12_lens_holder",
+    "part_b": null,
+    "joint": null
+   }
+  },
+  {
+   "screw": "1129",
+   "step": 33,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": null,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": null,
+     "clearance_d_mm": 1.96,
+     "engagement_mm": 0.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "CANNOT DETERMINE",
+     "wall": "FAIL",
+     "layers": "CANNOT DETERMINE",
+     "structure": "CANNOT DETERMINE",
+     "step": "FAIL"
+    },
+    "geometry_why": "no part narrower than the screw around the shank: the thread bites nothing the CAD shows (a nut, a moulded insert or a missing hole)",
+    "part_a": "50 m12_lens_holder",
+    "part_b": null,
+    "joint": null
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": null,
+     "clearance_d_mm": 1.96,
+     "engagement_mm": 0.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "CANNOT DETERMINE",
+     "wall": "FAIL",
+     "layers": "CANNOT DETERMINE",
+     "structure": "CANNOT DETERMINE",
+     "step": "FAIL"
+    },
+    "geometry_why": "no part narrower than the screw around the shank: the thread bites nothing the CAD shows (a nut, a moulded insert or a missing hole)",
+    "part_a": "50 m12_lens_holder",
+    "part_b": null,
+    "joint": null
+   }
+  },
+  {
+   "screw": "1126",
+   "step": 33,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": null,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": null,
+     "clearance_d_mm": 1.96,
+     "engagement_mm": 0.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "CANNOT DETERMINE",
+     "wall": "FAIL",
+     "layers": "CANNOT DETERMINE",
+     "structure": "CANNOT DETERMINE",
+     "step": "FAIL"
+    },
+    "geometry_why": "no part narrower than the screw around the shank: the thread bites nothing the CAD shows (a nut, a moulded insert or a missing hole)",
+    "part_a": "38 face_part",
+    "part_b": null,
+    "joint": null
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": null,
+     "clearance_d_mm": null,
+     "engagement_mm": 0.0,
+     "bottoms_out_at_mm": 5.75
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "CANNOT DETERMINE",
+     "layers": "PASS",
+     "structure": "CANNOT DETERMINE",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 0.00 mm < 2.5 x d = 5.00 mm (default); screw bottoms out 5.75 mm below the head, it is 8 mm long; note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?); no material under the head within 0.6 mm: the head has no seat",
+    "part_a": "38 face_part",
+    "part_b": "38 face_part",
+    "joint": "self-tap-m2-pla"
+   }
+  },
+  {
+   "screw": "1127",
+   "step": 33,
+   "bill_v1_id": null,
+   "bill_kind": null,
+   "was": "M2×5",
+   "now": "M2×8",
+   "deeper": 0.0,
+   "scene_grip_mm": null,
+   "before": {
+    "spec": "M2×5",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": null,
+     "clearance_d_mm": 1.96,
+     "engagement_mm": 0.0,
+     "bottoms_out_at_mm": null
+    },
+    "verdicts": {
+     "geometry": "CANNOT DETERMINE",
+     "wall": "FAIL",
+     "layers": "CANNOT DETERMINE",
+     "structure": "CANNOT DETERMINE",
+     "step": "FAIL"
+    },
+    "geometry_why": "no part narrower than the screw around the shank: the thread bites nothing the CAD shows (a nut, a moulded insert or a missing hole)",
+    "part_a": "38 face_part",
+    "part_b": null,
+    "joint": null
+   },
+   "after": {
+    "spec": "M2×8",
+    "deeper": 0.0,
+    "measured": {
+     "pilot_d_mm": null,
+     "clearance_d_mm": null,
+     "engagement_mm": 0.0,
+     "bottoms_out_at_mm": 5.75
+    },
+    "verdicts": {
+     "geometry": "FAIL",
+     "wall": "CANNOT DETERMINE",
+     "layers": "PASS",
+     "structure": "CANNOT DETERMINE",
+     "step": "FAIL"
+    },
+    "geometry_why": "thread engagement 0.00 mm < 2.5 x d = 5.00 mm (default); screw bottoms out 5.75 mm below the head, it is 8 mm long; note: the head bears on the threaded part itself, so the screw clamps no other part the CAD shows (a board or bought part without a mesh hole?); no material under the head within 0.6 mm: the head has no seat",
+    "part_a": "38 face_part",
+    "part_b": "38 face_part",
+    "joint": "self-tap-m2-pla"
+   }
+  }
+ ]
+}

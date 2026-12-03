@@ -1,0 +1,78 @@
+{
+  "blank": [],
+  "bounds_mm": {
+    "max": [
+      87.0,
+      122.0,
+      170.0
+    ],
+    "min": [
+      -150.0,
+      -122.0,
+      0.0
+    ],
+    "size": [
+      237.0,
+      244.0,
+      170.0
+    ]
+  },
+  "parts": [
+    "dock.stl"
+  ],
+  "sheet": "inspect-dock/sheet.png",
+  "thin": [],
+  "triangles": 6442,
+  "views": [
+    {
+      "file": "inspect-dock/front.png",
+      "ink": 0.0738,
+      "view": "front"
+    },
+    {
+      "file": "inspect-dock/back.png",
+      "ink": 0.0741,
+      "view": "back"
+    },
+    {
+      "file": "inspect-dock/left.png",
+      "ink": 0.2465,
+      "view": "left"
+    },
+    {
+      "file": "inspect-dock/right.png",
+      "ink": 0.2462,
+      "view": "right"
+    },
+    {
+      "file": "inspect-dock/top.png",
+      "ink": 0.4542,
+      "view": "top"
+    },
+    {
+      "file": "inspect-dock/bottom.png",
+      "ink": 0.4542,
+      "view": "bottom"
+    },
+    {
+      "file": "inspect-dock/iso.png",
+      "ink": 0.191,
+      "view": "iso"
+    },
+    {
+      "file": "inspect-dock/iso-under.png",
+      "ink": 0.1656,
+      "view": "iso-under"
+    },
+    {
+      "file": "inspect-dock/cut-x@77.0.png",
+      "ink": 0.0189,
+      "view": "cut-x@77.0"
+    },
+    {
+      "file": "inspect-dock/cut-y@46.0.png",
+      "ink": 0.0469,
+      "view": "cut-y@46.0"
+    }
+  ]
+}

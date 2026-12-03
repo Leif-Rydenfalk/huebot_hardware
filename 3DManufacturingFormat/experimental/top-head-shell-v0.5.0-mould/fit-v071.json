@@ -1,0 +1,678 @@
+{
+ "glb": "~/jobs/fit-v071/huey-v071.glb",
+ "added_mm3": 16312.2,
+ "nodes": [
+  {
+   "node": "head: HD-1910 head roll (33)",
+   "samples": 5000,
+   "inside_v042": 23,
+   "inside_v043": 32,
+   "new_hit": true,
+   "clear_added_mm": 0.252
+  },
+  {
+   "node": "head: face part",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 0.016
+  },
+  {
+   "node": "head: UNO Q + hat",
+   "samples": 4410,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 0.41
+  },
+  {
+   "node": "head: bottom shell",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 0.684
+  },
+  {
+   "node": "sleeve: heat-shrink 0",
+   "samples": 1198,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 0.733
+  },
+  {
+   "node": "sleeve: neck (braided PET)",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 1.203
+  },
+  {
+   "node": "head: HD-1910 mouth (34)",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 1.307
+  },
+  {
+   "node": "head: front brackets",
+   "samples": 2350,
+   "inside_v042": 525,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 1.649
+  },
+  {
+   "node": "head: speaker",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 1.874
+  },
+  {
+   "node": "cable: 2S pack in #0",
+   "samples": 3362,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 1.937
+  },
+  {
+   "node": "head: jaw (lower beak)",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 2.302
+  },
+  {
+   "node": "cable: jaw servo #2",
+   "samples": 355,
+   "inside_v042": 4,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 2.496
+  },
+  {
+   "node": "head: motor support",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 2.596
+  },
+  {
+   "node": "cable: foot contact L #0",
+   "samples": 1949,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 2.692
+  },
+  {
+   "node": "cable: head yaw servo #2",
+   "samples": 1185,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 2.771
+  },
+  {
+   "node": "head: soft mouth top",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 2.926
+  },
+  {
+   "node": "cable: 2S pack in #1",
+   "samples": 3409,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 2.992
+  },
+  {
+   "node": "cable: head yaw servo #0",
+   "samples": 1237,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.158
+  },
+  {
+   "node": "cable: jaw servo #1",
+   "samples": 353,
+   "inside_v042": 5,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.546
+  },
+  {
+   "node": "cable: leg chain L #2",
+   "samples": 1440,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.62
+  },
+  {
+   "node": "cable: foot contact L #1",
+   "samples": 1939,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.66
+  },
+  {
+   "node": "cable: touch pad #0",
+   "samples": 284,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.661
+  },
+  {
+   "node": "head: mic capsule",
+   "samples": 569,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.717
+  },
+  {
+   "node": "cable: head yaw servo #1",
+   "samples": 1205,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.719
+  },
+  {
+   "node": "cable: touch pad #1",
+   "samples": 295,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.752
+  },
+  {
+   "node": "cable: trunk IMU #0",
+   "samples": 823,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.756
+  },
+  {
+   "node": "cable: leg chain R #2",
+   "samples": 1508,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.773
+  },
+  {
+   "node": "cable: ToF wire VIN #0",
+   "samples": 200,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.844
+  },
+  {
+   "node": "cable: neck pitch chain #2",
+   "samples": 1441,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 3.98
+  },
+  {
+   "node": "head: ToF VL53L8CX",
+   "samples": 1375,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 4.112
+  },
+  {
+   "node": "cable: trunk IMU #1",
+   "samples": 817,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 4.271
+  },
+  {
+   "node": "cable: jaw servo #0",
+   "samples": 351,
+   "inside_v042": 4,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 4.555
+  },
+  {
+   "node": "cable: camera ribbon #0",
+   "samples": 3186,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 4.586
+  },
+  {
+   "node": "cable: leg chain L #1",
+   "samples": 1439,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 4.623
+  },
+  {
+   "node": "cable: foot contact R #0",
+   "samples": 1935,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 4.683
+  },
+  {
+   "node": "cable: trunk IMU #2",
+   "samples": 815,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 4.886
+  },
+  {
+   "node": "cable: neck pitch chain #1",
+   "samples": 1428,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 4.887
+  },
+  {
+   "node": "cable: leg chain R #1",
+   "samples": 1477,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 4.897
+  },
+  {
+   "node": "cable: speaker #0",
+   "samples": 824,
+   "inside_v042": 3,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 4.966
+  },
+  {
+   "node": "cable: leg chain L #0",
+   "samples": 1443,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.082
+  },
+  {
+   "node": "head: jaw_soft",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.159
+  },
+  {
+   "node": "cable: ToF wire INT #0",
+   "samples": 200,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.181
+  },
+  {
+   "node": "cable: ToF wire LP #0",
+   "samples": 200,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.231
+  },
+  {
+   "node": "cable: ToF wire SCL #0",
+   "samples": 176,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.233
+  },
+  {
+   "node": "cable: ToF wire GND #0",
+   "samples": 200,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.246
+  },
+  {
+   "node": "cable: ToF wire SDA #0",
+   "samples": 200,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.258
+  },
+  {
+   "node": "cable: trunk IMU #3",
+   "samples": 824,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.307
+  },
+  {
+   "node": "cable: foot contact R #1",
+   "samples": 1935,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.51
+  },
+  {
+   "node": "cable: ToF #2",
+   "samples": 353,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.826
+  },
+  {
+   "node": "cable: ToF #5",
+   "samples": 364,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.831
+  },
+  {
+   "node": "cable: ToF #4",
+   "samples": 357,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.843
+  },
+  {
+   "node": "cable: ToF #0",
+   "samples": 388,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.874
+  },
+  {
+   "node": "cable: ToF #3",
+   "samples": 350,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.877
+  },
+  {
+   "node": "cable: speaker #1",
+   "samples": 804,
+   "inside_v042": 3,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.877
+  },
+  {
+   "node": "cable: leg chain R #0",
+   "samples": 1460,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.906
+  },
+  {
+   "node": "cable: ToF #1",
+   "samples": 368,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 5.998
+  },
+  {
+   "node": "cable: neck pitch chain #0",
+   "samples": 1420,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 6.148
+  },
+  {
+   "node": "cable: head roll servo #1",
+   "samples": 524,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 6.588
+  },
+  {
+   "node": "cable: head roll servo #0",
+   "samples": 533,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 6.654
+  },
+  {
+   "node": "cable: head roll servo #2",
+   "samples": 518,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 6.82
+  },
+  {
+   "node": "head: eye ring",
+   "samples": 4329,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 8.254
+  },
+  {
+   "node": "cable: mic #0",
+   "samples": 352,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 9.874
+  },
+  {
+   "node": "cable: mic #1",
+   "samples": 342,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 10.079
+  },
+  {
+   "node": "plug: leg chain R start",
+   "samples": 439,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 11.555
+  },
+  {
+   "node": "plug: speaker start",
+   "samples": 355,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 11.587
+  },
+  {
+   "node": "plug: leg chain L start",
+   "samples": 439,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 12.518
+  },
+  {
+   "node": "cable: ToF jumper SPI-I2C to GND #0",
+   "samples": 200,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 12.568
+  },
+  {
+   "node": "plug: neck pitch chain start",
+   "samples": 439,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 13.003
+  },
+  {
+   "node": "head: camera board IMX219",
+   "samples": 3939,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 13.044
+  },
+  {
+   "node": "plug: ToF start",
+   "samples": 280,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 13.154
+  },
+  {
+   "node": "plug: touch pad start",
+   "samples": 200,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 13.354
+  },
+  {
+   "node": "feetech-hd-1910-c001#22",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 13.627
+  },
+  {
+   "node": "printed yaw_roll_motion#1",
+   "samples": 5000,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 13.771
+  },
+  {
+   "node": "plug: mic start",
+   "samples": 200,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 14.492
+  },
+  {
+   "node": "plug: head yaw servo start",
+   "samples": 439,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 14.644
+  },
+  {
+   "node": "plug: trunk IMU start",
+   "samples": 222,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 15.346
+  },
+  {
+   "node": "head: lens holder",
+   "samples": 3831,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 15.709
+  },
+  {
+   "node": "plug: head roll servo start",
+   "samples": 439,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 17.092
+  },
+  {
+   "node": "plug: foot contact L start",
+   "samples": 200,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 17.785
+  },
+  {
+   "node": "plug: foot contact R start",
+   "samples": 200,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 17.838
+  },
+  {
+   "node": "plug: jaw servo start",
+   "samples": 439,
+   "inside_v042": 21,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 19.448
+  },
+  {
+   "node": "plug: head yaw servo end",
+   "samples": 439,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 25.127
+  },
+  {
+   "node": "bought seeed_bearing__configuration__22x16x4#7",
+   "samples": 2669,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 26.023
+  },
+  {
+   "node": "bought seeed_bearing__configuration__22x16x4#8",
+   "samples": 2669,
+   "inside_v042": 0,
+   "inside_v043": 0,
+   "new_hit": false,
+   "clear_added_mm": 29.642
+  }
+ ]
+}

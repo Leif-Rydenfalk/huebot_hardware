@@ -1,0 +1,125 @@
+{
+  "scope": "D40 projection onto retained RevB PCB; courtyard and pad/copper bounding boxes only",
+  "verdict": "CANNOT DETERMINE",
+  "source_pcb": "../../out/unoq_hat.kicad_pcb",
+  "source_sha256": "648953787ef333f9219a723afef5b39f35ad53889641f83794f6ea81378fe870",
+  "candidate_source_sha256": "e533a5a707e0e364f51a1fe0c90dce5ba114a10d46a6a1e7bda222cb5dd6e553",
+  "footprint_sha256": "02572e61d0f9c5e89cb8d57b70011f0679c093784790d773e3a4324749d080dc",
+  "land_geometry": {
+    "dimensions_match_figure5": true,
+    "pads": [
+      {
+        "pin": "1",
+        "copper_mm": [
+          1.2,
+          1.2
+        ],
+        "paste_mm": [
+          1.1,
+          1.1
+        ],
+        "center_mm": [
+          49.1,
+          32.34
+        ]
+      },
+      {
+        "pin": "2",
+        "copper_mm": [
+          1.2,
+          1.2
+        ],
+        "paste_mm": [
+          1.1,
+          1.1
+        ],
+        "center_mm": [
+          51.9,
+          32.34
+        ]
+      }
+    ],
+    "scope": "Copper size, paste size and horizontal pad centres only; mask is a design choice."
+  },
+  "stock_footprint_negative_control": {
+    "dimensions_match_figure5": false,
+    "pads": [
+      {
+        "pin": "1",
+        "copper_mm": [
+          1.1,
+          1.1
+        ],
+        "paste_mm": [
+          1.1,
+          1.1
+        ],
+        "center_mm": [
+          -1.3775,
+          53.34
+        ]
+      },
+      {
+        "pin": "2",
+        "copper_mm": [
+          1.1,
+          1.1
+        ],
+        "paste_mm": [
+          1.1,
+          1.1
+        ],
+        "center_mm": [
+          1.4225,
+          53.34
+        ]
+      }
+    ],
+    "scope": "Copper size, paste size and horizontal pad centres only; mask is a design choice."
+  },
+  "position_design_mm": [
+    50.5,
+    21.0
+  ],
+  "courtyard_kicad_mm": [
+    48.205,
+    31.145,
+    52.795,
+    33.535
+  ],
+  "courtyard_overlap_candidates": [],
+  "missing_bottom_courtyards": [],
+  "pads": [
+    {
+      "pin": "1",
+      "bounds_mm": [
+        48.5,
+        31.74,
+        49.7,
+        32.94
+      ],
+      "copper_candidates_within_0_2mm_box": []
+    },
+    {
+      "pin": "2",
+      "bounds_mm": [
+        51.3,
+        31.74,
+        52.5,
+        32.94
+      ],
+      "copper_candidates_within_0_2mm_box": []
+    }
+  ],
+  "nearest_clear_screening_positions": [
+    {
+      "position_design_mm": [
+        50.5,
+        21.0
+      ],
+      "displacement_mm": 0.0
+    }
+  ],
+  "limits": "No board saved or routed. Copper hits are conservative candidates, not measured clearance violations. Zones need refill and final candidate requires complete DRC and enclosure clearance.",
+  "author": "huebot-team"
+}

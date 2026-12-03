@@ -1,0 +1,569 @@
+
+=== NET CHECK  microduck-feetech-complete-endpoints on radxa-zero-3w (RK3566) ===
+  standards: none
+  24 part(s), 0 of 0 port(s) used, 20 nets
+  note  nothing here reserves a terminal, and no port carries an alternate function.
+  note  nets carrying more than one device — a bus, not a collision:
+          HAT:Y1_OUT degree 2 (hat_y1, codec)
+          MIC_RAW degree 2 (hat, mic)
+          SPK_N degree 2 (hat, speaker)
+          SPK_P degree 2 (hat, speaker)
+          dxl/DATA degree 17 (hat, ft_left_hip_yaw, ft_left_hip_roll, ft_left_hip_pitch, ft_left_knee, ft_left_ankle, ft_neck_pitch, ft_head_pitch, ft_head_yaw, ft_head_roll, ft_mouth, ft_right_hip_yaw, ft_right_hip_roll, ft_right_hip_pitch, ft_right_knee, ft_right_ankle)
+          i2c3/SCL degree 6 (hat, codec, bmi088, bmi088.gyro, tof)
+          i2c3/SDA degree 6 (hat, codec, bmi088, bmi088.gyro, tof)
+          i2s3/BCLK degree 3 (hat, codec)
+          i2s3/DIN degree 3 (hat, codec)
+          i2s3/DOUT degree 3 (hat, codec)
+          i2s3/WCLK degree 3 (hat, codec)
+        The standard says these are shared, in as many words:
+          
+  note  host power: 2 of 2 stated host need(s) joined to a net.
+        The host is a SINK on each of them, so an unfed one is the ordinary unsourced-supply
+        finding in `power`, on the same net, from the same terminal.
+  note  power: TOPOLOGY ONLY. This is who drives a net and who draws it. It
+        cannot become a budget from this data, and none is implied. The DEMAND
+        side comes from datasheets in cecad/data/chips.json and is check_current()'s
+        question, not this one's.
+  note  ground: GND.
+        Directions on a return path are a modelling convention rather than a claim any
+        document makes, so this rule does not judge them.
+  note  current: the DEMAND side only, in mA, summed per NET over the parts
+        attached here. Every figure comes from cecad/data/chips.json, read off
+        a manufacturer datasheet, and is attributed to a net because a part's
+        own `current_from` points at it — never because a rail name matched. A
+        part with no sourced figure makes its net's TOTAL undetermined; it is
+        never counted as zero, because a missing current is not a zero current
+        and that is how a budget silently passes.
+  note  peripheral demand in this system: I2C x1, I2S x1, UART x1
+        Counted per DISTINCT NET GROUP, not per part. Five devices daisy-chained on one
+        segment want ONE peripheral, not five, and the per-part count is simply the wrong
+        number.
+        There is no wiring-level rule here to pass or fail, so this carries no verdict.
+  note  bus nets and their degree — reported, never scored:
+          HAT:Y1_OUT             degree 2
+          dxl/DATA               degree 17
+          i2c3/SCL               degree 6
+          i2c3/SDA               degree 6
+          i2s3/BCLK              degree 3
+          i2s3/DIN               degree 3
+          i2s3/DOUT              degree 3
+          i2s3/WCLK              degree 3
+          uart2/RX               degree 2
+          uart2/TX               degree 2
+        Neither standard loaded here states pull-up ownership, value or a bus capacitance
+        budget (pullups: null, with a stated reason), so nothing can be judged. The count is
+        exactly the fact somebody needs when a document says to adjust the pull-ups "depending
+        on what is connected".
+  [PASS]              span           battery@direct
+                      np-f550 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           hat@direct
+                      microduck-robot-hat-pcb is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           hat_y1@direct
+                      microduck-public-hat-y1 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           codec@direct
+                      tlv320aic3104 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           bmi088@direct
+                      bmi088 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           bmi088.gyro@direct
+                      bmi088 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           tof@direct
+                      microduck-tof-module is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           speaker@direct
+                      microduck-speaker is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           mic@direct
+                      microduck-mic is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_left_hip_yaw@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_left_hip_roll@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_left_hip_pitch@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_left_knee@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_left_ankle@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_neck_pitch@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_head_pitch@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_head_yaw@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_head_roll@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_mouth@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_right_hip_yaw@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_right_hip_roll@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_right_hip_pitch@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_right_knee@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              span           ft_right_ankle@direct
+                      feetech-hd-1910-c001 is attached directly to named host terminals; there is no port for a span to mismatch.
+                      A check that quietly does not run is indistinguishable from one that passed, so it says so.
+  [PASS]              gpio           board
+                      13 distinct controller pin identifier(s) across 20 net(s), no identifier on two nets, and every signal net in use resolves to one.
+  [ASSERTED]          host_power     radxa-zero-3w.5V
+                      radxa-zero-3w's supply '5V' joins net 'V5_HAT' (supply, 2 terminal(s)).
+                      Whether that net is FED is the same net's power/V5_HAT finding, asked once, there.
+                      you asserted: "[brief] §5.1 '5V Power from the GPIO PIN 2 & 4'; rev B makes it with a Pololu D30V30F5 (DESIGN.md R5)."
+  [ASSERTED]          host_power     radxa-zero-3w.GND
+                      radxa-zero-3w's ground 'GND' joins net 'GND' (ground, 23 terminal(s)).
+                      Whether that net is FED is the same net's power/GND finding, asked once, there.
+                      you asserted: "[brief] §5.1 '5V Power from the GPIO PIN 2 & 4'; rev B makes it with a Pololu D30V30F5 (DESIGN.md R5)."
+  [PASS]              power/HAT_1V8  system
+                      hat@direct sources HAT_1V8 (terminal V1V8_OUT); 1 part(s) draw it: codec.
+                      Every other terminal on this net states a direction, so nothing else may be driving it.
+  [CANNOT DETERMINE]  power/HAT_3V3  system
+                      the HAT_3V3 terminal of 1 part(s) on HAT_3V3 has NO direction in the documents:
+                        hat_y1@direct
+                      So nobody can say whether they DRIVE this net or DRAW it. Both readings are open,
+                      and the two questions this rule answers — is the net fed, and is anything back-feeding
+                      it — are both unanswerable while that is true.
+                        documented sinks:   hat, hat_y1, codec, bmi088, tof
+                        documented sources: hat
+                      external_supply() cannot close this: it states where a net comes from, not what else
+                      is driving it.
+                      standard: "A bare host: pin identifiers come from the DESIGN FILE through
+                      .wire() and .declare_segment(), recorded as the user's assertion — the
+                      esp32s3_raw arrangement. The header_40pin and buses_the_microduck_uses
+                      blocks below are the vendor's pin→function table those identifiers are
+                      checked against by a reader, not by this loader."
+                      (hosts[radxa-zero-3w].provides_basis)
+  [PASS]              power/MICBIAS  system
+                      hat@direct sources MICBIAS (terminal MICBIAS); 1 part(s) draw it: mic.
+                      Every other terminal on this net states a direction, so nothing else may be driving it.
+  [ASSERTED]          power/SERVO_V  system
+                      SERVO_V is supplied from outside the documents, on your statement.
+                      Drawn by: ft_left_hip_yaw, ft_left_hip_roll, ft_left_hip_pitch, ft_left_knee, ft_left_ankle, ft_neck_pitch, ft_head_pitch, ft_head_yaw, ft_head_roll, ft_mouth, ft_right_hip_yaw, ft_right_hip_roll, ft_right_hip_pitch, ft_right_knee, ft_right_ankle.
+                      Every terminal on this net states a direction, so nothing here may also be driving it.
+                      you asserted: "Proposed fused battery star harness; capacity and physical wiring unverified."
+  [PASS]              power/V5_HAT   system
+                      hat@direct sources V5_HAT (terminal V5_OUT); 1 part(s) draw it: host.
+                      Every other terminal on this net states a direction, so nothing else may be driving it.
+  [PASS]              power/VBAT     system
+                      battery@direct sources VBAT (terminal BAT+); 1 part(s) draw it: hat.
+                      Every other terminal on this net states a direction, so nothing else may be driving it.
+  [CANNOT DETERMINE]  current/HAT_1V8typical draw
+                      1 of 1 part(s) drawing HAT_1V8 have no sourced typical current:
+                        codec@direct           (no chip named) NOT SOURCED
+                            the sheet's IDVDD rows (2.3 mA playback, 2.45 mA record, p.12 —
+                            chips[tlv320aic3104].current_mA.typical_basis) are per mode and the
+                            chip record records no single typical; carried as null rather than
+                            picked.
+                      NOTHING drawing HAT_1V8 here has a sourced typical figure, so there is no floor either —
+                      not 0 mA, not any number. This net's demand is simply unknown.
+                      To close it: fetch the datasheet and add the part to cecad/data/chips.json, or
+                      measure it and record what you found.
+                      datasheet: "the sheet's IDVDD rows (2.3 mA playback, 2.45 mA record, p.12 —
+                      chips[tlv320aic3104].current_mA.typical_basis) are per mode and the chip
+                      record records no single typical; carried as null rather than picked."
+                      (chips[tlv320aic3104].supplies[1].cite (§8.3 p.7; pin 32))
+  [CANNOT DETERMINE]  current/HAT_1V8peak draw
+                      1 of 1 part(s) drawing HAT_1V8 have no sourced peak current:
+                        codec@direct           (no chip named) NOT SOURCED
+                            the sheet's IDVDD rows (2.3 mA playback, 2.45 mA record, p.12 —
+                            chips[tlv320aic3104].current_mA.typical_basis) are per mode and the
+                            chip record records no single typical; carried as null rather than
+                            picked.
+                      NOTHING drawing HAT_1V8 here has a sourced peak figure, so there is no floor either —
+                      not 0 mA, not any number. This net's demand is simply unknown.
+                      To close it: fetch the datasheet and add the part to cecad/data/chips.json, or
+                      measure it and record what you found.
+                      datasheet: "the sheet's IDVDD rows (2.3 mA playback, 2.45 mA record, p.12 —
+                      chips[tlv320aic3104].current_mA.typical_basis) are per mode and the chip
+                      record records no single typical; carried as null rather than picked."
+                      (chips[tlv320aic3104].supplies[1].cite (§8.3 p.7; pin 32))
+  [CANNOT DETERMINE]  current/HAT_3V3typical draw
+                      1 part(s) here have a HAT_3V3 terminal with NO direction in the documents: hat_y1.
+                      Whether they draw this net at all is unanswered, so the set of parts to sum over is
+                      not known — before any figure is looked up. Nothing can be added.
+                      standard: "A bare host: pin identifiers come from the DESIGN FILE through
+                      .wire() and .declare_segment(), recorded as the user's assertion — the
+                      esp32s3_raw arrangement. The header_40pin and buses_the_microduck_uses
+                      blocks below are the vendor's pin→function table those identifiers are
+                      checked against by a reader, not by this loader."
+                      (hosts[radxa-zero-3w].provides_basis)
+  [CANNOT DETERMINE]  current/HAT_3V3peak draw
+                      1 part(s) here have a HAT_3V3 terminal with NO direction in the documents: hat_y1.
+                      Whether they draw this net at all is unanswered, so the set of parts to sum over is
+                      not known — before any figure is looked up. Nothing can be added.
+                      standard: "A bare host: pin identifiers come from the DESIGN FILE through
+                      .wire() and .declare_segment(), recorded as the user's assertion — the
+                      esp32s3_raw arrangement. The header_40pin and buses_the_microduck_uses
+                      blocks below are the vendor's pin→function table those identifiers are
+                      checked against by a reader, not by this loader."
+                      (hosts[radxa-zero-3w].provides_basis)
+  [CANNOT DETERMINE]  current/MICBIAStypical draw
+                      1 of 1 part(s) drawing MICBIAS have no sourced typical current:
+                        mic@direct             (no chip named) NOT SOURCED
+                            no part, no figure.
+                      NOTHING drawing MICBIAS here has a sourced typical figure, so there is no floor either —
+                      not 0 mA, not any number. This net's demand is simply unknown.
+                      To close it: fetch the datasheet and add the part to cecad/data/chips.json, or
+                      measure it and record what you found.
+                      standard: "no part, no figure."
+                      (part:tlv320aic3104 pinout — an electret needs the bias; a MEMS mic needs a VDD instead. Which this is: CANNOT DETERMINE.)
+  [CANNOT DETERMINE]  current/MICBIASpeak draw
+                      1 of 1 part(s) drawing MICBIAS have no sourced peak current:
+                        mic@direct             (no chip named) NOT SOURCED
+                            no part, no figure.
+                      NOTHING drawing MICBIAS here has a sourced peak figure, so there is no floor either —
+                      not 0 mA, not any number. This net's demand is simply unknown.
+                      To close it: fetch the datasheet and add the part to cecad/data/chips.json, or
+                      measure it and record what you found.
+                      standard: "no part, no figure."
+                      (part:tlv320aic3104 pinout — an electret needs the bias; a MEMS mic needs a VDD instead. Which this is: CANNOT DETERMINE.)
+  [CANNOT DETERMINE]  current/SERVO_Vtypical draw
+                      15 of 15 part(s) drawing SERVO_V have no sourced typical current:
+                        ft_left_hip_yaw@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_left_hip_roll@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_left_hip_pitch@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_left_knee@direct    (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_left_ankle@direct   (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_neck_pitch@direct   (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_head_pitch@direct   (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_head_yaw@direct     (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_head_roll@direct    (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_mouth@direct        (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_right_hip_yaw@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_right_hip_roll@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_right_hip_pitch@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_right_knee@direct   (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_right_ankle@direct  (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                      NOTHING drawing SERVO_V here has a sourced typical figure, so there is no floor either —
+                      not 0 mA, not any number. This net's demand is simply unknown.
+                      To close it: fetch the datasheet and add the part to cecad/data/chips.json, or
+                      measure it and record what you found.
+                      standard: "no current reference is recorded for this need"
+                      (research/hd1910-servo-2026-09-17/HD-1910-C001-spec-A0-20260907.pdf section 5-1, printed page 2/7)
+  [CANNOT DETERMINE]  current/SERVO_Vpeak draw
+                      15 of 15 part(s) drawing SERVO_V have no sourced peak current:
+                        ft_left_hip_yaw@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_left_hip_roll@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_left_hip_pitch@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_left_knee@direct    (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_left_ankle@direct   (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_neck_pitch@direct   (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_head_pitch@direct   (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_head_yaw@direct     (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_head_roll@direct    (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_mouth@direct        (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_right_hip_yaw@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_right_hip_roll@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_right_hip_pitch@direct (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_right_knee@direct   (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                        ft_right_ankle@direct  (no chip named) NOT SOURCED
+                            no current reference is recorded for this need
+                      NOTHING drawing SERVO_V here has a sourced peak figure, so there is no floor either —
+                      not 0 mA, not any number. This net's demand is simply unknown.
+                      To close it: fetch the datasheet and add the part to cecad/data/chips.json, or
+                      measure it and record what you found.
+                      standard: "no current reference is recorded for this need"
+                      (research/hd1910-servo-2026-09-17/HD-1910-C001-spec-A0-20260907.pdf section 5-1, printed page 2/7)
+  [CANNOT DETERMINE]  current/V5_HAT typical draw
+                      1 of 1 part(s) drawing V5_HAT have no sourced typical current:
+                        host                   (no chip named) NOT SOURCED
+                            Board-level current draw is NOT stated in any fetched document
+                            (power[4], unknowns[1]) — a meter on the 5 V path settles it; nothing
+                            is defaulted here.
+                      NOTHING drawing V5_HAT here has a sourced typical figure, so there is no floor either —
+                      not 0 mA, not any number. This net's demand is simply unknown.
+                      To close it: fetch the datasheet and add the part to cecad/data/chips.json, or
+                      measure it and record what you found.
+                      standard: "Board-level current draw is NOT stated in any fetched document
+                      (power[4], unknowns[1]) — a meter on the 5 V path settles it; nothing is
+                      defaulted here."
+                      ([brief] §5.1 p.5 — power[1] below; the path docs/ELECTRONICS-AND-SOFTWARE.md §9 infers for the HAT)
+  [CANNOT DETERMINE]  current/V5_HAT peak draw
+                      1 of 1 part(s) drawing V5_HAT have no sourced peak current:
+                        host                   (no chip named) NOT SOURCED
+                            Board-level current draw is NOT stated in any fetched document
+                            (power[4], unknowns[1]) — a meter on the 5 V path settles it; nothing
+                            is defaulted here.
+                      NOTHING drawing V5_HAT here has a sourced peak figure, so there is no floor either —
+                      not 0 mA, not any number. This net's demand is simply unknown.
+                      To close it: fetch the datasheet and add the part to cecad/data/chips.json, or
+                      measure it and record what you found.
+                      standard: "Board-level current draw is NOT stated in any fetched document
+                      (power[4], unknowns[1]) — a meter on the 5 V path settles it; nothing is
+                      defaulted here."
+                      ([brief] §5.1 p.5 — power[1] below; the path docs/ELECTRONICS-AND-SOFTWARE.md §9 infers for the HAT)
+  [CANNOT DETERMINE]  current/VBAT   typical draw
+                      1 of 1 part(s) drawing VBAT have no sourced typical current:
+                        hat@direct             (no chip named) NOT SOURCED
+                            The HAT's own draw (regulators, codec, transceiver) is unpublished —
+                            CANNOT DETERMINE. Not zero.
+                      NOTHING drawing VBAT here has a sourced typical figure, so there is no floor either —
+                      not 0 mA, not any number. This net's demand is simply unknown.
+                      To close it: fetch the datasheet and add the part to cecad/data/chips.json, or
+                      measure it and record what you found.
+                      standard: "The HAT's own draw (regulators, codec, transceiver) is
+                      unpublished — CANNOT DETERMINE. Not zero."
+                      (research/raw/deploy_audio_i2c3-pihat.dts:22 (via docs/ELECTRONICS-AND-SOFTWARE.md §9); the 6.6–8.2 V window is model.rs:99-128, the runtime's own, read through the servos)
+  [CANNOT DETERMINE]  current/VBAT   peak draw
+                      1 of 1 part(s) drawing VBAT have no sourced peak current:
+                        hat@direct             (no chip named) NOT SOURCED
+                            The HAT's own draw (regulators, codec, transceiver) is unpublished —
+                            CANNOT DETERMINE. Not zero.
+                      NOTHING drawing VBAT here has a sourced peak figure, so there is no floor either —
+                      not 0 mA, not any number. This net's demand is simply unknown.
+                      To close it: fetch the datasheet and add the part to cecad/data/chips.json, or
+                      measure it and record what you found.
+                      standard: "The HAT's own draw (regulators, codec, transceiver) is
+                      unpublished — CANNOT DETERMINE. Not zero."
+                      (research/raw/deploy_audio_i2c3-pihat.dts:22 (via docs/ELECTRONICS-AND-SOFTWARE.md §9); the 6.6–8.2 V window is model.rs:99-128, the runtime's own, read through the servos)
+  [PASS]              i2c            i2c3
+                      exactly one I2C controller on i2c3: host.
+  [PASS]              i2c            system
+                      4 device(s) declare a I2C address: bmi088 (0x19), bmi088.gyro (0x68), codec (0x18), tof (0x29).
+                      They sit in 1 net group(s) that cannot see each other: i2c3 (4 device(s)).
+                      A duplicate address is a conflict only between devices on ONE net group, and no two
+                      of these share one.
+  [PASS]              i2s            i2s3
+                      exactly one I2S controller on i2s3: host.
+  [PASS]              uart           dxl
+                      exactly one UART controller on dxl: host.
+  [PASS]              uart           uart2
+                      exactly one UART controller on uart2: host.
+  [PASS]              uart           system
+                      15 device(s) declare a UART address: ft_head_pitch (31), ft_head_roll (33), ft_head_yaw (32), ft_left_ankle (24), ft_left_hip_pitch (22), ft_left_hip_roll (21), ft_left_hip_yaw (20), ft_left_knee (23), ft_mouth (34), ft_neck_pitch (30), ft_right_ankle (14), ft_right_hip_pitch (12), ft_right_hip_roll (11), ft_right_hip_yaw (10), ft_right_knee (13).
+                      They sit in 1 net group(s) that cannot see each other: dxl (15 device(s)).
+                      A duplicate address is a conflict only between devices on ONE net group, and no two
+                      of these share one.
+  [PASS]              pin_directions battery@direct
+                      the documents record a direction and a bus for every signal terminal of np-f550.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions hat@direct
+                      the documents record a direction and a bus for every signal terminal of microduck-robot-hat-pcb.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions hat_y1@direct
+                      the documents record a direction and a bus for every signal terminal of microduck-public-hat-y1.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions codec@direct
+                      the documents record a direction and a bus for every signal terminal of tlv320aic3104.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions bmi088@direct
+                      the documents record a direction and a bus for every signal terminal of bmi088.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions bmi088.gyro@direct
+                      the documents record a direction and a bus for every signal terminal of bmi088.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions tof@direct
+                      the documents record a direction and a bus for every signal terminal of microduck-tof-module.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions speaker@direct
+                      the documents record a direction and a bus for every signal terminal of microduck-speaker.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions mic@direct
+                      the documents record a direction and a bus for every signal terminal of microduck-mic.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_left_hip_yaw@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_left_hip_roll@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_left_hip_pitch@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_left_knee@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_left_ankle@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_neck_pitch@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_head_pitch@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_head_yaw@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_head_roll@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_mouth@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_right_hip_yaw@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_right_hip_roll@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_right_hip_pitch@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_right_knee@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [PASS]              pin_directions ft_right_ankle@direct
+                      the documents record a direction and a bus for every signal terminal of feetech-hd-1910-c001.
+                      Whether each was written down or inferred by the extraction is in that part's own
+                      uncertainties — see the note above.
+  [CANNOT DETERMINE]  vocabulary/provisionhat.SPK+
+                      microduck-robot-hat-pcb terminal 'SPK+' states provision 'audio_output', which is not one of the three
+                      kinds this layer can act on: supply, ground, signal.
+                      This is not a claim the record is wrong — a reversing ESC's motor leads really are an
+                      H-bridge output, and calling them a supply would be the false statement.
+                      What was done with it: the net builder placed it on the graph as a SIGNAL terminal, which
+                      is this loader's fallback and not the record's claim. So it is visible to check_gpio and
+                      check_buses, and it is in NO per-rail total. If this terminal sources current, check_power's
+                      and check_current's totals are short by an amount nobody here can name.
+                      To close it: state the terminal as one of the three kinds, or add the kind to
+                      PROVISION_KINDS together with what each check should do with it.
+                      standard: "line out [C-elec]"
+                      (docs/ELECTRONICS-AND-SOFTWARE.md §7 — community; whether an amplifier sits between the codec (HPLOUT/LEFT_LOP, part:tlv320aic3104 pinout) and the speaker is CANNOT DETERMINE)
+  [CANNOT DETERMINE]  vocabulary/provisionhat.SPK-
+                      microduck-robot-hat-pcb terminal 'SPK-' states provision 'audio_output', which is not one of the three
+                      kinds this layer can act on: supply, ground, signal.
+                      This is not a claim the record is wrong — a reversing ESC's motor leads really are an
+                      H-bridge output, and calling them a supply would be the false statement.
+                      What was done with it: the net builder placed it on the graph as a SIGNAL terminal, which
+                      is this loader's fallback and not the record's claim. So it is visible to check_gpio and
+                      check_buses, and it is in NO per-rail total. If this terminal sources current, check_power's
+                      and check_current's totals are short by an amount nobody here can name.
+                      To close it: state the terminal as one of the three kinds, or add the kind to
+                      PROVISION_KINDS together with what each check should do with it.
+                      standard: "line out [C-elec]"
+                      (docs/ELECTRONICS-AND-SOFTWARE.md §7)
+  [CANNOT DETERMINE]  vocabulary/provisionhat.MIC_IN
+                      microduck-robot-hat-pcb terminal 'MIC_IN' states provision 'audio_input', which is not one of the three
+                      kinds this layer can act on: supply, ground, signal.
+                      This is not a claim the record is wrong — a reversing ESC's motor leads really are an
+                      H-bridge output, and calling them a supply would be the false statement.
+                      What was done with it: the net builder placed it on the graph as a SIGNAL terminal, which
+                      is this loader's fallback and not the record's claim. So it is visible to check_gpio and
+                      check_buses, and it is in NO per-rail total. If this terminal sources current, check_power's
+                      and check_current's totals are short by an amount nobody here can name.
+                      To close it: state the terminal as one of the three kinds, or add the kind to
+                      PROVISION_KINDS together with what each check should do with it.
+                      standard: "codec input Mic3R (mono, [C-elec])"
+                      (docs/ELECTRONICS-AND-SOFTWARE.md §7 — community; the codec's MIC2R/LINE2R is pin 16 (part:tlv320aic3104 pinout))
+  [CANNOT DETERMINE]  vocabulary/needspeaker.SPK+
+                      microduck-speaker terminal 'SPK+' states need 'audio_output', which is not one of the four kinds
+                      this layer can act on: supply, ground, signal, endpoint.
+                      This is not a claim the record is wrong — a part really can have a terminal that is none
+                      of the four. It is a claim that NOTHING HERE KNOWS WHICH ONE IT IS.
+                      What was done with it: the net builder placed it on the graph as a SIGNAL terminal,
+                      which is this loader's fallback and not the record's claim. So it is visible to
+                      check_gpio and check_buses, and it is in NO per-rail total — if this terminal draws or
+                      sources current, check_power's and check_current's totals are short by an amount nobody
+                      here can name.
+                      To close it: state the terminal as one of the four kinds, or add the kind to
+                      NEED_KINDS together with what each check should do with it.
+                      standard: "Impedance: 8 Ohm ± 15% at 1 kHz and 3.46V."
+                      (docs/abra-spk-3525-2w-gh.html description, verbatim.)
+  [CANNOT DETERMINE]  vocabulary/needspeaker.SPK-
+                      microduck-speaker terminal 'SPK-' states need 'audio_output', which is not one of the four kinds
+                      this layer can act on: supply, ground, signal, endpoint.
+                      This is not a claim the record is wrong — a part really can have a terminal that is none
+                      of the four. It is a claim that NOTHING HERE KNOWS WHICH ONE IT IS.
+                      What was done with it: the net builder placed it on the graph as a SIGNAL terminal,
+                      which is this loader's fallback and not the record's claim. So it is visible to
+                      check_gpio and check_buses, and it is in NO per-rail total — if this terminal draws or
+                      sources current, check_power's and check_current's totals are short by an amount nobody
+                      here can name.
+                      To close it: state the terminal as one of the four kinds, or add the kind to
+                      NEED_KINDS together with what each check should do with it.
+                      standard: "Impedance: 8 Ohm ± 15% at 1 kHz and 3.46V."
+                      (docs/abra-spk-3525-2w-gh.html description, verbatim.)
+  [CANNOT DETERMINE]  vocabulary/needmic.MIC
+                      microduck-mic terminal 'MIC' states need 'audio_input', which is not one of the four kinds
+                      this layer can act on: supply, ground, signal, endpoint.
+                      This is not a claim the record is wrong — a part really can have a terminal that is none
+                      of the four. It is a claim that NOTHING HERE KNOWS WHICH ONE IT IS.
+                      What was done with it: the net builder placed it on the graph as a SIGNAL terminal,
+                      which is this loader's fallback and not the record's claim. So it is visible to
+                      check_gpio and check_buses, and it is in NO per-rail total — if this terminal draws or
+                      sources current, check_power's and check_current's totals are short by an amount nobody
+                      here can name.
+                      To close it: state the terminal as one of the four kinds, or add the kind to
+                      NEED_KINDS together with what each check should do with it.
+                      standard: "mic on the head (pet_detect README); codec input Mic3R mono
+                      [C-elec]"
+                      (docs/ELECTRONICS-AND-SOFTWARE.md §7)
+=== CANNOT DETERMINE — 19 undetermined, 0 failed, 62 pass.
+    A CANNOT DETERMINE is not a pass. Resolve it on the bench and
+    record what you found, or state it with external_supply(...)
+    / reserved_ok=. ===

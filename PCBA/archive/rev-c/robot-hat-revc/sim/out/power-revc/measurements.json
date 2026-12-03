@@ -1,0 +1,4204 @@
+{
+  "$cespice": 1,
+  "kind": "measurements",
+  "record": {
+    "source": "~/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/power-revc.py",
+    "example": "sim",
+    "generated": "2026-09-25T06:24:30+08:00",
+    "ngspice": "ngspice-47  (ngspice-47 : Circuit level simulation program)",
+    "outdir": "~/dev/ce-workshop/ce-designs/microduck/electronics/rev-c/robot-hat-revc/sim/out/power-revc",
+    "scenarios": [
+      {
+        "circuit": "cont-emf66-rint20",
+        "title": "rev C head power path at one operating point, cont",
+        "why": "rated torque on all 15, empty pack, pack resistance 0.02 ohm",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.02,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 6.21544625811339
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 6.018060597995086
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 5.95419311422183
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 6.382149675464595
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 3.1910748377322977
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 1.8821496754651035
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 2.7000000000000135
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 1.7999999999999794
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.4887820137604026
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 15.382149675464358
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with",
+            "actual": 6.018060597995086,
+            "verdict": "PASS"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 5.95419311422183,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 3.1910748377322977,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 1.8821496754651035,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.7000000000000135,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.7999999999999794,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.4887820137604026,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "PASS",
+        "why_verdict": "7 assert(s) evaluated, all held; 10 measurement(s) read",
+        "deck": "cont-emf66-rint20.cir",
+        "raw": null,
+        "log": "cont-emf66-rint20.log",
+        "seconds": 0.096,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "cont-emf66-rint20.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r cont-emf66-rint20.raw cont-emf66-rint20.cir`"
+      },
+      {
+        "circuit": "cont-emf66-rint30",
+        "title": "rev C head power path at one operating point, cont",
+        "why": "rated torque on all 15, empty pack, pack resistance 0.03 ohm",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.03,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 6.0598642596804755
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 5.861161263688488
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 5.794778777517702
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 6.432449723415294
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 3.216224861707647
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 1.9324497234157154
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 2.7000000000000135
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 1.7999999999999794
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.4965169133312007
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 15.432449723414972
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with",
+            "actual": 5.861161263688488,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 5.794778777517702,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 3.216224861707647,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 1.9324497234157154,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.7000000000000135,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.7999999999999794,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.4965169133312007,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 5.86116 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "deck": "cont-emf66-rint30.cir",
+        "raw": null,
+        "log": "cont-emf66-rint30.log",
+        "seconds": 0.041,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "cont-emf66-rint30.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r cont-emf66-rint30.raw cont-emf66-rint30.cir`"
+      },
+      {
+        "circuit": "cont-emf66-rint50",
+        "title": "rev C head power path at one operating point, cont",
+        "why": "rated torque on all 15, empty pack, pack resistance 0.05 ohm",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 5.745135564312089
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 5.54353757447879
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 5.471628087489753
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 6.542989739780327
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 3.2714948698901636
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 2.042989739780722
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 2.7000000000000135
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 1.7999999999999794
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.5137285768184479
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 15.5429897397802
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with",
+            "actual": 5.54353757447879,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 5.471628087489753,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 3.2714948698901636,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 2.042989739780722,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.7000000000000135,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.7999999999999794,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.5137285768184479,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 5.54354 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "deck": "cont-emf66-rint50.cir",
+        "raw": null,
+        "log": "cont-emf66-rint50.log",
+        "seconds": 0.039,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "cont-emf66-rint50.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r cont-emf66-rint50.raw cont-emf66-rint50.cir`"
+      },
+      {
+        "circuit": "cont-emf66-rint120",
+        "title": "rev C head power path at one operating point, cont",
+        "why": "rated torque on all 15, empty pack, pack resistance 0.12 ohm",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.12,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 4.588875183410372
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 4.372977466249042
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 4.273767539613169
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 7.088998532717123
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 3.5444992663585615
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 2.588998532717472
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 2.7000000000000135
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 1.7999999999999794
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.6030468023623927
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 16.088998532717028
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with",
+            "actual": 4.372977466249042,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 4.273767539613169,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 3.5444992663585615,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 2.588998532717472,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.7000000000000135,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.7999999999999794,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.6030468023623927,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 4.37298 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "deck": "cont-emf66-rint120.cir",
+        "raw": null,
+        "log": "cont-emf66-rint120.log",
+        "seconds": 0.067,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "cont-emf66-rint120.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r cont-emf66-rint120.raw cont-emf66-rint120.cir`"
+      },
+      {
+        "circuit": "cont-emf66-rint250",
+        "title": "rev C head power path at one operating point, cont",
+        "why": "rated torque on all 15, empty pack, pack resistance 0.25 ohm",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.25,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 0.49021962876677544
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 0.06818590151332753
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": -0.42457024970887525
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 14.959923024444032
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 7.479961512222016
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 10.459923024444056
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 2.6999999999999997
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 1.8000000000000016
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 2.6855915627674922
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 23.95992302444402
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with",
+            "actual": 0.06818590151332753,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": -0.42457024970887525,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 7.479961512222016,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 10.459923024444056,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.6999999999999997,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.8000000000000016,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 2.6855915627674922,
+            "verdict": "FAIL"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 0.0681859 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); v_conv_in_V = -0.42457 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_neck_contact_A = 7.47996 is not <= 7 (JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against); i_f1_A = 10.4599 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient); p_fets_W = 2.68559 is not <= 2 (AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held')",
+        "deck": "cont-emf66-rint250.cir",
+        "raw": null,
+        "log": "cont-emf66-rint250.log",
+        "seconds": 0.067,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "cont-emf66-rint250.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r cont-emf66-rint250.raw cont-emf66-rint250.cir`"
+      },
+      {
+        "circuit": "cont-emf74-rint120",
+        "title": "rev C head power path at one operating point, cont",
+        "why": "rated torque at the nominal pack voltage the servo's own numbers are quoted at",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 7.4,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.12,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 5.442228247949105
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 5.237508874944688
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 5.159640174124306
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 6.662174016407275
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 3.3310870082036375
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 2.162174016407642
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 2.7000000000000135
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 1.7999999999999794
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.5326147514987115
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 15.662174016407162
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with",
+            "actual": 5.237508874944688,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 5.159640174124306,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 3.3310870082036375,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 2.162174016407642,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.7000000000000135,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.7999999999999794,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.5326147514987115,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 5.23751 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "deck": "cont-emf74-rint120.cir",
+        "raw": null,
+        "log": "cont-emf74-rint120.log",
+        "seconds": 0.055,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "cont-emf74-rint120.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r cont-emf74-rint120.raw cont-emf74-rint120.cir`"
+      },
+      {
+        "circuit": "cont-emf82-rint120",
+        "title": "rev C head power path at one operating point, cont",
+        "why": "rated torque on a full pack",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 8.2,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.12,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 6.279733901439517
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 6.082872579442486
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 6.020006140018257
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 6.3621287884839965
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 3.1810643942419983
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 1.8621287884845736
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 2.7000000000000135
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 1.7999999999999794
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.48572019265510596
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 15.362128788483869
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with",
+            "actual": 6.082872579442486,
+            "verdict": "PASS"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 6.020006140018257,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 3.1810643942419983,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 1.8621287884845736,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.7000000000000135,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.7999999999999794,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.48572019265510596,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "PASS",
+        "why_verdict": "7 assert(s) evaluated, all held; 10 measurement(s) read",
+        "deck": "cont-emf82-rint120.cir",
+        "raw": null,
+        "log": "cont-emf82-rint120.log",
+        "seconds": 0.063,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "cont-emf82-rint120.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r cont-emf82-rint120.raw cont-emf82-rint120.cir`"
+      },
+      {
+        "circuit": "cont-emf66-hot60",
+        "title": "rev C head power path at one operating point, cont",
+        "why": "rated torque with every copper and wire at 60 C",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.12,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 4.5884955533133756
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 4.367847496604164
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 4.268485717929499
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 7.092035573492975
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 3.5460177867464875
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 2.592035573493308
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 2.7000000000000135
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 1.7999999999999794
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.6035636229082806
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 16.092035573493003
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 6.0,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with",
+            "actual": 4.367847496604164,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 4.268485717929499,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 3.5460177867464875,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 2.592035573493308,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.7000000000000135,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.7999999999999794,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.6035636229082806,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 4.36785 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with)",
+        "deck": "cont-emf66-hot60.cir",
+        "raw": null,
+        "log": "cont-emf66-hot60.log",
+        "seconds": 0.03,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "cont-emf66-hot60.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r cont-emf66-hot60.raw cont-emf66-hot60.cir`"
+      },
+      {
+        "circuit": "stall-emf66-rint50",
+        "title": "rev C head power path at one operating point, stall",
+        "why": "all 15 stalled on an empty pack, pack resistance 0.05 ohm",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          },
+          {
+            "name": "r_servo_stall_ohm",
+            "value": 3.7,
+            "unit": "ohm",
+            "source": "research/hd1910-servo-2026-09-17/README.md section 2, from HD-1910-C001-spec-A0-20260907.pdf p.3/7, the 7.4 V column: 2 A stall at 7.4 V, so 3.70 ohm of winding, driver and internal wiring. Per servo",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 5.3569916743769825
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 5.072892440672241
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 5.007694821367098
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 9.088809866635032
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 4.544404933317516
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 2.2252993374923244
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 4.113156032988563
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 2.750354496154017
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.9912775775021326
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 22.60015137496395
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column",
+            "actual": 5.072892440672241,
+            "verdict": "PASS"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 5.007694821367098,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 4.544404933317516,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 2.2252993374923244,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 4.113156032988563,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.750354496154017,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.9912775775021326,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "i_branch_a_A = 4.11316 is not <= 4 (te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact)",
+        "deck": "stall-emf66-rint50.cir",
+        "raw": null,
+        "log": "stall-emf66-rint50.log",
+        "seconds": 0.031,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "stall-emf66-rint50.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r stall-emf66-rint50.raw stall-emf66-rint50.cir`"
+      },
+      {
+        "circuit": "stall-emf66-rint120",
+        "title": "rev C head power path at one operating point, stall",
+        "why": "all 15 stalled on an empty pack, pack resistance 0.12 ohm",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.12,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          },
+          {
+            "name": "r_servo_stall_ohm",
+            "value": 3.7,
+            "unit": "ohm",
+            "source": "research/hd1910-servo-2026-09-17/README.md section 2, from HD-1910-C001-spec-A0-20260907.pdf p.3/7, the 7.4 V column: 2 A stall at 7.4 V, so 3.70 ohm of winding, driver and internal wiring. Per servo",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 4.236025718276165
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 3.98436255151842
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 3.878695566142745
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 8.227739919442664
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 4.113869959721332
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 2.8369860952507073
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 3.2305642309696125
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 2.160189593222306
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.8123484501838842
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 18.91179425379068
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column",
+            "actual": 3.98436255151842,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 3.878695566142745,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 4.113869959721332,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 2.8369860952507073,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 3.2305642309696125,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.160189593222306,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.8123484501838842,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 3.98436 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column)",
+        "deck": "stall-emf66-rint120.cir",
+        "raw": null,
+        "log": "stall-emf66-rint120.log",
+        "seconds": 0.048,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "stall-emf66-rint120.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r stall-emf66-rint120.raw stall-emf66-rint120.cir`"
+      },
+      {
+        "circuit": "stall-emf66-rint250",
+        "title": "rev C head power path at one operating point, stall",
+        "why": "all 15 stalled on an empty pack, pack resistance 0.25 ohm",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.25,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          },
+          {
+            "name": "r_servo_stall_ohm",
+            "value": 3.7,
+            "unit": "ohm",
+            "source": "research/hd1910-servo-2026-09-17/README.md section 2, from HD-1910-C001-spec-A0-20260907.pdf p.3/7, the 7.4 V column: 2 A stall at 7.4 V, so 3.70 ohm of winding, driver and internal wiring. Per servo",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 2.7916281358053983
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 2.56163117198128
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 2.3634960537870637
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 7.893779914765668
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 3.946889957382834
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 4.427949971337326
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 2.076998247558004
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 1.388831695870385
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.747741136113107
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 14.93479162429256
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column",
+            "actual": 2.56163117198128,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 2.3634960537870637,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 3.946889957382834,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 4.427949971337326,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.076998247558004,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.388831695870385,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.747741136113107,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 2.56163 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); v_conv_in_V = 2.3635 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_f1_A = 4.42795 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient)",
+        "deck": "stall-emf66-rint250.cir",
+        "raw": null,
+        "log": "stall-emf66-rint250.log",
+        "seconds": 0.047,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "stall-emf66-rint250.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r stall-emf66-rint250.raw stall-emf66-rint250.cir`"
+      },
+      {
+        "circuit": "stall-emf74-rint120",
+        "title": "rev C head power path at one operating point, stall",
+        "why": "all 15 stalled at the nominal pack voltage",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 7.4,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.12,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          },
+          {
+            "name": "r_servo_stall_ohm",
+            "value": 3.7,
+            "unit": "ohm",
+            "source": "research/hd1910-servo-2026-09-17/README.md section 2, from HD-1910-C001-spec-A0-20260907.pdf p.3/7, the 7.4 V column: 2 A stall at 7.4 V, so 3.70 ohm of winding, driver and internal wiring. Per servo",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 4.806085475116508
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 4.538865848272018
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 4.4556596870822025
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 8.629463838699909
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 4.3147319193499545
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 2.488479399484698
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 3.680161498608836
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 2.4608229406063664
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.8936117537211334
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 20.751316199067936
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column",
+            "actual": 4.538865848272018,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 4.4556596870822025,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 4.3147319193499545,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 2.488479399484698,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 3.680161498608836,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.4608229406063664,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.8936117537211334,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 4.53887 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column)",
+        "deck": "stall-emf74-rint120.cir",
+        "raw": null,
+        "log": "stall-emf74-rint120.log",
+        "seconds": 0.088,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "stall-emf74-rint120.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r stall-emf74-rint120.raw stall-emf74-rint120.cir`"
+      },
+      {
+        "circuit": "stall-emf66-hot60",
+        "title": "rev C head power path at one operating point, stall",
+        "why": "all 15 stalled with the harness and copper hot",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.12,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          },
+          {
+            "name": "r_servo_stall_ohm",
+            "value": 3.7,
+            "unit": "ohm",
+            "source": "research/hd1910-servo-2026-09-17/README.md section 2, from HD-1910-C001-spec-A0-20260907.pdf p.3/7, the 7.4 V column: 2 A stall at 7.4 V, so 3.70 ohm of winding, driver and internal wiring. Per servo",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 4.2463141621177805
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 3.9891079468548507
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 3.8836538887313075
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 8.230763655035089
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 4.1153818275175444
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 2.8335894166043207
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 3.234411848810037
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 2.162762389620454
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.8129456441405889
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 18.82948670305776
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column",
+            "actual": 3.9891079468548507,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 3.8836538887313075,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 4.1153818275175444,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 2.8335894166043207,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 3.234411848810037,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.162762389620454,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.8129456441405889,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 3.98911 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column)",
+        "deck": "stall-emf66-hot60.cir",
+        "raw": null,
+        "log": "stall-emf66-hot60.log",
+        "seconds": 0.022,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "stall-emf66-hot60.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r stall-emf66-hot60.raw stall-emf66-hot60.cir`"
+      },
+      {
+        "circuit": "headstall-emf66-rint120",
+        "title": "rev C head power path at one operating point, headstall",
+        "why": "the five head servos stalled, the legs at rated torque: the case the neck and the PTC limits are written for",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.12,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          },
+          {
+            "name": "r_servo_stall_ohm",
+            "value": 3.7,
+            "unit": "ohm",
+            "source": "research/hd1910-servo-2026-09-17/README.md section 2, from HD-1910-C001-spec-A0-20260907.pdf p.3/7, the 7.4 V column: 2 A stall at 7.4 V, so 3.70 ohm of winding, driver and internal wiring. Per servo",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 4.430673924126037
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 4.1739663157383085
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 4.076504186723492
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 8.354608606991805
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 4.1773043034959025
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 2.7073251111568086
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 3.384297012769988
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 2.2629864830654434
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.8375938197122602
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 17.354608606991714
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column",
+            "actual": 4.1739663157383085,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 4.076504186723492,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 4.1773043034959025,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 2.7073251111568086,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 3.384297012769988,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 2.2629864830654434,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.8375938197122602,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 4.17397 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column)",
+        "deck": "headstall-emf66-rint120.cir",
+        "raw": null,
+        "log": "headstall-emf66-rint120.log",
+        "seconds": 0.051,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "headstall-emf66-rint120.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r headstall-emf66-rint120.raw headstall-emf66-rint120.cir`"
+      },
+      {
+        "circuit": "headstall-emf66-rint250",
+        "title": "rev C head power path at one operating point, headstall",
+        "why": "the same, on the pessimistic pack",
+        "constants": [
+          {
+            "name": "emf_V",
+            "value": 6.6,
+            "unit": "V",
+            "source": "electronics/netlist.py SERVO_V_BAND = (6.6, 8.2), quoting duck-control model.rs:109,113 BATTERY_FULL_V / BATTERY_EMPTY_V",
+            "assumed": false
+          },
+          {
+            "name": "r_pack_ohm",
+            "value": 0.25,
+            "unit": "ohm",
+            "source": "NO SOURCE ON DISK for the NP-F550 pack's internal resistance; verdict row 12 is CANNOT DETERMINE and stays so. 0.05 / 0.12 / 0.25 ohm bracket a 2S pack of protected cells with its protection FETs and the spring contacts in the path. Settled by ONE measurement: log the pack's terminal volts while a 3-servo stall steps the current, R = dV/dI",
+            "assumed": true
+          },
+          {
+            "name": "r_trunk_fuse_ohm",
+            "value": 0.005,
+            "unit": "ohm",
+            "source": "the trunk board's 10 A fuse and holder; its own resistance has not been read off the Littelfuse sheet",
+            "assumed": true
+          },
+          {
+            "name": "awg_lead",
+            "value": 22.0,
+            "unit": "AWG",
+            "source": "the HD-1910's own lead gauge is not in its spec sheet - verdict row 13, CANNOT DETERMINE, and no servo is in hand to measure. 22 AWG is what a 2 mm 3-pin servo lead usually carries. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": true
+          },
+          {
+            "name": "len_leg_m",
+            "value": 0.25,
+            "unit": "m",
+            "source": "the trunk-to-leg feed is a requirement handed to the wiring lane, not a measured route",
+            "assumed": true
+          },
+          {
+            "name": "awg_neck",
+            "value": 18.0,
+            "unit": "AWG",
+            "source": "rev C raises the neck's four power conductors from 22 to 18 AWG with the connector change, because JST rates the VH contact 7 A with #18 and 10 A with #16. ASTM B258: d(n) mm = 0.127 * 92^((36-n)/39), exact by definition; resistivity 1.7241e-8 ohm*m = 100% IACS annealed copper at 20 C (IEC 60228). Copper resistance rises ~0.393%/K above 20 C and that correction is NOT applied \u2014 state the temperature if it matters",
+            "assumed": false
+          },
+          {
+            "name": "len_neck_m",
+            "value": 0.2,
+            "unit": "m",
+            "source": "../../rev-c/DATASHEET.md section 3.5: 'Length 200 mm, straight through 1-to-1, must survive 340 deg of neck yaw'",
+            "assumed": false
+          },
+          {
+            "name": "r_vh_contact_ohm",
+            "value": 0.01,
+            "unit": "ohm",
+            "source": "JST publishes VH's current rating but this repo has not read a contact-resistance row off it. 10 milliohm per mated contact is the pessimistic end for a 3.96 mm power contact",
+            "assumed": true
+          },
+          {
+            "name": "r_fets_ohm",
+            "value": 0.012,
+            "unit": "ohm",
+            "source": "AON6407 datasheet, Product Summary: RDS(ON) < 6.0 mOhm at VGS = -6 V. Two in series, common source, is 12 mOhm",
+            "assumed": false
+          },
+          {
+            "name": "r_plane_ohm",
+            "value": 0.0012,
+            "unit": "ohm",
+            "source": "the In2.Cu VBAT_SW plane from Q3's drain to J3.2: 45 mm of a 15.7 mm wide inner pour at 17.4 um is 1.2 milliohm by rho*L/(w*t). ce-pcb/bin/netres solves tracks, not pours, so this is arithmetic on the pour's own outline rather than a nodal solve",
+            "assumed": true
+          },
+          {
+            "name": "r_f1_ohm",
+            "value": 0.05,
+            "unit": "ohm",
+            "source": "the SMD1812P300TF/16's R1max was not read off the Bourns sheet; 50 milliohm is the pessimistic end for a 3 A 1812 PTC. Replace with R1max",
+            "assumed": true
+          },
+          {
+            "name": "p_conv_in_W",
+            "value": 11.363636363636363,
+            "unit": "W",
+            "source": "../../rev-c/DATASHEET.md: the Radxa at 5 V / 2.0 A is the vendor's own '5V/2A or higher' figure and is NOT a measurement (blocker B3). 0.88 is an assumed TPS62933 efficiency at 7.4 V in / 5 V out; its efficiency curves have not been read",
+            "assumed": false
+          },
+          {
+            "name": "r_servo_stall_ohm",
+            "value": 3.7,
+            "unit": "ohm",
+            "source": "research/hd1910-servo-2026-09-17/README.md section 2, from HD-1910-C001-spec-A0-20260907.pdf p.3/7, the 7.4 V column: 2 A stall at 7.4 V, so 3.70 ohm of winding, driver and internal wiring. Per servo",
+            "assumed": false
+          }
+        ],
+        "measurements": [
+          {
+            "name": "v_star_V",
+            "unit": "V",
+            "why": "the trunk star, where pack, legs and neck meet",
+            "derived": false,
+            "optional": false,
+            "value": 2.1131637771486282
+          },
+          {
+            "name": "v_head_servo_V",
+            "unit": "V",
+            "why": "head branch A's servo terminals against the head board's own ground",
+            "derived": false,
+            "optional": false,
+            "value": 1.8710618641455687
+          },
+          {
+            "name": "v_conv_in_V",
+            "unit": "V",
+            "why": "THE ROW 9 MEASUREMENT: what the TPS62933 sees at VIN, past the neck, the two FETs and the PTC",
+            "derived": false,
+            "optional": false,
+            "value": 1.5848565724789003
+          },
+          {
+            "name": "i_neck_A",
+            "unit": "A",
+            "why": "the whole head feed: five servos plus the converter",
+            "derived": false,
+            "optional": false,
+            "value": 8.595436168044644
+          },
+          {
+            "name": "i_neck_contact_A",
+            "unit": "A",
+            "why": "THE ROW 8 MEASUREMENT: the feed is doubled over two VH contacts, so each carries half",
+            "derived": false,
+            "optional": false,
+            "value": 4.297718084022322
+          },
+          {
+            "name": "i_f1_A",
+            "unit": "A",
+            "why": "the PTC in the converter feed",
+            "derived": false,
+            "optional": false,
+            "value": 6.06393112325477
+          },
+          {
+            "name": "i_branch_a_A",
+            "unit": "A",
+            "why": "head branch A's TE contact current, from the drop across it over its own modelled resistance",
+            "derived": false,
+            "optional": false,
+            "value": 1.5170771871491517
+          },
+          {
+            "name": "i_branch_b_A",
+            "unit": "A",
+            "why": "head branch B's, the same way",
+            "derived": false,
+            "optional": false,
+            "value": 1.0144278576411203
+          },
+          {
+            "name": "p_fets_W",
+            "unit": "W",
+            "why": "THE ROW 11 MEASUREMENT: what the back-to-back pair burns, V^2/R over the pair's own resistance",
+            "derived": false,
+            "optional": false,
+            "value": 0.886578275027164
+          },
+          {
+            "name": "i_pack_A",
+            "unit": "A",
+            "why": "what the pack delivers",
+            "derived": false,
+            "optional": false,
+            "value": 17.5954361680446
+          }
+        ],
+        "asserts": [
+          {
+            "name": "v_head_servo_V",
+            "op": ">=",
+            "expect": 4.8,
+            "why": "robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column",
+            "actual": 1.8710618641455687,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "v_conv_in_V",
+            "op": ">=",
+            "expect": 3.8,
+            "why": "TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output",
+            "actual": 1.5848565724789003,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "i_neck_contact_A",
+            "op": "<=",
+            "expect": 7.0,
+            "why": "JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against",
+            "actual": 4.297718084022322,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_f1_A",
+            "op": "<=",
+            "expect": 3.0,
+            "why": "Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient",
+            "actual": 6.06393112325477,
+            "verdict": "FAIL"
+          },
+          {
+            "name": "i_branch_a_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.5170771871491517,
+            "verdict": "PASS"
+          },
+          {
+            "name": "i_branch_b_A",
+            "op": "<=",
+            "expect": 4.0,
+            "why": "te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact",
+            "actual": 1.0144278576411203,
+            "verdict": "PASS"
+          },
+          {
+            "name": "p_fets_W",
+            "op": "<=",
+            "expect": 2.0,
+            "why": "AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'",
+            "actual": 0.886578275027164,
+            "verdict": "PASS"
+          }
+        ],
+        "verdict": "FAIL",
+        "why_verdict": "v_head_servo_V = 1.87106 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); v_conv_in_V = 1.58486 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_f1_A = 6.06393 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient)",
+        "deck": "headstall-emf66-rint250.cir",
+        "raw": null,
+        "log": "headstall-emf66-rint250.log",
+        "seconds": 0.042,
+        "plots": [
+          {
+            "name": "Transient Analysis",
+            "points": 208,
+            "vars": [
+              "time",
+              "v(vcell)",
+              "v(vcellb)",
+              "v(vpack)",
+              "v(vstar)",
+              "v(vlegs)",
+              "v(glegs)",
+              "v(vnecka)",
+              "v(vhead)",
+              "v(ghead)",
+              "v(gns)",
+              "v(vsw)",
+              "v(j3v)",
+              "v(j4v)",
+              "v(va)",
+              "v(vb)",
+              "v(f1b)",
+              "v(convin)",
+              "v(vheada)",
+              "v(vheadb)",
+              "v(convd)",
+              "i(econv_d)",
+              "i(ehead_b)",
+              "i(ehead_a)",
+              "i(vif1)",
+              "i(vineckret)",
+              "i(vineck)",
+              "i(vipack)",
+              "i(vcell)"
+            ]
+          }
+        ],
+        "png": "headstall-emf66-rint250.png",
+        "raw_note": "deleted; rerun with --keep-raw, or `ngspice -b -r headstall-emf66-rint250.raw headstall-emf66-rint250.cir`"
+      }
+    ],
+    "verdict": "FAIL",
+    "why": "cont-emf66-rint30: v_head_servo_V = 5.86116 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-rint50: v_head_servo_V = 5.54354 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-rint120: v_head_servo_V = 4.37298 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-rint250: v_head_servo_V = 0.0681859 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); v_conv_in_V = -0.42457 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_neck_contact_A = 7.47996 is not <= 7 (JST VH series page, quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: '10 A (AWG #16), 7 A shrouded (#18), 250 V, #22-#16'. Rev C's neck power conductors are 18 AWG, so 7 A is the number this deck asserts against); i_f1_A = 10.4599 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient); p_fets_W = 2.68559 is not <= 2 (AON6407 is an 83 W package, but 2 W in the pair is where STATUS.md 5.4 puts the line: 'at 10 A it burns 2.00 W, which is why a stall must not be held'); cont-emf74-rint120: v_head_servo_V = 5.23751 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); cont-emf66-hot60: v_head_servo_V = 4.36785 is not >= 6 (robot-hat-revb/DESIGN.md 6.1: at rated torque every servo terminal at 6.0 V or more, which is HD-1910 p.3/7's 6 V torque column. Below it the walk does not have the torque its policy was trained with); stall-emf66-rint50: i_branch_a_A = 4.11316 is not <= 4 (te.com product page 292133-3, fetched 2026-09-24 and quoted in ../../SIGNALS-PIN-BUDGET-REV-C.md section 6: 4 A per contact); stall-emf66-rint120: v_head_servo_V = 3.98436 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); stall-emf66-rint250: v_head_servo_V = 2.56163 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); v_conv_in_V = 2.3635 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_f1_A = 4.42795 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient); stall-emf74-rint120: v_head_servo_V = 4.53887 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); stall-emf66-hot60: v_head_servo_V = 3.98911 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); headstall-emf66-rint120: v_head_servo_V = 4.17397 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); headstall-emf66-rint250: v_head_servo_V = 1.87106 is not >= 4.8 (robot-hat-revb/DESIGN.md 6.1: at stall every servo terminal at 4.8 V or more, HD-1910 p.3/7's lowest characterised column); v_conv_in_V = 1.58486 is not >= 3.8 (TPS62933 datasheet SLUSEA4D, Recommended Operating Conditions: supply voltage at VIN 3.8 V to 30 V, and section 6 Device Comparison Table: 3 A output); i_f1_A = 6.06393 is not <= 3 (Bourns SMD1812P300TF/16, LCSC C702820, fetched 2026-09-24: 3.0 A hold, 16 V. It sits in the CONVERTER feed only, where the legitimate maximum is 2.02 A, so it cannot nuisance-trip on a servo transient)"
+  }
+}

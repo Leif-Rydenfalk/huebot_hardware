@@ -1,0 +1,183 @@
+{
+  "source": "electronics/imu-to-dxl/out/fab/microduck_imu_to_dxl.kicad_pcb",
+  "sha256": "2601c25827fe860cc7c4376145e3940f665181dc447fe6637fa6ad1d9c8ecfc0",
+  "components": [
+    {
+      "reference": "U1",
+      "value": "LSM6DSV16X",
+      "pads": [
+        {
+          "pin": "1",
+          "net": "SPI_MISO"
+        },
+        {
+          "pin": "2",
+          "net": "GND"
+        },
+        {
+          "pin": "3",
+          "net": "GND"
+        },
+        {
+          "pin": "4",
+          "net": "IMU_INT1"
+        },
+        {
+          "pin": "5",
+          "net": "V3V3"
+        },
+        {
+          "pin": "6",
+          "net": "GND"
+        },
+        {
+          "pin": "7",
+          "net": "GND"
+        },
+        {
+          "pin": "8",
+          "net": "V3V3"
+        },
+        {
+          "pin": "9",
+          "net": null
+        },
+        {
+          "pin": "10",
+          "net": "V3V3"
+        },
+        {
+          "pin": "11",
+          "net": "V3V3"
+        },
+        {
+          "pin": "12",
+          "net": "SPI_NSS"
+        },
+        {
+          "pin": "13",
+          "net": "SPI_SCK"
+        },
+        {
+          "pin": "14",
+          "net": "SPI_MOSI"
+        }
+      ]
+    },
+    {
+      "reference": "U2",
+      "value": "STM32G031F6P6",
+      "pads": [
+        {
+          "pin": "1",
+          "net": null
+        },
+        {
+          "pin": "2",
+          "net": null
+        },
+        {
+          "pin": "3",
+          "net": null
+        },
+        {
+          "pin": "4",
+          "net": "V3V3"
+        },
+        {
+          "pin": "5",
+          "net": "GND"
+        },
+        {
+          "pin": "6",
+          "net": "NRST"
+        },
+        {
+          "pin": "7",
+          "net": "DIR"
+        },
+        {
+          "pin": "8",
+          "net": "IMU_INT1"
+        },
+        {
+          "pin": "9",
+          "net": "MCU_TX"
+        },
+        {
+          "pin": "10",
+          "net": "MCU_RX"
+        },
+        {
+          "pin": "11",
+          "net": "SPI_NSS"
+        },
+        {
+          "pin": "12",
+          "net": "SPI_SCK"
+        },
+        {
+          "pin": "13",
+          "net": "SPI_MISO"
+        },
+        {
+          "pin": "14",
+          "net": "SPI_MOSI"
+        },
+        {
+          "pin": "15",
+          "net": null
+        },
+        {
+          "pin": "16",
+          "net": null
+        },
+        {
+          "pin": "17",
+          "net": null
+        },
+        {
+          "pin": "18",
+          "net": "SWDIO"
+        },
+        {
+          "pin": "19",
+          "net": "SWCLK"
+        },
+        {
+          "pin": "20",
+          "net": null
+        }
+      ]
+    },
+    {
+      "reference": "U3",
+      "value": "74LVC1G125",
+      "pads": [
+        {
+          "pin": "1",
+          "net": "DIR"
+        },
+        {
+          "pin": "2",
+          "net": "MCU_TX"
+        },
+        {
+          "pin": "3",
+          "net": "GND"
+        },
+        {
+          "pin": "4",
+          "net": "DXL_DRV"
+        },
+        {
+          "pin": "5",
+          "net": "V3V3"
+        }
+      ]
+    }
+  ],
+  "scope": "Local reconstructed candidate, not original Pollen board or fabricated-unit proof",
+  "compatibility": "FAIL: local PA0/pin7=DIR, PA1/pin8=IMU_INT1; source firmware uses PA1=DIR and PA0=IMU_INT",
+  "firmware_target": "STM32G031F8P6,64KiB flash linker; local candidate value STM32G031F6P6"
+}

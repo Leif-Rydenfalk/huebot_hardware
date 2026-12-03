@@ -1,0 +1,5 @@
+name: microduck-bus-servo
+icon: 🦆
+description: Microduck HD-1910 bus servo bridge. MCU forwards raw TTL bus packets on D0/D1 (Serial1, URT-2) over RouterBridge; host side is bus.py on the Mac over adb.
+ports: []
+bricks: []

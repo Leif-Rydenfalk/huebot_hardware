@@ -1,0 +1,48 @@
+{
+  "core": "0.90.0 read from Huey",
+  "scope": "Candidate source mapping, not flashed or build-verified",
+  "pins": {
+    "SERVO_TX": {
+      "header_pin": "J2.21",
+      "mcu_pin": "PD8",
+      "arduino_digital_index": 45
+    },
+    "SERVO_RX": {
+      "header_pin": "J2.17",
+      "mcu_pin": "PD9",
+      "arduino_digital_index": 41
+    },
+    "IMU_INT1": {
+      "header_pin": "J2.3",
+      "mcu_pin": "PC7",
+      "arduino_digital_index": 27
+    },
+    "EXP_INT": {
+      "header_pin": "J2.7",
+      "mcu_pin": "PC9",
+      "arduino_digital_index": 31
+    },
+    "INA_ALERT": {
+      "header_pin": "J2.9",
+      "mcu_pin": "PE4",
+      "arduino_digital_index": 33
+    },
+    "TOF_INT": {
+      "header_pin": "J2.14",
+      "mcu_pin": "PE8",
+      "arduino_digital_index": 38
+    },
+    "TXEN_GPIO": {
+      "header_pin": "J2.12",
+      "mcu_pin": "PE7",
+      "arduino_digital_index": 36
+    },
+    "AMP_SD": {
+      "header_pin": "J2.1",
+      "mcu_pin": "PC6",
+      "arduino_digital_index": 25
+    }
+  },
+  "servo_uart": "USART3 / Serial3 requires custom pinctrl; installed defaultPB10/PB11 is wrong for HAT",
+  "author": "huebot-team"
+}

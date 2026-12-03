@@ -1,0 +1,32 @@
+microduck head board rev B: what the BOM can and cannot be ordered from
+=======================================================================
+
+An order code is PRESENT or ABSENT in the LCSC column, never a sentence:
+JLCPCB's importer reads any text there as a part number, matches nothing,
+and drops the line from the assembly with no error (ce-pcb CLAUDE.md 4c).
+
+Every code below was read out of Pollen Robotics' own BOM for the official
+robot HAT, in this repo at
+  research/cable-review-2026-09-09/PCB source files/Official HAT C1/
+  ASE01187-C1_elec_RPI_Robot_HAT_BOM.csv
+It is the same part in the same package on a board that was manufactured.
+Nothing here was typed from memory and no price was fetched.
+
+14 fitted line(s) have NO part number and cannot be ordered yet:
+  - C1 (100uF 25V polymer (part number open, S18))
+  - C14 (10uF 10V X7R)
+  - C2 (10uF 25V X7R)
+  - F1 (Littelfuse 1812L260/16)
+  - J1 (2x20 socket, 2.54 mm, height CANNOT DETERMINE (S3))
+  - J2 (feed wire pads 0.75 mm2)
+  - J3 (TE 292133-3 head string)
+  - J4 (TE 292133-3 bench)
+  - J6 (JST B5B-PH-K audio)
+  - R10 (2.2k)
+  - R8,R9 (12R)
+  - U1 (Pololu D30V30F5 5 V 3 A)
+  - U6 (TLV70018DDC)
+  - Y1 (YXC OT3EL89CJI-111YLC-12M)
+
+JP1, TP1 and the four mounting holes are copper, not parts, and are not
+listed as fitted.
