@@ -1,0 +1,617 @@
+{
+ "seconds": 60.8,
+ "unbound": {
+  "resolved": [
+   "host.5V (net V5_HAT): the Radxa itself, across J1",
+   "host.GND (net GND): the Radxa itself, across J1",
+   "host.SDA (net i2c3/SDA): the Radxa itself, across J1",
+   "host.SCL (net i2c3/SCL): the Radxa itself, across J1",
+   "host.TX (net uart2/TX): the Radxa itself, across J1",
+   "host.RX (net uart2/RX): the Radxa itself, across J1",
+   "host.DATA (net dxl/DATA): the Radxa itself, across J1",
+   "hat.DXL_DATA (net dxl/DATA): this board, on J3.1",
+   "host.BCLK (net i2s3/BCLK): the Radxa itself, across J1",
+   "host.WCLK (net i2s3/WCLK): the Radxa itself, across J1",
+   "host.DIN (net i2s3/DIN): the Radxa itself, across J1",
+   "host.DOUT (net i2s3/DOUT): the Radxa itself, across J1",
+   "hat.VBAT (net VBAT): this board, on J2.1",
+   "hat.J5_3V3 (net HAT_3V3): this board, on J5.2",
+   "codec.AVDD (net HAT_3V3): codec AVDD sits behind FB1 on AVDD_3V3 (board-only, our practice, skeptic S13); pin 25 is bound to AVDD_3V3 by the board, not to the netlist's HAT_3V3",
+   "hat.SERVO_V (net SERVO_V): this board, on J3.2",
+   "hat.SPK+ (net SPK_P): this board, on J6.4",
+   "hat.SPK- (net SPK_N): this board, on J6.5",
+   "hat.MIC_IN (net MIC_RAW): this board, on J6.2",
+   "hat.MICBIAS (net MICBIAS): this board, on J6.1",
+   "hat.V1V8_OUT (net HAT_1V8): this board, on TP1.1"
+  ],
+  "gaps": []
+ },
+ "addresses": [
+  [
+   "bmi088 accel from SDO1 strap",
+   "0x19",
+   "PASS",
+   "SDO1 reaches HAT_3V3; netlist asserts ['0x19', '0x68']"
+  ],
+  [
+   "bmi088 gyro from SDO2 strap",
+   "0x68",
+   "PASS",
+   "SDO2 reaches GND"
+  ],
+  [
+   "i2c3 address clash with codec 0x18",
+   null,
+   "PASS",
+   "accel 0x19 gyro 0x68 codec 0x18 tof 0x29"
+  ]
+ ],
+ "placement": {
+  "result": {
+   "start": {
+    "total": 715.8840377547638,
+    "wire": 577.8840377547638,
+    "crossings": 69,
+    "couple": 0.0
+   },
+   "end": {
+    "total": 686.8339432772727,
+    "wire": 574.8339432772727,
+    "crossings": 56,
+    "couple": 0.0
+   },
+   "moves": {
+    "shift": 9,
+    "rotate": 6,
+    "swap": 3
+   },
+   "refused": {
+    "shift": 479,
+    "rotate": 104,
+    "swap": 129
+   },
+   "stopped": "converged: a full sweep accepted nothing",
+   "sweeps": 4,
+   "sweep_limit": 12,
+   "deterministic": true,
+   "seconds": 0.4
+  },
+  "verify": [
+   [
+    "placer/on the board",
+    "PASS",
+    "56 of 56 origins inside the outline polygon"
+   ],
+   [
+    "placer/courtyard vs edge",
+    "PASS",
+    "every courtyard POLYGON is fully inside the real Edge.Cuts outline (not a disc fitted to its bbox)"
+   ],
+   [
+    "placer/courtyards present",
+    "PASS",
+    "every part declares a courtyard"
+   ],
+   [
+    "placer/courtyards clear",
+    "PASS",
+    "no two courtyard POLYGONS intersect (KiCad's own test, not a bounding box)"
+   ],
+   [
+    "placer/origin vs centre",
+    null,
+    "10 part(s) have a courtyard centre away from their origin (max 24.16 mm), corrected at write time. REPORTED, not checked - the polygon row above is what would fail if the correction were dropped."
+   ],
+   [
+    "placer/sides",
+    "PASS",
+    "55 top, 1 bottom, read off the footprints"
+   ],
+   [
+    "room",
+    "CANNOT DETERMINE",
+    "F1 in 12.0 mm room, height undeclared"
+   ],
+   [
+    "couple",
+    "PASS",
+    "19 couple(s) within their distance"
+   ]
+  ]
+ },
+ "routing": [
+  {
+   "class": "I2S_DATA",
+   "width": 0.15,
+   "clearance": 0.15,
+   "nets": 0,
+   "joins_made": 0,
+   "open": 0,
+   "open_named": [],
+   "track_mm": 0.0,
+   "vias": 0,
+   "seconds": 0.2,
+   "why": "task order: I2S right after the power trunks. DIN and DOUT keep their order from header to codec, so they go first and straight; WCLK and BCLK must cross them"
+  },
+  {
+   "class": "CLOCK",
+   "width": 0.15,
+   "clearance": 0.2,
+   "nets": 0,
+   "joins_made": 0,
+   "open": 0,
+   "open_named": [],
+   "track_mm": 0.0,
+   "vias": 0,
+   "seconds": 0.2,
+   "why": "the clock, after the two data lines it has to cross"
+  },
+  {
+   "class": "AUDIO",
+   "width": 0.25,
+   "clearance": 0.2,
+   "nets": 2,
+   "joins_made": 2,
+   "open": 0,
+   "open_named": [],
+   "track_mm": 42.8,
+   "vias": 4,
+   "seconds": 1.4,
+   "why": "0.25 mm carries 1.00 A at 10 degC rise against 43 mA into a 32 ohm bridge load; DESIGN.md asked 0.3 mm, which cannot leave codec pins 19 and 20 between their neighbours' escapes (0.5 mm pitch, 0.20 mm audio clearance: 0.3 mm needs 0.51 mm of the 0.50 mm pitch)"
+  },
+  {
+   "class": "AUDIO_IN",
+   "width": 0.2,
+   "clearance": 0.2,
+   "nets": 2,
+   "joins_made": 2,
+   "open": 1,
+   "open_named": [
+    [
+     "MICBIAS",
+     "R10.1",
+     "U5.15",
+     "no legal path (185011 cells searched)"
+    ],
+    [
+     "MICBIAS",
+     "J6.1",
+     "U5.15",
+     "no legal path (185011 cells searched)"
+    ],
+    [
+     "MICBIAS",
+     "J6.1+1",
+     "U5.15",
+     "no legal path (185011 cells searched)"
+    ]
+   ],
+   "track_mm": 40.04,
+   "vias": 8,
+   "seconds": 7.6,
+   "why": "microphone path kept 0.20 from digital (our practice, DESIGN.md)"
+  },
+  {
+   "class": "RAIL",
+   "width": 0.3,
+   "clearance": 0.15,
+   "nets": 2,
+   "joins_made": 26,
+   "open": 0,
+   "open_named": [],
+   "track_mm": 131.47,
+   "vias": 21,
+   "seconds": 10.1,
+   "why": "1.00 A at 10 degC. DESIGN.md asked 0.4; 0.4 cannot enter the 0.5 mm pitch LGA/QFN pins with 0.15 clearance on the router's 0.1 grid, and every tabled load is under 20 mA (DESIGN.md R7)"
+  },
+  {
+   "class": "BUS",
+   "width": 0.25,
+   "clearance": 0.2,
+   "nets": 2,
+   "joins_made": 7,
+   "open": 0,
+   "open_named": [],
+   "track_mm": 32.2,
+   "vias": 4,
+   "seconds": 1.0,
+   "why": "leaves the board on a 1.5 m cable (DESIGN.md)"
+  },
+  {
+   "class": "DIGITAL",
+   "width": 0.15,
+   "clearance": 0.15,
+   "nets": 9,
+   "joins_made": 15,
+   "open": 1,
+   "open_named": [
+    [
+     "i2c3/SDA",
+     "J1.3+2",
+     "U4.9",
+     "no legal path (178585 cells searched)"
+    ],
+    [
+     "i2c3/SDA",
+     "U4.9",
+     "R12.1",
+     "no legal path (38 cells searched)"
+    ],
+    [
+     "i2c3/SDA",
+     "J1.3+3",
+     "U4.9",
+     "no legal path (178585 cells searched)"
+    ]
+   ],
+   "track_mm": 119.29,
+   "vias": 26,
+   "seconds": 11.4,
+   "why": "everything else at 0.15 mm. B.Cu costs 40 times F.Cu and a via 40: the plane is a rule (DESIGN.md R17), and build 7 of round 2 measured 107 mm of signal copper on it when a hop cost 10. ROUND 5 TRIED 110 AND MEASURED IT WORSE: the layer budget barely moved (103.75 mm against 99.26) because most of those hops are the only way past the header, and uart2/RX went from 21.7 mm of copper to 84.9 mm for an 18.9 mm need, a 4.5x detour, because the router would rather walk round the board than pay for a barrel"
+  }
+ ],
+ "repair": [
+  [
+   0,
+   "MICBIAS",
+   [
+    "MIC_IN",
+    "SPK_N"
+   ],
+   2,
+   1,
+   true
+  ],
+  [
+   0,
+   "i2c3/SDA",
+   [
+    "i2c3/SCL"
+   ],
+   1,
+   0,
+   true
+  ]
+ ],
+ "neck_down": [],
+ "hand_laid": {
+  "refusals": [],
+  "hops": [
+   [
+    "HAT_3V3",
+    9.0
+   ],
+   [
+    "i2c3/SDA",
+    10.91
+   ],
+   [
+    "i2c3/SCL",
+    13.45
+   ],
+   [
+    "TXEN_GPIO",
+    15.99
+   ],
+   [
+    "uart2/TX",
+    17.26
+   ],
+   [
+    "uart2/RX",
+    19.8
+   ]
+  ],
+  "i2s_comb": [
+   [
+    "i2s3/DOUT",
+    "U5.5",
+    53.0,
+    52.4
+   ],
+   [
+    "i2s3/DIN",
+    "U5.4",
+    53.5,
+    53.3
+   ],
+   [
+    "i2s3/WCLK",
+    "U5.3",
+    54.0,
+    54.5
+   ],
+   [
+    "i2s3/BCLK",
+    "U5.2",
+    54.5,
+    55.3
+   ]
+  ],
+  "imu_gnd_vias": [
+   [
+    2,
+    [
+     2.5,
+     11.703
+    ]
+   ],
+   [
+    4,
+    [
+     4.5,
+     11.703
+    ]
+   ]
+  ],
+  "imu_via_candidates": 33,
+  "c7_diagonal_step": 0.21999999999999997,
+  "bmi_sdo2_laid": true,
+  "c7_gnd_via_offset": [
+   1.02,
+   -1.75
+  ],
+  "west_band": [
+   17.35,
+   18.8
+  ],
+  "west_lanes": [
+   {
+    "net": "HAT_3V3",
+    "drop_x": 9.0,
+    "lane_y": 18.525,
+    "turn_x": 4.05,
+    "width": 0.3,
+    "rule_y": 18.5
+   },
+   {
+    "net": "i2c3/SDA",
+    "drop_x": 10.91,
+    "lane_y": 17.95,
+    "turn_x": 5.05,
+    "width": 0.15,
+    "rule_y": 17.925
+   },
+   {
+    "net": "i2c3/SCL",
+    "drop_x": 13.45,
+    "lane_y": 17.575,
+    "turn_x": 8.25,
+    "width": 0.15,
+    "rule_y": 17.575
+   }
+  ]
+ },
+ "pruned": [
+  [
+   "i2c3/SDA",
+   [
+    5.5,
+    8.337499999999999
+   ],
+   [
+    6.025,
+    8.337499999999999
+   ],
+   "F.Cu"
+  ],
+  [
+   "i2c3/SCL",
+   [
+    6.0125,
+    9.600000000000001
+   ],
+   [
+    6.55,
+    9.600000000000001
+   ],
+   "F.Cu"
+  ],
+  [
+   "uart2/TX",
+   [
+    17.26,
+    18.5
+   ],
+   [
+    17.26,
+    17.8
+   ],
+   "F.Cu"
+  ],
+  [
+   "i2c3/SDA",
+   [
+    5.9,
+    8.399999999999999
+   ],
+   [
+    5.9,
+    8.3
+   ],
+   "F.Cu"
+  ],
+  [
+   "i2c3/SDA",
+   [
+    6.1,
+    8.600000000000001
+   ],
+   [
+    5.9,
+    8.399999999999999
+   ],
+   "F.Cu"
+  ]
+ ],
+ "open_after_repair": [],
+ "bonded": 26,
+ "bond_refused": [
+  [
+   "C19",
+   "2",
+   "no legal via within 1.00 mm"
+  ],
+  [
+   "C7",
+   "2",
+   "no legal via within 1.00 mm"
+  ]
+ ],
+ "stitch_vias": 24,
+ "island_vias": 4,
+ "islands_left": [
+  [
+   50.32,
+   4.56
+  ]
+ ],
+ "join_closer": [
+  {
+   "net": "i2c3/SDA",
+   "from": "J1.3+3",
+   "to": "U4.9",
+   "a": [
+    6.1,
+    8.6
+   ],
+   "b": [
+    5.5,
+    8.3375
+   ],
+   "straight_mm": 0.655,
+   "verdict": "PASS",
+   "layer": "F.Cu",
+   "tried": 1,
+   "vias": 0,
+   "why": "the join the router left open, drawn and measured rather than searched for on a lattice (notes/07, round 4 fix 2)",
+   "mm": 0.655,
+   "points": [
+    [
+     6.1,
+     8.6
+    ],
+    [
+     5.5,
+     8.3375
+    ]
+   ],
+   "layers_skipped": []
+  }
+ ],
+ "via_tidy": {
+  "removed": [],
+  "put_back": [],
+  "vias_before": 144,
+  "vias_after": 144,
+  "opened": []
+ },
+ "polarity_mark": {
+  "at": [
+   45.2,
+   2.3
+  ],
+  "pin": "J2.1",
+  "gaps": [
+   [
+    0.156,
+    "pad"
+   ],
+   [
+    0.556,
+    "pad"
+   ]
+  ],
+  "candidates": 572
+ },
+ "silk_hidden": [
+  "C12",
+  "C13",
+  "C15",
+  "C16",
+  "C17",
+  "C18",
+  "C19",
+  "C20",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "D1",
+  "FB1",
+  "H1",
+  "JP1",
+  "R1",
+  "R10",
+  "R12",
+  "R13",
+  "R14",
+  "R15",
+  "R16",
+  "R2",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "TP1",
+  "U3",
+  "U4",
+  "U5",
+  "U6"
+ ],
+ "meter_verdict": "FAIL",
+ "gate": [],
+ "copper_audit": [],
+ "v5": {
+  "segments": [
+   [
+    32.15,
+    1.5,
+    "F"
+   ],
+   [
+    3.57,
+    1.5,
+    "F"
+   ],
+   [
+    1.2,
+    0.6,
+    "B"
+   ],
+   [
+    4.42,
+    0.6,
+    "B"
+   ],
+   [
+    1.39,
+    0.6,
+    "B"
+   ],
+   [
+    4.42,
+    0.6,
+    "F"
+   ],
+   [
+    1.39,
+    0.6,
+    "F"
+   ],
+   [
+    2.54,
+    1.5,
+    "F"
+   ]
+  ],
+  "copper_mm_F": 44.1,
+  "lane_mm_parallel": 7.0,
+  "resistance_mohm": 14.9,
+  "drop_mV_at_2p75A": 41.0,
+  "method": "rho 1.72e-8 ohm m, 35 um copper, each F.Cu segment L/(w t); the 0.6 mm lane counted as two layers in parallel; vias not counted"
+ }
+}
