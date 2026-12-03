@@ -1,0 +1,115 @@
+{
+  "focus": null,
+  "out": "/home/asdfghj/dev/microduck-ce/cad/charge-dock/out/inspect-dock.new",
+  "parts": [
+    {
+      "name": "dock.stl",
+      "path": "/home/asdfghj/dev/microduck-ce/cad/charge-dock/out/dock.stl",
+      "rgb": [
+        200.0,
+        200.0,
+        210.0
+      ]
+    }
+  ],
+  "px": 900,
+  "turntable": 0,
+  "views": [
+    {
+      "dir": [
+        0,
+        -1,
+        0
+      ],
+      "name": "front",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        1,
+        0
+      ],
+      "name": "back",
+      "ortho": true
+    },
+    {
+      "dir": [
+        -1,
+        0,
+        0
+      ],
+      "name": "left",
+      "ortho": true
+    },
+    {
+      "dir": [
+        1,
+        0,
+        0
+      ],
+      "name": "right",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "name": "top",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        0,
+        -1
+      ],
+      "name": "bottom",
+      "ortho": true
+    },
+    {
+      "dir": [
+        1,
+        -1,
+        0.8
+      ],
+      "name": "iso"
+    },
+    {
+      "dir": [
+        -1,
+        1,
+        -0.8
+      ],
+      "name": "iso-under"
+    },
+    {
+      "cut": {
+        "at": 77.0,
+        "axis": "x",
+        "keep_positive": true
+      },
+      "dir": [
+        -1.0,
+        -0.35,
+        0.3
+      ],
+      "name": "cut-x@77.0"
+    },
+    {
+      "cut": {
+        "at": 85.0,
+        "axis": "z",
+        "keep_positive": false
+      },
+      "dir": [
+        0.3,
+        -0.35,
+        1.0
+      ],
+      "name": "cut-z@85.0"
+    }
+  ]
+}
