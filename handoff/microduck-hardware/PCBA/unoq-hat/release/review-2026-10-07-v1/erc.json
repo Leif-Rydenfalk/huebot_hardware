@@ -1,0 +1,83 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-07T14:21:57",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3346e7e8-2640-58aa-9fdb-f9e8fc544496",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'local'",
+                    "items": [
+                        {
+                            "description": "Symbol U9 [TTP233H-BA6]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 2.5273
+                            },
+                            "uuid": "fc09499e-d6b7-5d86-9c42-259ffac7c969"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'MMBT3906' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q1 [MMBT3906]",
+                            "pos": {
+                                "x": 4.4196,
+                                "y": 1.1938
+                            },
+                            "uuid": "7a9233f1-2c8b-5240-9121-baed76f2f83a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'local'",
+                    "items": [
+                        {
+                            "description": "Symbol U7 [LSM6DSV16X]",
+                            "pos": {
+                                "x": 7.1374,
+                                "y": 0.381
+                            },
+                            "uuid": "e8dc1dca-92b9-54d1-9750-dd686ee5e1c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "unoq_hat.kicad_sch"
+}
