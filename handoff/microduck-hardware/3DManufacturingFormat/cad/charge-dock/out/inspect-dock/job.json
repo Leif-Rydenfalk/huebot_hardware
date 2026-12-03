@@ -1,0 +1,142 @@
+{
+  "focus": null,
+  "out": "/home/asdfghj/dev/microduck-ce/cad/charge-dock/out/inspect-dock",
+  "parts": [
+    {
+      "name": "dock.stl",
+      "path": "/home/asdfghj/dev/microduck-ce/cad/charge-dock/out/dock.stl",
+      "rgb": [
+        0.8500000238418579,
+        0.8500000238418579,
+        0.8199999928474426
+      ]
+    },
+    {
+      "name": "back-cover.stl",
+      "path": "/home/asdfghj/dev/microduck-ce/cad/charge-dock/out/back-cover.stl",
+      "rgb": [
+        0.30000001192092896,
+        0.5,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "docked-sole-left.stl",
+      "path": "/home/asdfghj/dev/microduck-ce/cad/charge-dock/out/docked-sole-left.stl",
+      "rgb": [
+        0.8999999761581421,
+        0.5,
+        0.10000000149011612
+      ]
+    },
+    {
+      "name": "docked-sole-right.stl",
+      "path": "/home/asdfghj/dev/microduck-ce/cad/charge-dock/out/docked-sole-right.stl",
+      "rgb": [
+        0.8999999761581421,
+        0.5,
+        0.10000000149011612
+      ]
+    }
+  ],
+  "px": 900,
+  "turntable": 0,
+  "views": [
+    {
+      "dir": [
+        0,
+        -1,
+        0
+      ],
+      "name": "front",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        1,
+        0
+      ],
+      "name": "back",
+      "ortho": true
+    },
+    {
+      "dir": [
+        -1,
+        0,
+        0
+      ],
+      "name": "left",
+      "ortho": true
+    },
+    {
+      "dir": [
+        1,
+        0,
+        0
+      ],
+      "name": "right",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "name": "top",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        0,
+        -1
+      ],
+      "name": "bottom",
+      "ortho": true
+    },
+    {
+      "dir": [
+        1,
+        -1,
+        0.8
+      ],
+      "name": "iso"
+    },
+    {
+      "dir": [
+        -1,
+        1,
+        -0.8
+      ],
+      "name": "iso-under"
+    },
+    {
+      "cut": {
+        "at": 0.0,
+        "axis": "x",
+        "keep_positive": true
+      },
+      "dir": [
+        -1.0,
+        -0.35,
+        0.3
+      ],
+      "name": "cut-x@0.0"
+    },
+    {
+      "cut": {
+        "at": 46.0,
+        "axis": "y",
+        "keep_positive": true
+      },
+      "dir": [
+        0.35,
+        -1.0,
+        0.3
+      ],
+      "name": "cut-y@46.0"
+    }
+  ]
+}
