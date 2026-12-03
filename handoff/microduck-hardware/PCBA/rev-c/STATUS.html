@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microduck electronics and custom PCB, status 2026-09-24</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* doc.css — the shared academic style for every document in this repo.
+   Link it, do not copy it.
+
+   THE FONT LINK: the axis is `opsz`, NOT `opt_sz`. Measured 2026-09-03 (lane T
+   fix pass), headless Chrome, document.fonts:
+
+     family=Source+Serif+4:opt_sz,wght@...   ->  HTTP 400, 0 @font-face rules
+                                                 declared, {} families
+     family=Source+Serif+4:opsz,wght@...     ->  HTTP 200, 42 @font-face rules,
+                                                 {Source Serif 4: 18,
+                                                  Source Sans 3: 14,
+                                                  IBM Plex Mono: 10}
+
+   One malformed axis name 400s the WHOLE css2 request, so it did not merely
+   drop the serif — it dropped Source Sans 3 and IBM Plex Mono with it, and
+   every one of the 21 documents that carried the typo silently fell back to
+   Georgia / system sans / Menlo with no error anywhere. Nothing on the page
+   says it happened; the only way to see it is to count faces. If you edit the
+   link, re-run that count before you commit.
+   (document.fonts.check() is not the test: it returns true for a family with
+   no faces at all. Count document.fonts.size.) */
+  :root{
+    --paper:#ffffff;--card:#fbfaf7;--ink:#1a1a1a;--ink-2:#565656;--ink2:#565656;
+    --line:#d7d3ca;--hair:#d7d3ca;--rule:#1a1a1a;--accent:#243b53;--wire:#243b53;--wire-ink:#243b53;
+    --ready:#1c6b3c;--pass-ink:#1c6b3c;--partial:#8a5a00;--cd:#8a5a00;--cd-ink:#8a5a00;--no:#9a2b1e;--rail:#9a2b1e;
+    --mint:#1c6b3c;--yellow:#8a5a00;--yellow-ink:#8a5a00;--graphite:#333;--figbg:#fbfaf7;
+    --pass-bg:transparent;--cd-bg:transparent;--chip-bg:transparent;--chip:transparent;--mono-bg:#fbfaf7;--head:#f2efe8;
+    --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+    --sans:"Source Sans 3",-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper);color:var(--ink);margin:0;font-family:var(--serif);font-size:16px;line-height:1.55}
+  .wrap{max-width:920px;margin:0 auto;padding:0 40px 110px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(36,59,83,.28)}
+  a:hover{border-bottom-color:var(--accent)}
+  h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15;text-wrap:balance;color:var(--ink)}
+  code,.mono{font-family:var(--mono);font-size:.86em}
+  .eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+  /* masthead (header.top / header.hero) */
+  header.top,header.hero{display:block;padding:46px 0 14px;border-bottom:2.5px solid var(--rule);border-top:none}
+  header.top h1,header.hero h1{font-size:40px;letter-spacing:-.01em;font-weight:700}
+  header.top .sub,header.hero .sub{font-size:15.5px;color:var(--ink-2);margin-top:8px;max-width:40em}
+  header.hero .hero-img,.hero-img{background:#fff;border:1px solid var(--hair);border-radius:0}
+  .rev{margin-top:14px;font-family:var(--mono);font-size:11.5px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:6px 22px}
+  /* stat bar → clean inline figures */
+  .statbar{display:flex;flex-wrap:wrap;gap:0;border-bottom:1px solid var(--hair);margin:6px 0}
+  .stat{padding:14px 26px 14px 0;margin-right:24px}
+  .stat b{display:block;font-family:var(--serif);font-weight:700;font-size:22px;font-variant-numeric:tabular-nums}
+  .stat span{font-family:var(--sans);font-size:12px;color:var(--ink-2)}
+  /* toc */
+  nav.toc{position:static;background:none;border:none;border-bottom:1px solid var(--hair);display:flex;flex-wrap:wrap;gap:0 20px;padding:10px 0;font-family:var(--sans)}
+  nav.toc a{color:var(--ink);border:none;font-size:12.5px;letter-spacing:.02em;padding:4px 0;text-transform:none}
+  nav.toc a:hover{color:var(--accent)}
+  /* sections */
+  section{margin-top:36px;padding-top:0}
+  section>h2{font-size:22px;padding-bottom:6px;border-bottom:1px solid var(--hair);margin:0 0 12px;font-weight:700}
+  section>h2 .n,section>h2 .sec-no{font-family:var(--mono);font-weight:600;color:var(--accent);font-size:18px;padding-right:12px}
+  .lede{color:var(--ink-2);max-width:40em;margin:2px 0 14px}
+  h3{font-size:16.5px;margin:20px 0 6px}
+  /* cards → framed notes */
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--hair);border-radius:0;padding:15px 18px}
+  .card h3{font-size:14px;margin:0 0 6px;font-family:var(--sans);font-weight:600}
+  .card p{font-size:13.5px;margin:0}
+  /* tables — booktabs */
+  .tablewrap,.tw{overflow-x:auto;border:none;border-radius:0;background:none;margin:12px 0}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+  th{font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-2);text-align:left;padding:7px 12px 6px;border-bottom:1px solid var(--rule);border-top:1.5px solid var(--rule);white-space:nowrap}
+  td{padding:6px 12px;border-bottom:1px solid var(--hair);vertical-align:top}
+  tr:last-child td{border-bottom:1.5px solid var(--rule)}
+  td.num,td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
+  /* chips → plain status words, no fill */
+  .chip{display:inline;font-family:var(--sans);font-weight:600;font-size:11.5px;letter-spacing:.03em;text-transform:uppercase;padding:0;border-radius:0;background:none;border:none;white-space:nowrap}
+  .chip.pass{color:var(--ready)} .chip.cd{color:var(--partial)} .chip.buy{color:var(--ink-2)} .chip.rail{color:var(--no);border:none}
+  /* figures */
+  figure{margin:16px 0;border:1px solid var(--hair);background:var(--figbg);border-radius:0;padding:10px;overflow:hidden}
+  figure img{display:block;width:100%;border:1px solid var(--hair);background:#fff}
+  figcaption{font-family:var(--sans);font-size:12.5px;color:var(--ink-2);padding:8px 2px 2px;border:none}
+  /* diagram / wiring embed */
+  .diagram{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:start}
+  .dia{background:#fff;border:1px solid var(--hair);border-radius:0;padding:12px;overflow-x:auto}
+  .wirebox{border:1px solid var(--hair);border-radius:0;background:#fff;overflow:auto;max-height:720px;padding:10px}
+  .wirebox svg{width:100%;height:auto;display:block}
+  /* notes / callouts */
+  .note{border-left:2px solid var(--accent);background:var(--figbg);padding:10px 15px;border-radius:0;font-size:14px;margin:12px 0}
+  .mono-block{font-family:var(--mono);font-size:12.5px;background:var(--figbg);border:1px solid var(--hair);border-radius:0;padding:12px 15px;overflow-x:auto;line-height:1.6}
+  /* steps */
+  .steps{display:grid;gap:8px}
+  .step{display:grid;grid-template-columns:40px 1fr;gap:12px;background:var(--figbg);border:1px solid var(--hair);border-radius:0;padding:12px 15px}
+  .step::before{font-family:var(--mono);font-weight:600;font-size:18px;color:var(--accent);text-align:right}
+  .step b{display:block} .step span{color:var(--ink-2);font-size:13px}
+  footer{margin-top:48px;padding-top:14px;border-top:2.5px solid var(--rule);font-family:var(--sans);font-size:12px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:6px 26px}
+  @media(max-width:680px){.wrap{padding:0 22px 70px}.diagram,.grid2{grid-template-columns:1fr}}
+  .backlink{font-family:var(--sans);font-size:12.5px;margin:16px 0 0}
+  .backlink a{border:none}
+  .wrap>h2:first-of-type,.wrap>h1:first-child{margin-top:8px}
+  h2{font-size:24px;margin:30px 0 10px;padding-bottom:5px;border-bottom:1px solid var(--hair)}
+  h3{font-size:18px;margin:22px 0 6px}
+  h4{font-size:15px;font-family:var(--sans);font-weight:600;margin:16px 0 4px}
+  p{max-width:42em;margin:0 0 11px}
+  ul,ol{max-width:42em;margin:8px 0;padding-left:24px}
+  li{margin:3px 0}
+  pre.code{font-family:var(--mono);font-size:12.5px;background:var(--figbg);border:1px solid var(--hair);padding:12px 15px;overflow-x:auto;line-height:1.55;white-space:pre}
+  blockquote{border-left:2px solid var(--accent);background:var(--figbg);margin:12px 0;padding:9px 16px;color:var(--ink);font-style:italic;max-width:42em}
+  hr{border:none;border-top:1px solid var(--hair);margin:22px 0}
+  strong{font-weight:700}
+  table.data td{max-width:none}
+  /* compact: a wide evidence table that must still fit the 920px sheet in print/PDF,
+     where .tablewrap's horizontal scroll does not exist. Added 2026-09-03 (lane F2). */
+  table.data.compact{font-size:11.5px}
+  table.data.compact th{padding:5px 6px;font-size:9.5px;letter-spacing:.03em;white-space:normal}
+  table.data.compact td{padding:4px 6px}
+  table.data.compact td code{font-size:.94em;word-break:break-all}
+  table.data.compact .chip{font-size:10px}
+
+
+  table.data.compact td{overflow-wrap:anywhere}
+  table.data.compact th{overflow-wrap:break-word}
+  table.data.compact td a,table.data.compact td code{word-break:break-all}
+  figure.evidence{margin:1.2em 0;max-width:100%}
+  figure.evidence img{max-width:100%;height:auto;border:1px solid #ccc;display:block}
+  figure.evidence figcaption{font-size:.85em;color:#555;margin-top:.4em;line-height:1.35}
+</style>
+</head>
+<body>
+<div class="wrap"><h2>Microduck electronics and custom PCB, status 2026-09-24</h2>
+<p><code>foreman/win-3f6c</code> · repo <code>ce-designs/microduck</code> · folder <code>electronics/rev-c/</code></p>
+<p>This page merges four passes made today into one picture: the two-board design (<code>../TWO-BOARDS-REV-C.md</code>), the signal and pin budget (<code>../SIGNALS-PIN-BUDGET-REV-C.md</code>), the power tree and the parts and price work, and the order-readiness verdict (<code>../order-2026-09-24/</code>). Those files belong to other sessions and were read, not changed.</p>
+<p>Companion sheet: <strong><a href="DATASHEET.html">DATASHEET.md</a></strong> — ratings, every pinout, the bus timing, the BOM with LCSC codes. Diagrams: <strong><a href="block-diagram.svg">block diagram</a></strong> · <strong><a href="power-tree.svg">power tree</a></strong> · <strong><a href="neck-cable-pinout.svg">neck cable pinout</a></strong>.</p>
+<hr>
+<h3>1. The answer first</h3>
+<p><strong>Leif&#x27;s question was &quot;is this amount of pins enough?&quot;. It is, with room. Pins were never the problem. Current through the connectors is, and the fix costs one extra socket and one custom cable.</strong></p>
+<div class="tw"><table class="data"><thead><tr><th></th><th>verdict</th><th>the number</th></tr></thead><tbody><tr><td>One data wire driving 16 devices at 50 Hz</td><td><strong>WORKS</strong></td><td>301 bytes per 20 ms tick = 3.81 ms = 19.1 % duty. Ceiling 262 Hz. <strong>5.2x margin.</strong></td></tr><tr><td>The Radxa&#x27;s 40-pin header</td><td><strong>WORKS</strong></td><td>16 of 27 usable signal pins used. 11 free.</td></tr><tr><td>The trunk MCU&#x27;s 20-pin package</td><td><strong>WORKS</strong></td><td>12 of 20 used. 8 free.</td></tr><tr><td>Three <strong>power</strong> pins on the same 3-pin lead</td><td><strong>WILL NOT WORK</strong></td><td>the neck carries 6.28 A rated / 12.78 A stall through one 4 A contact = <strong>157 % / 320 %</strong></td></tr><tr><td>The fix</td><td><strong>WORKS</strong></td><td>6-pin neck cable (power doubled) + head board first in the chain = 3.14 A per contact, <strong>79 %</strong></td></tr></tbody></table></div>
+<p><strong>Nothing can be ordered today.</strong> <code>robot-hat-revc/</code> has not been drawn and the trunk board has not been drawn. §7 lists what has to happen first, in order.</p>
+<hr>
+<h3>2. What the electronics are</h3>
+<p>Fifteen Feetech HD-1910-C001 serial-bus servos, one Radxa Zero 3W running the walking policy, a camera, a ToF, a speaker, a microphone, an IMU and one NP-F550 camera battery. Two custom boards tie them together.</p>
+<p><figure class="evidence"><a href="block-diagram.png"><img src="block-diagram.png" alt="Block diagram" loading="lazy"></a><figcaption>Block diagram</figcaption></figure></p>
+<div class="tw"><table class="data compact"><thead><tr><th>#</th><th>subsystem</th><th>what it is</th><th>verdict</th><th>why</th></tr></thead><tbody><tr><td>1</td><td>Servo bus (data)</td><td>one half-duplex wire, Feetech SCS at 1 Mbps, 15 servos + the trunk MCU as ID 200</td><td><strong>WORKS</strong></td><td>301 B/tick of a 2000 B budget; three free settings make it true (§4)</td></tr><tr><td>2</td><td>Radxa 40-pin header</td><td>RK3568, UART2 + I2S3 + I2C3 + a handful of GPIO</td><td><strong>WORKS</strong></td><td>16 of 27 usable signal pins; the audio swap adds zero pins</td></tr><tr><td>3</td><td>Trunk MCU (STM32G031F6P6)</td><td>IMU reader, bus slave ID 200, the only real battery measurement</td><td><strong>WORKS</strong></td><td>12 of 20 pins; single-wire USART2 needs no buffer chip</td></tr><tr><td>4</td><td>IMU (LSM6DSV16X)</td><td>the sensor the policy was trained on, in the trunk where the policy expects it</td><td><strong>WORKS</strong></td><td>SPI1 + INT1, four pins, already drawn in <code>imu-to-dxl/board.py</code></td></tr><tr><td>5</td><td>Audio (MAX98357A + ICS-43434)</td><td>I2S amp and I2S MEMS mic, replacing the TLV320AIC3104 codec</td><td><strong>WORKS</strong></td><td>both share the four I2S3 pins; mainline Linux drivers; no MCLK, no I2C setup</td></tr><tr><td>6</td><td>ToF (VL53L8CX)</td><td>off-board breakout on a 6-way JST SH</td><td><strong>WORKS</strong></td><td>&lt; 40 mA, I2C3 + INT + LPn</td></tr><tr><td>7</td><td>Neck cable</td><td>the only cable through the neck: 2x VBAT, 2x GND, DATA, spare</td><td><strong>WORKS as redesigned</strong></td><td>3.14 A per contact = 79 %. The 3-pin version is 157 %.</td></tr><tr><td>8</td><td>Head feed connector (as drawn in rev C)</td><td>one TE 292133-3, 4 A per contact</td><td><strong>WILL NOT WORK</strong></td><td>6.28 A rated, 12.78 A stall through it</td></tr><tr><td>9</td><td>Head 5 V converter</td><td>Pololu D30V30F5 in rev B</td><td><strong>WILL NOT WORK, replacement not chosen</strong></td><td>its input range starts at 5.0 V and the bus sags to 4.26–3.68 V in a fall. Three candidates in §5.</td></tr><tr><td>10</td><td>Per-branch PTC fuses</td><td>one polyfuse per port</td><td><strong>WORKS only as harness protection</strong></td><td>a PTC cannot give selectivity here; a head-servo short trips the neck PTC and takes the Radxa down</td></tr><tr><td>11</td><td>Reverse polarity + main switch</td><td>nothing in rev B</td><td><strong>WILL NOT WORK as drawn</strong></td><td>one P-FET cannot be both; two AON6407 back-to-back can (§5)</td></tr><tr><td>12</td><td>Battery pack (NP-F550)</td><td>2S, 6.6–8.4 V, 18.7 Wh</td><td><strong>CANNOT DETERMINE</strong></td><td>no vendor publishes its max discharge or its protection trip. Everything in the fall table hangs on it.</td></tr><tr><td>13</td><td>HD-1910 lead and plug</td><td>AMP 2.0-3P per Feetech&#x27;s text, 5264 2.5 mm in its own schematic</td><td><strong>CANNOT DETERMINE</strong></td><td>no servo in hand; the 15 are pre-ordered from a factory that has not started</td></tr><tr><td>14</td><td>Battery spring contacts</td><td>custom stamped, on the trunk board</td><td><strong>CANNOT DETERMINE</strong></td><td>the 4.000 mm pitch in <code>banana-contact/</code> is derived from a printed window, never measured on a pack</td></tr><tr><td>15</td><td>Bus direction control</td><td>rev B ships Hi-Z at boot; no software drives TXEN</td><td><strong>FIXABLE, fix known</strong></td><td>Feetech&#x27;s own auto-direction circuit (spec p.7/7) + R6 = 33 R</td></tr></tbody></table></div>
+<h4>What blocks ordering the PCB</h4>
+<div class="tw"><table class="data"><thead><tr><th>#</th><th>blocker</th><th>who or what settles it</th><th>how long</th></tr></thead><tbody><tr><td>B1</td><td><strong><code>robot-hat-revc/</code> does not exist.</strong> Rev B is drawn and fails its own checks (layout meter 3 FAIL, power sim FAIL in 17 of 18).</td><td>fork <code>robot-hat-revb/board.py</code>, swap the audio block, drop the BMI088, 4 layers</td><td>a working session</td></tr><tr><td>B2</td><td><strong>The trunk board does not exist.</strong> <code>imu-to-dxl/board.py</code> is the starting point and is missing the battery contacts and the fused ports.</td><td>extend that file</td><td>a working session</td></tr><tr><td>B3</td><td><strong>The 5 V converter is not chosen</strong> (§5). It decides the head board&#x27;s floorplan.</td><td>one USB power meter inline with the Radxa while the policy runs</td><td>15 min</td></tr><tr><td>B4</td><td><strong>The pack&#x27;s internal resistance is unmeasured.</strong> Every voltage in the fall table hangs on it.</td><td>a 3-servo stall step with a DMM on the pack terminals; R = dV/dI</td><td>20 min</td></tr><tr><td>B5</td><td><strong>The Radxa header pitch is unverified.</strong> The V1.12 schematic names the symbol <code>2X20-F-2MM</code>; the board places a 2.54 mm socket. If it is really 2.0 mm the whole hat is scrap.</td><td>one caliper across pins 1 and 3 of the board Leif already has</td><td>1 min</td></tr><tr><td>B6</td><td><strong>The HD-1910 lead pitch is unmeasured.</strong> Six connectors on the order are drawn 2.0 mm.</td><td>one servo in hand, or a photo from Feetech with a scale</td><td>blocked until a servo exists</td></tr><tr><td>B7</td><td><strong>Joey has not answered.</strong> Twelve questions in <code>../order-2026-09-24/JOEY-INSPECTION.md</code>; nine are things our own tools flagged and we cannot settle alone.</td><td>Joey</td><td>his turnaround</td></tr></tbody></table></div>
+<p>B5 and B3 are the two that cost minutes and unblock the most. Do them first.</p>
+<hr>
+<h3>3. How it works — the signal path</h3>
+<p><strong>One wire, sixteen devices, twenty milliseconds.</strong></p>
+<p>The Radxa&#x27;s UART2 (<code>/dev/ttyS2</code>, header pins 8 and 10) runs at 1 Mbps, 8N1 — <strong>10.0 µs per byte</strong>, so 2000 bytes fit in a 20 ms tick. The line is half duplex: an SN74LVC1G126 drives it when TXEN is high, an SN74LVC1G125 listens when TXEN is low, and a 33 Ω series resistor (R6) tames the edge. That one wire runs down the neck, reaches the trunk board&#x27;s star point, and fans out to three branches. Every servo and the trunk MCU sits on it, each answering to its own ID.</p>
+<p>Per tick, the policy does exactly two transactions:</p>
+<div class="tw"><table class="data"><thead><tr><th>step</th><th>packet</th><th>bytes</th><th>time</th></tr></thead><tbody><tr><td>1</td><td>SYNC WRITE <code>0x83</code>, 15 goal positions in one frame</td><td>53</td><td>530 µs</td></tr><tr><td>2</td><td>SYNC READ <code>0x82</code> of all 16 devices, 8-byte block at address 56 (position, velocity, load, voltage, temperature) — 24 B out, 16 × 14 B back</td><td>248</td><td>2480 µs</td></tr><tr><td>3</td><td>16 × 50 µs bus turnaround between each reply</td><td>—</td><td>800 µs</td></tr><tr><td></td><td><strong>total</strong></td><td><strong>301 B</strong></td><td><strong>3.81 ms of 20 ms = 19.1 %</strong></td></tr></tbody></table></div>
+<p>Ceiling: <strong>262 Hz</strong>. Against a 50 Hz tick that is <strong>5.2x margin</strong>. Even the pessimistic variants stay clear: add the current register and it is 413 B and 203 Hz; drop SYNC READ entirely and do 16 individual reads and it is 4.85 ms and 206 Hz; assume double the turnaround and it is 217 Hz.</p>
+<p>Three settings make this true and all three are free:</p>
+<ol><li>Baud stays at the factory 1 Mbps (register 6 = 0).</li><li>Status return level (register 8) = 0, so sync writes draw no replies.</li><li>Read the 8-byte block at address 56, not Pollen&#x27;s 12 bytes at 124.</li></ol>
+<p>The only way to break 50 Hz on data is USB latency, and only on the bring-up path: the FE-URT-1&#x27;s FTDI chip defaults to a 16 ms latency timer, and 16 individual reads through it is 256 ms per tick = 3.9 Hz, fatal. The production path is the native UART through the head board&#x27;s buffers and has no USB stack in it. Keep the FE-URT-1 as a bench tool; it never goes in the robot.</p>
+<p><strong>The trap on this path</strong> (nobody had written it down before today): Radxa&#x27;s own hardware page says UART2_M0 on pins 8/10 is the U-Boot console at 1500000n8, and &quot;is not recommended for use as a normal UART … input on the serial port will interrupt the boot process and the device may fail to boot.&quot; Two real consequences: boot console output lands on the servo bus unless TXEN is held off (fix: a hard 10 kΩ pull-down on header pin 7, one resistor, so the driver is disabled at reset before any GPIO is configured), and servo traffic during U-Boot is console input (fix: Radxa&#x27;s own — set <code>prompt</code> and <code>timeout</code> to 0 in <code>/etc/default/u-boot</code>, run <code>u-boot-update</code>, mask <code>serial-getty@ttyS2</code>). Pollen ran the bus on <code>/dev/ttyS2</code> and shipped, so this works. It is the single most likely bring-up failure and it belongs in the build book.</p>
+<p><strong>What comes back.</strong> Each servo reports its position, velocity, load, input voltage and temperature in the same block the policy already reads, and its current on register 69 if we ask for it. The trunk MCU answers as ID 200 with the IMU and, new in rev C, with the real pack voltage from its own ADC. That last one matters more than it sounds: <code>robotd</code> today derives battery percent from <code>present_input_voltage</code> read through the servos (<code>model.rs:99-128</code>, mapping 6.6 V empty to 8.2 V full), and that register reads the sagged rail, not the pack. During a walk the same pack reads 6.37 V under a five-servo stall and 7.17 V a moment later, so the gauge reports &quot;empty&quot; every time the robot takes a hard step. A true pack sense on the trunk board fixes it.</p>
+<h3>3b. How it works — the power path</h3>
+<p><figure class="evidence"><a href="power-tree.png"><img src="power-tree.png" alt="Power tree" loading="lazy"></a><figcaption>Power tree</figcaption></figure></p>
+<p>Battery in the trunk, converter in the head, and the servo bus carries the power both ways. Rev C turned rev B&#x27;s flow around: rev B ran a battery cable up through the neck to the head and the servo bus back down, so both neck cables carried the current of all fifteen servos. Rev C has one cable through the neck.</p>
+<pre class="code">NP-F550 2S (6.6-8.4 V)
+  -&gt; spring contacts
+  -&gt; Q1 + Q2 AON6407 back-to-back (reverse block AND main switch), gates via SW1 + 100k + 100nF
+  -&gt; F1 10 A fuse (hard shorts only)
+  -&gt; D1 SMBJ8.5A TVS (spike clamp, not a regulator)
+  -&gt; star: 470 uF polymer + 2 x 22 uF
+      |- LP2985A-33 -&gt; +3V3 for the IMU, the MCU and the divider (cap the load at 40 mA)
+      |- R1/R2 100k/47k -&gt; PA0 ADC, the robot&#x27;s only real battery measurement
+      |- J1 neck (6 contacts, power doubled) -&gt; head board
+      |     -&gt; 5 V converter -&gt; Radxa header pins 2 and 4
+      |     -&gt; J3 head branch A: id30, id31, id32
+      |     -&gt; J4 head branch B: id33, id34
+      |- J2 left leg (5 contacts on the first lead) -&gt; id20..id24
+      |- J3 right leg (5 contacts on the first lead) -&gt; id10..id14</pre>
+<p>Five things in that tree are decisions, not copies of rev B, and each is in §5.</p>
+<hr>
+<h3>4. Leif&#x27;s question, answered plainly</h3>
+<blockquote>*&quot;how will this cable with this amount of pins from the hat control all of the 16 servos and get<br>the information from them in 50 hz — is it enough?&quot;<em> and </em>&quot;im not sure that this amount of pins<br>is enough&quot;*</blockquote>
+<p><strong>Data: yes, with 5.2x to spare.</strong> The HD-1910 is a serial-bus servo, not a PWM servo. It does not need a pin each. Sixteen devices share three wires — ground, power, one data line — and each one answers to its ID. The whole 50 Hz conversation is 301 bytes, which at 1 Mbps takes 3.81 ms of every 20 ms tick. The bus is idle 81 % of the time. You could run the robot at 262 Hz on the same wire before the bytes ran out.</p>
+<p><strong>Pins on the Radxa: yes, 11 spare.</strong> The 40-pin header has 8 grounds, two 5 V pins, two 3.3 V pins and one that is not connected on this board — 27 usable signal pins. Rev C uses 16 of them. The audio change everyone worried about costs nothing: the I2S amplifier and the I2S microphone share the same four I2S3 pins the codec used, and both take their channel assignment from a strap resistor instead of a GPIO. Two of the free pins (16 and 18) are held in reserve so the bus can be moved off the U-Boot console if that fight is not worth having.</p>
+<p><strong>Pins on the trunk MCU: yes, 8 spare.</strong> 12 of 20 used on the STM32G031F6P6.</p>
+<p><strong>Current: no, and this is the real answer to the worry.</strong> The pin the head feed runs through is rated 4 A (TE&#x27;s own product page for the 292133-3). The head needs five servos at rated torque (4.50 A) plus the Radxa referred to the bus (1.78 A) = <strong>6.28 A rated, 12.78 A at stall</strong>. Through one 3-pin lead that is <strong>157 % at rated load and 320 % at stall</strong>, on a connector that also has to survive 340° of neck yaw. Every leg&#x27;s first lead has the same problem at a smaller scale: 4.50 A through one 4 A contact.</p>
+<p><figure class="evidence"><a href="neck-cable-pinout.png"><img src="neck-cable-pinout.png" alt="Neck cable pinout" loading="lazy"></a><figcaption>Neck cable pinout</figcaption></figure></p>
+<p><strong>The fix is two changes and both are cheap:</strong></p>
+<ol><li><strong>Double the power contacts.</strong> Six-pin neck cable (2 × VBAT, 2 × GND, DATA, spare) and a five-pin first lead per leg. Two contacts per rail is 8 A: the neck runs at 79 % and the legs at 56 %. Only the <em>first</em> lead of each leg needs this — segment two carries 3.60 A and every segment after that is lower, so the stock 3-pin leads are fine from the second servo on. That is one custom lead per leg, not a second cable through the hip bay (which the mechanical census says has 0.00–0.50 mm of plug clearance at six seats already).</li><li><strong>Put the head board FIRST in the head chain.</strong> Rev C as drawn chains <code>trunk → id30 → id31 → id32 → id33 → id34 → head board</code>, which pushes the Radxa&#x27;s whole 1.78 A through five servo bodies and ten of their sockets. Reversed — <code>trunk → head board → {A: id30,31,32} + {B: id33,34}</code> — no servo&#x27;s internal link ever sees more than 2.70 A. Cost: one extra 3-pin socket on the head board. It also removes the worst unknown in the design, because no Feetech document states the through-current rating of a servo&#x27;s own daisy-chain link.</li></ol>
+<p><strong>A footnote on Hans&#x27;s answer.</strong> Hans told Leif on 2026-09-24: <em>&quot;PCA9685 is the i2c servo driver chip for the ducklings, 16 servos total on the i2c bus - 2 MCU pins.&quot;</em> He is right and it is the right chip for the Ducklings, whose servos are PWM. Microduck&#x27;s HD-1910 is already a bus servo, so it needs one data pin rather than two. Both routes land in the same place: <strong>you do not spend a pin per servo.</strong></p>
+<hr>
+<h3>5. The five decisions in the power tree</h3>
+<p>Each of these came out of today&#x27;s arithmetic and each replaces something rev B carried.</p>
+<p><strong>5.1 A plain 5 V buck will not work.</strong> Model the fall with the rev B SPICE deck&#x27;s own stalled servo (3.70 Ω): ten servos stalled pulls the rail to 5.59 V at a 0.12 Ω pack and 4.42 V at 0.25 Ω; fifteen stalled reaches 3.68 V. A TPS563201-class buck needs Vin ≥ 4.5 V plus dropout to hold 5 V out, so it loses regulation and the Radxa reboots mid-fall, with SD-card corruption as the second-order damage. Three candidates, all in stock at LCSC today, and the passes disagree:</p>
+<div class="tw"><table class="data compact"><thead><tr><th>candidate</th><th>LCSC</th><th>input range</th><th>out</th><th>stock</th><th>$ @10</th><th>covers the fall?</th><th>hand-solderable?</th></tr></thead><tbody><tr><td>TPS63070 buck-boost</td><td>C109322</td><td><strong>2.0 – 16 V</strong></td><td>2 A</td><td>26 284</td><td>0.858</td><td>yes, all the way to 3.68 V</td><td>VQFN-15-HR, stencil only</td></tr><tr><td>TPS62933 buck</td><td>C3200405</td><td>3.8 – 30 V</td><td>3 A</td><td>41 022</td><td>0.504</td><td>yes, to 3.8 V</td><td>SOT-583, 0.5 mm pitch, hardest part on the board</td></tr><tr><td>SY8205FCC buck</td><td>C111875</td><td>4.5 – 30 V</td><td>5 A</td><td>22 852</td><td>0.348</td><td><strong>no</strong> — quits below 4.5 V</td><td>SOIC-8-EP, easy</td></tr><tr><td>(rev B) Pololu D30V30F5</td><td>—</td><td>5.0 – 45 V</td><td>3.4 A</td><td>—</td><td><strong>29.95</strong></td><td>no</td><td>through-hole module, cannot be machine-placed</td></tr></tbody></table></div>
+<p><strong>Unresolved, and the deciding measurement is one meter reading.</strong> The TPS63070&#x27;s 2 A output is 5 V × 2 A = 10 W, and the Radxa&#x27;s assumed load is 12 W (2.4 A) — over the part. But that 12 W is the vendor&#x27;s &quot;5 V/2 A or higher&quot; adapter recommendation plus 2 W for camera and audio, not a measurement. <strong>Put a USB power meter inline with the Radxa while the policy runs.</strong> If it draws under about 1.8 A the TPS63070 is the answer and the whole fall range is covered. If it draws more, the TPS62933 at 3 A is the answer and the 3.68 V corner is accepted as a reboot case. Either way the $29.95 Pololu module goes — it is 82 % of the head board&#x27;s actives bill and cannot be machine-placed.</p>
+<p><strong>5.2 Capacitors cannot fix the sag, so stop sizing them as if they could.</strong> C = 2·P·t/(V1²−V2²): riding 12 W for 20 ms from 7.0 V down to 2.5 V needs 11 228 µF; for 200 ms, 112 mF. Conversely 2200 µF lasts <strong>3.92 ms</strong> and a fall-stall lasts 100 ms and up. The rev B sim found this independently — its minimum voltage is the same to four digits with 470 µF, 1000 µF and none at all. So bulk C is sized for hot-plug and ripple: 470 µF polymer + 2 × 22 µF X7R at the star.</p>
+<p><strong>5.3 Soft-start is mandatory, not optional.</strong> 470 µF on 100 nH of lead is Z = √(L/C) = 14.6 mΩ: an undamped hot-plug peak of 576 A ringing to 2 × 8.4 = 16.8 V, against a servo whose absolute maximum is 8.4 V. 100 nF on the P-FET gate with 100 kΩ ramps in 10 ms: 840 V/s, 0.39 A inrush, 16.6 mJ in the FET.</p>
+<p><strong>5.4 One P-FET cannot be both the reverse-polarity block and the main switch.</strong> In the blocking orientation its body diode keeps the load connected when the gate is off. Two AON6407 common-source back-to-back do both, and the gates are pulled low by a 59-cent slide switch carrying <strong>84 µA</strong> — so no 10 A mechanical switch is needed anywhere in the robot. At the realistic 4.3 A peak the pair burns 0.37 W (18–30 °C rise). At 10 A it burns 2.00 W, which is why a stall must not be held.</p>
+<p><strong>5.5 Per-branch PTCs do not do what the rev C text says they do.</strong> They are not selective. A short on a head servo lead trips the 6 A neck PTC and takes the Radxa down with it, and a 2920L600 also puts 20 mΩ in the neck path — 0.126 V and 0.79 W at the rated case. Size them as harness protection and say so on the schematic. The real branch protection is in firmware: the servo current register at address 69 is readable for all 16 devices inside the 50 Hz tick with 5x margin, and register 48 sets a torque limit. Keep one 10 A main fuse for hard shorts and one 3 A PTC on the head board&#x27;s converter feed, where the legitimate maximum is 2.02 A and a PTC cannot nuisance-trip.</p>
+<p><strong>One more thing worth telling Leif.</strong> Pollen&#x27;s &quot;~1 h&quot; runtime back-computes to 18.7 W = 2.53 A, which matches the servos alone and leaves no room for the computer. With the Radxa on the same pack it is <strong>35 minutes</strong>, not an hour. 18.7 Wh ÷ 31.8 W.</p>
+<hr>
+<h3>6. The two boards and the cable between them</h3>
+<h4>Head board rev C — 65 × 30 mm, 4 layers, sits on the Radxa header</h4>
+<p>Forked from <code>robot-hat-revb/</code>, which failed five layout rounds. Three of the four joins that stayed open longest were codec nets, so rev C deletes the codec: out go the TLV320AIC3104, its 1.8 V LDO and its 12 MHz oscillator, and out goes the BMI088 (the IMU belongs in the trunk, where the walking policy reads it). In come a MAX98357A I2S amplifier and an ICS-43434 I2S microphone, which share the four I2S3 pins and need no MCLK and no I2C setup. Both have mainline Linux drivers (<code>sound/soc/codecs/max98357a.c</code>, <code>ics43432.c</code>, checked in torvalds/linux master today).</p>
+<p>Kept from rev B: the bus buffers, the ToF socket, the 40-pin socket. Changed: 2 layers → 4 (rev B&#x27;s own conclusion — it turns two of its three failing meter rows green together), R6 0 Ω → 33 Ω, the Pololu module → an LCSC converter, and the head feed connector → 6-pin.</p>
+<p>Three parts carried over from rev B are wrong for rev C and were caught this morning:</p>
+<ul><li><strong>FB1</strong> (Murata BLM15AG601SN1D) is rated <strong>300 mA</strong>, not the &quot;1.3 A&quot; the rev B BOM labelled it. It was fine filtering the codec&#x27;s analog pins. Filtering a 3.2 W amplifier that peaks near 1.6 A it is 5x over. Delete it, or specify a 2 A bead.</li><li><strong>F1</strong> (Littelfuse 1812L260) — every variant in stock at LCSC is rated <strong>8 V maximum working voltage</strong> and a full NP-F550 2S pack is 8.4 V. It is over its voltage rating at the top of every charge, before any current question. 1812L400/12GR (C7542976, 4 A hold, 12 V, $0.106 @10) fixes both at once.</li><li><strong>R8/R9</strong> 12 Ω 0402 (C270650) shows <strong>1 in stock</strong>. Substitute C17445 in 0805, or pick another 0402 at draw time.</li></ul>
+<p>And one question that was carried open can be closed: the <strong>0.150 mm annular ring</strong> on 148 vias meets JLCPCB&#x27;s stated absolute minimum for multilayer (0.15 mm) exactly. Widen the via pad to 0.65 mm in the rev C draw and stop carrying the question — it costs nothing.</p>
+<h4>Trunk board — new, replaces <code>imu-to-dxl/</code> and <code>banana-contact/</code></h4>
+<p>Three custom boards become two. It holds the NP-F550 spring contacts, the whole power tree of §5, the LSM6DSV16X IMU at the site the policy expects (−21, 0, 105.3), an STM32G031F6P6 answering as bus ID 200 in the servos&#x27; own protocol, and four ports: neck, left leg, right leg, bench. <code>imu-to-dxl/board.py</code> already builds most of it. Rev C drops that file&#x27;s 74LVC1G125 because the G0&#x27;s USART does single-wire half duplex itself.</p>
+<p>It has to fit a trunk cavity of 37.5 cm³ whose largest free cube is 12 mm, so the board is long and thin rather than square. Outline not drawn.</p>
+<h4>The neck cable</h4>
+<p>200 mm, six conductors, TE 292133-6 at both ends, straight through 1-to-1. Two 22 AWG for VBAT, two 22 AWG for GND, one 26 AWG for DATA, one 26 AWG spare. See the pinout diagram above.</p>
+<p>Voltage drop is not what sizes it — heat is. At 6.28 A over a 400 mm loop even 26 AWG drops only 0.336 V, inside the 1.10 V budget, but it dissipates 2.11 W inside a 25 mm neck and runs at three times its chassis rating. What sizes this cable is the ampacity of each conductor and the per-contact rating of the housing.</p>
+<hr>
+<h3>7. Readiness to order</h3>
+<p><strong>Verdict: NOT READY.</strong> In order:</p>
+<div class="tw"><table class="data"><thead><tr><th>step</th><th>what</th><th>who</th></tr></thead><tbody><tr><td>1</td><td>Caliper across Radxa header pins 1 and 3 (B5)</td><td>Leif, 1 minute</td></tr><tr><td>2</td><td>USB power meter inline with the Radxa while the policy runs (B3)</td><td>Leif, 15 minutes</td></tr><tr><td>3</td><td>DMM on a freshly charged NP-F550; if it reads above 8.4 V a series Schottky goes in the tree</td><td>Leif, 60 seconds</td></tr><tr><td>4</td><td>3-servo stall step, log pack volts, R = dV/dI (B4)</td><td>Leif, 20 minutes — needs one servo</td></tr><tr><td>5</td><td>Joey answers <code>../order-2026-09-24/JOEY-INSPECTION.md</code></td><td>Joey</td></tr><tr><td>6</td><td>Draw <code>robot-hat-revc/</code> and the trunk board; meter + KiCad DRC + gerbers</td><td>next session</td></tr><tr><td>7</td><td>Upload gerbers to JLCPCB for the real bare-board and stencil price</td><td>after 6</td></tr></tbody></table></div>
+<h4>What Joey inspects</h4>
+<p>His list is already written, twelve items, nine of them things our own tools flagged and could not settle. The three that decide whether the board is scrap: the <strong>header pitch</strong>, the <strong>bus direction circuit</strong> (does Feetech&#x27;s auto-direction circuit hold at 1 Mbps on a 1.15 m branched bus with 15 taps, or do we need a real transceiver with a driven DE?), and <strong>R6 = 33 Ω</strong> (our sim says 63.3 mA of contention and −1.65 V undershoot at 0 Ω; 33 Ω turns all three rows green). Then power: the 5 V converter choice of §5.1, F1&#x27;s size, the ground return, reverse polarity, and the shared 5 V node. Then the fab questions. Add one more to his list that is new today: <strong>is the doubled 6-pin neck connector the right answer to §4, or does he want a different connector family?</strong></p>
+<h4>What Leif hand-assembles at TroubleMaker</h4>
+<p><code>../order-2026-09-24/HAND-ASSEMBLY.md</code> is the sequence. Short version: order a frameless 0.12 mm stencil with the boards, one reflow pass for the whole top side, then through-hole by hand, then the socket. The hard parts in rev C:</p>
+<div class="tw"><table class="data"><thead><tr><th>part</th><th>package</th><th>why it is hard</th><th>method</th></tr></thead><tbody><tr><td>MAX98357A</td><td>TQFN-16-EP 3×3, 0.5 mm, exposed pad</td><td>no leads to touch, and the pad under it has to wet</td><td>stencil, paste, hot plate</td></tr><tr><td>ICS-43434</td><td>LGA-6, bottom port</td><td>leadless, and the acoustic port must stay free of paste and flux — <strong>never wash or ultrasonic-clean it</strong></td><td>stencil with the port aperture removed, no cleaning</td></tr><tr><td>LSM6DSV16X</td><td>LGA-14 2.5×3, 0.5 mm</td><td>leadless</td><td>stencil + hot plate, loupe before reflow</td></tr><tr><td>TPS62933 (if chosen)</td><td>SOT-583, 0.5 mm pitch</td><td>smallest pitch on the board</td><td>stencil + hot plate only</td></tr><tr><td>~30 × 0402</td><td>0402</td><td>not hard to solder, hard to <em>place</em></td><td>stencil + curved ESD tweezers + microscope</td></tr><tr><td>J1 2×20 socket</td><td>through hole</td><td>it is the mechanical reference; the stack must land on 7.3 mm</td><td>two opposite corners, check square against a real Radxa, then the other 38</td></tr></tbody></table></div>
+<p>Everything else — SOT-23, TSSOP-20, 0805, 1206, 1812 — is iron work.</p>
+<h4>Cost, as far as it is known</h4>
+<div class="tw"><table class="data"><thead><tr><th></th><th>qty 1</th><th>qty 10</th></tr></thead><tbody><tr><td>Head board actives + passives (with an LCSC buck)</td><td>—</td><td><strong>$6.82</strong></td></tr><tr><td>Head board keeping the Pololu module</td><td>—</td><td>$36.42</td></tr><tr><td>Trunk board</td><td>—</td><td><strong>$6.86</strong></td></tr><tr><td><strong>Both boards, one robot</strong></td><td>—</td><td><strong>$13.68</strong></td></tr><tr><td>Power-tree parts alone (inside the above)</td><td>$7.06</td><td>—</td></tr><tr><td>Bare boards + stencil</td><td><strong>CANNOT DETERMINE</strong></td><td>—</td></tr></tbody></table></div>
+<p>Bare-board price could not be fetched. JLCPCB publishes no price API — four endpoint shapes returned 404 and the quote page is a JS app with no price route — and the only published rate is their 4-layer area rate of $70.6/m². At that rate five head boards is $0.69 of area and five trunk boards $0.40, so at prototype quantity the price is set entirely by the order minimum, the ENIG surcharge (~$0.61 for five) and shipping. The number appears after a gerber upload, and rev C&#x27;s gerbers do not exist.</p>
+<hr>
+<h3>8. Open items, and what settles each</h3>
+<div class="tw"><table class="data compact"><thead><tr><th>#</th><th>open item</th><th>verdict today</th><th>what settles it</th><th>how long</th></tr></thead><tbody><tr><td>1</td><td>NP-F550 internal resistance</td><td>CANNOT DETERMINE</td><td>3-servo stall step, DMM on the terminals, R = dV/dI</td><td>20 min</td></tr><tr><td>2</td><td>NP-F550 protection trip current</td><td>CANNOT DETERMINE</td><td>current-limited electronic load ramp on a real pack; destructive-ish on a cheap part</td><td>30 min</td></tr><tr><td>3</td><td>Pack terminal voltage at full charge vs the servo&#x27;s 8.4 V absolute max</td><td>CANNOT DETERMINE</td><td>DMM across a freshly charged pack</td><td>60 s</td></tr><tr><td>4</td><td>Radxa actual current draw — decides §5.1, the neck gauge and the runtime claim</td><td>CANNOT DETERMINE</td><td>USB power meter inline while the policy runs</td><td>15 min</td></tr><tr><td>5</td><td>Radxa 40-pin header pitch — if it is 2.0 mm the hat is scrap</td><td>CANNOT DETERMINE</td><td>caliper across pins 1 and 3</td><td>1 min</td></tr><tr><td>6</td><td>HD-1910 lead conductor gauge and plug pitch</td><td>CANNOT DETERMINE</td><td>one servo in hand (OpenELAB restock est. 2026-10-23), or a Feetech photo with a scale</td><td>blocked</td></tr><tr><td>7</td><td>Is Feetech&#x27;s &quot;AMP2.0-3P&quot; a genuine TE AMP CT? The 4 A figure is TE&#x27;s, for TE&#x27;s part; a clone housing may be 2 A</td><td>CANNOT DETERMINE</td><td>same servo, same question to Feetech</td><td>blocked</td></tr><tr><td>8</td><td>Through-current rating of a servo&#x27;s internal daisy-chain link</td><td>CANNOT DETERMINE</td><td>ask Feetech; §4&#x27;s head-board-first change makes it not matter above 2.70 A</td><td>—</td></tr><tr><td>9</td><td>TE 292133 crimp wire range — the cable table assumes 22 AWG fits</td><td>CANNOT DETERMINE</td><td>TE&#x27;s drawing, not yet fetched</td><td>10 min</td></tr><tr><td>10</td><td>Radxa&#x27;s own 3.3 V rail budget from header pin 17</td><td>CANNOT DETERMINE</td><td>nothing fetched states it; if it is small the head board needs its own LDO off 5 V</td><td>ask Joey</td></tr><tr><td>11</td><td>Stall duration — the fall analysis treats a stall as indefinite</td><td>not written</td><td>choose a firmware torque-limit timeout; if it cuts within ~50 ms the pack never nears its trip and half the risk disappears</td><td>design decision</td></tr><tr><td>12</td><td>NP-F550 spring contact pitch and part</td><td>CANNOT DETERMINE</td><td>caliper on a pack; no LCSC line exists for the contact</td><td>5 min</td></tr><tr><td>13</td><td>100 µF 25 V polymer cap (C1) has no order code — open since rev B (decision S18)</td><td>open</td><td>pick one at draw time</td><td>5 min</td></tr><tr><td>14</td><td>STM32G031F6P6 vs G030F6P6 — $1.61 cheaper, 8× the stock, same package</td><td>open</td><td>check ST&#x27;s G030 alternate-function table for half-duplex USART on PA2</td><td>15 min</td></tr><tr><td>15</td><td>ICS-43434 is bottom-ported and no mic hole exists in any measured head interface</td><td>real problem</td><td>a printed-part change in the same week as the parts order</td><td>CAD session</td></tr><tr><td>16</td><td><code>head_yaw</code> servo lead needs 169 mm; stock is 150 mm</td><td>real problem</td><td>one custom lead, or move the connector seat</td><td>CAD session</td></tr><tr><td>17</td><td>The neck has no cable feature at all — nothing retains or routes the 6-way cable</td><td>real problem</td><td>add it in CAD</td><td>CAD session</td></tr><tr><td>18</td><td>A Feetech SCS driver does not exist; <code>robotd</code> speaks Dynamixel 2.0</td><td>real problem</td><td>port it; bench-test with the FE-URT-1 before the robot exists</td><td>firmware session</td></tr><tr><td>19</td><td>LCSC&#x27;s own API is Akamai-403 (<code>wmsc.lcsc.com</code>), reconfirmed today. JLCPCB&#x27;s parts endpoint is open and returns LCSC code, stock, library type and the full price ladder</td><td>tooling gap</td><td>land the working script in <code>parts.find</code> (<code>bin/parts</code>) and record it in ce-changelog so the next pass does not rediscover it</td><td>30 min</td></tr></tbody></table></div>
+<h4>The three that matter most</h4>
+<ol><li><strong>The pack.</strong> Items 1, 2 and 3. Every voltage in the fall table, F1&#x27;s size, the converter choice and the neck gauge hang on a battery nobody has metered. Three measurements, under 30 minutes total, on a pack Leif already has.</li><li><strong>The Radxa&#x27;s current.</strong> Item 4. It decides the converter, and the converter decides the head board&#x27;s floorplan. One meter, 15 minutes.</li><li><strong>A servo in hand.</strong> Items 6, 7 and 8 close together, and one question sent with the servo order closes all three: <em>what is the conductor gauge of the supplied lead, what is the per-circuit current rating of the AMP2.0-3P housing you fit, and what current may pass through the servo&#x27;s internal link between its two sockets?</em></li></ol>
+<hr>
+<h3>9. Files</h3>
+<div class="tw"><table class="data"><thead><tr><th>file</th><th>what</th></tr></thead><tbody><tr><td><a href="STATUS.html">STATUS.md</a></td><td>this page</td></tr><tr><td><a href="DATASHEET.html">DATASHEET.md</a></td><td>ratings, pinouts, bus timing, power budget, BOM</td></tr><tr><td><a href="block-diagram.svg">block-diagram.svg</a></td><td>the whole system</td></tr><tr><td><a href="power-tree.svg">power-tree.svg</a></td><td>every power stage with its current and rating</td></tr><tr><td><a href="neck-cable-pinout.svg">neck-cable-pinout.svg</a></td><td>every conductor in the neck cable</td></tr><tr><td><a href="diagrams.py">diagrams.py</a></td><td>regenerates all three, stdlib only</td></tr></tbody></table></div>
+<p>Read-only sources this page merges, all in <code>../</code>: <code>TWO-BOARDS-REV-C.md</code>, <code>SIGNALS-PIN-BUDGET-REV-C.md</code>, <code>CONTROLLER-PARTS-REV-C.md</code>, <code>robot-hat-revb/</code>, <code>imu-to-dxl/</code>, <code>banana-contact/</code>, <code>order-2026-09-24/</code>, and <code>../../docs/ELECTRONICS-AND-SOFTWARE.md</code>. Part facts come from <code>ce-parts/feetech-hd-1910-c001</code>, <code>ce-parts/radxa-zero-3w</code>, <code>ce-parts/np-f550</code> and <code>ce-parts/lsm6dsv16x</code>. Prices and stock were fetched from LCSC through the JLCPCB parts API on 2026-09-24.</p>
+</div>
+</body>
+</html>

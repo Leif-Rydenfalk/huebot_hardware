@@ -1,0 +1,444 @@
+{
+  "verdict": "CANNOT DETERMINE",
+  "endpoint_coverage": "PASS",
+  "servo_terminals": [
+    {
+      "owner": "ft_left_hip_yaw",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_hip_yaw",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_hip_yaw",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_hip_roll",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_hip_roll",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_hip_roll",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_hip_pitch",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_hip_pitch",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_hip_pitch",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_knee",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_knee",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_knee",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_ankle",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_ankle",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_left_ankle",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_neck_pitch",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_neck_pitch",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_neck_pitch",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_head_pitch",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_head_pitch",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_head_pitch",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_head_yaw",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_head_yaw",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_head_yaw",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_head_roll",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_head_roll",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_head_roll",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_mouth",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_mouth",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_mouth",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_hip_yaw",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_hip_yaw",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_hip_yaw",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_hip_roll",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_hip_roll",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_hip_roll",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_hip_pitch",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_hip_pitch",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_hip_pitch",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_knee",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_knee",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_knee",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_ankle",
+      "pin": "GND",
+      "net": "GND",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_ankle",
+      "pin": "VDD",
+      "net": "SERVO_V",
+      "verdict": "PASS"
+    },
+    {
+      "owner": "ft_right_ankle",
+      "pin": "DATA",
+      "net": "dxl/DATA",
+      "verdict": "PASS"
+    }
+  ],
+  "generic_check": {
+    "verdict": "CANNOT DETERMINE",
+    "pass": 62,
+    "fail": 0,
+    "unknown": 19
+  },
+  "assignments": [
+    {
+      "joint": "left_hip_yaw",
+      "body": "trunk_base",
+      "proposed_id": 20
+    },
+    {
+      "joint": "left_hip_roll",
+      "body": "yaw2roll",
+      "proposed_id": 21
+    },
+    {
+      "joint": "left_hip_pitch",
+      "body": "upper_leg_left",
+      "proposed_id": 22
+    },
+    {
+      "joint": "left_knee",
+      "body": "upper_leg_left",
+      "proposed_id": 23
+    },
+    {
+      "joint": "left_ankle",
+      "body": "leg",
+      "proposed_id": 24
+    },
+    {
+      "joint": "neck_pitch",
+      "body": "neck",
+      "proposed_id": 30
+    },
+    {
+      "joint": "head_pitch",
+      "body": "neck",
+      "proposed_id": 31
+    },
+    {
+      "joint": "head_yaw",
+      "body": "yaw_roll_motion",
+      "proposed_id": 32
+    },
+    {
+      "joint": "head_roll",
+      "body": "jaw_soft",
+      "proposed_id": 33
+    },
+    {
+      "joint": "mouth",
+      "body": "jaw_soft",
+      "proposed_id": 34
+    },
+    {
+      "joint": "right_hip_yaw",
+      "body": "trunk_base",
+      "proposed_id": 10
+    },
+    {
+      "joint": "right_hip_roll",
+      "body": "bearing_roll",
+      "proposed_id": 11
+    },
+    {
+      "joint": "right_hip_pitch",
+      "body": "upper_leg_right",
+      "proposed_id": 12
+    },
+    {
+      "joint": "right_knee",
+      "body": "upper_leg_right",
+      "proposed_id": 13
+    },
+    {
+      "joint": "right_ankle",
+      "body": "leg_2",
+      "proposed_id": 14
+    }
+  ],
+  "supply_band_check": {
+    "proposed_V": [
+      6.6,
+      8.4
+    ],
+    "verdict": "PASS",
+    "scope": "Nominal voltage only; no transient or under-load measurements"
+  },
+  "current_cases": [
+    {
+      "group": "one proposed five-servo branch",
+      "count": 5,
+      "voltage_V": 4.8,
+      "idle_A": 0.1,
+      "no_load_upper_A": 0.8,
+      "rated_load_A": 2.5,
+      "stall_nominal_A": 6.0,
+      "stall_plus_tolerance_A": 6.6
+    },
+    {
+      "group": "all servos",
+      "count": 15,
+      "voltage_V": 4.8,
+      "idle_A": 0.3,
+      "no_load_upper_A": 2.4,
+      "rated_load_A": 7.5,
+      "stall_nominal_A": 18.0,
+      "stall_plus_tolerance_A": 19.8
+    },
+    {
+      "group": "one proposed five-servo branch",
+      "count": 5,
+      "voltage_V": 6.0,
+      "idle_A": 0.1,
+      "no_load_upper_A": 0.9,
+      "rated_load_A": 3.45,
+      "stall_nominal_A": 8.0,
+      "stall_plus_tolerance_A": 8.8
+    },
+    {
+      "group": "all servos",
+      "count": 15,
+      "voltage_V": 6.0,
+      "idle_A": 0.3,
+      "no_load_upper_A": 2.7,
+      "rated_load_A": 10.35,
+      "stall_nominal_A": 24.0,
+      "stall_plus_tolerance_A": 26.4
+    },
+    {
+      "group": "one proposed five-servo branch",
+      "count": 5,
+      "voltage_V": 7.4,
+      "idle_A": 0.1,
+      "no_load_upper_A": 1.05,
+      "rated_load_A": 4.5,
+      "stall_nominal_A": 10.0,
+      "stall_plus_tolerance_A": 11.0
+    },
+    {
+      "group": "all servos",
+      "count": 15,
+      "voltage_V": 7.4,
+      "idle_A": 0.3,
+      "no_load_upper_A": 3.15,
+      "rated_load_A": 13.5,
+      "stall_nominal_A": 30.0,
+      "stall_plus_tolerance_A": 33.0
+    }
+  ],
+  "unknowns": [
+    "Electrical thresholds for DATA are not quantified by this sheet. TTL is not a numeric input/output-level guarantee.",
+    "Rated, no-load and stall currents are distinct operating cases, not typical gait current. No current figure at 8.4 V is supplied.",
+    "Installed IDs, connector orientation/mating, harness gauge/ampacity, battery discharge rating and protection have not been verified.",
+    "Product sheet does not establish protocol/register compatibility with Dynamixel firmware.",
+    "No generic current_from reference is fabricated; current cases require an explicit voltage-conditioned budget.",
+    "Trunk IMU and camera remain outside the rev B netlist scope.",
+    "Harness fusing, battery discharge capacity and branch power injection remain unverified."
+  ],
+  "source_sha256": {
+    "ce-parts/feetech-hd-1910-c001/electrical.part.json": "5ca56498572a6a9b335687599721ae7c9e492079b4534d8260d467152431dc94",
+    "research/hd1910-servo-2026-09-17/HD-1910-C001-spec-A0-20260907.pdf": "c2b622f3ff588853b46fb1676edae2dd9c7cf4c0b54b54df210a43a95f87cd8a",
+    "electronics/netlist.py": "bc3cc1e74da4717f3879fa38bcb32c0805db9295ef8c2ef55bf298a29b716139",
+    "electronics/validate_feetech.py": "b872439290fc78272b04098a22d895f5ff19af9993006b14757585417a5f6079"
+  }
+}
