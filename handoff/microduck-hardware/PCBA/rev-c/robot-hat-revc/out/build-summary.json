@@ -1,0 +1,140 @@
+{
+ "drc": {
+  "$schema": "https://schemas.kicad.org/drc.v1.json",
+  "coordinate_units": "mm",
+  "date": "2026-09-25T06:59:16",
+  "ignored_checks": [
+   {
+    "description": "Footprint has no courtyard defined",
+    "key": "missing_courtyard"
+   },
+   {
+    "description": "Track endpoint not centered on via",
+    "key": "track_not_centered_on_via"
+   },
+   {
+    "description": "Tuning profile track geometries",
+    "key": "tuning_profile_track_geometries"
+   },
+   {
+    "description": "Footprint doesn't match symbol's footprint filters",
+    "key": "footprint_filters_mismatch"
+   },
+   {
+    "description": "Footprint component type doesn't match footprint pads",
+    "key": "footprint_type_mismatch"
+   }
+  ],
+  "included_severities": [
+   "error",
+   "warning",
+   "exclusion"
+  ],
+  "kicad_version": "10.0.6",
+  "schematic_parity": [],
+  "source": "microduck_head_board_revc.kicad_pcb",
+  "unconnected_items": [],
+  "violations": []
+ },
+ "drc_error": null,
+ "gnd_islands_fixed": [
+  [],
+  []
+ ],
+ "gnd_islands_left": [
+  [],
+  []
+ ],
+ "gnd_pads_bonded": 31,
+ "gnd_pads_refused": [],
+ "gnd_stitch_vias": 48,
+ "h": 30.0,
+ "hand_laid_power_segments": 56,
+ "j1_rotation": 90,
+ "layers": 4,
+ "name": "microduck_head_board_revc",
+ "nets": 32,
+ "open_joins": [
+  [
+   "i2s3/BCLK",
+   "J1.12+1",
+   "U4.16"
+  ]
+ ],
+ "parts": 54,
+ "pruned": [
+  [
+   "i2s3/BCLK",
+   [
+    34.4425,
+    21.9375
+   ],
+   [
+    34.4425,
+    22.7
+   ],
+   "F.Cu"
+  ]
+ ],
+ "routed_rows": 5,
+ "seconds": 48.7,
+ "silk_refs_hidden": [
+  "C11",
+  "C13",
+  "C14",
+  "C15",
+  "C7",
+  "JP1",
+  "R1",
+  "R2",
+  "R20",
+  "R22",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "TP2",
+  "TP3",
+  "U3"
+ ],
+ "silk_refs_placed": [
+  "C1",
+  "C10",
+  "C12",
+  "C16",
+  "C2",
+  "C20",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "D1",
+  "F1",
+  "H1",
+  "H2",
+  "H3",
+  "H4",
+  "J1",
+  "J2",
+  "J3",
+  "J4",
+  "J5",
+  "J6",
+  "J7",
+  "JP2",
+  "L1",
+  "Q1",
+  "Q3",
+  "R23",
+  "R27",
+  "R28",
+  "TP1",
+  "U1",
+  "U2",
+  "U4",
+  "U5",
+  "Q2"
+ ],
+ "w": 65.0
+}

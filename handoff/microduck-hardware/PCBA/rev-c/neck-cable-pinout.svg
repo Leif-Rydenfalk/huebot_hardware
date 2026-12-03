@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="880" viewBox="0 0 1500 880">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3a3a3a"/></marker><marker id="dot" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="5" markerHeight="5"><circle cx="3" cy="3" r="3" fill="#3a3a3a"/></marker></defs>
+<rect width="1500" height="880" fill="#fbfaf7"/>
+<text x="40.0" y="46.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="25" fill="#1b1b1b" text-anchor="start" font-weight="bold">Neck cable pinout - rev C</text>
+<text x="40.0" y="72.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" fill="#5c5c5c" text-anchor="start" font-weight="normal">The only cable through the neck. 200 mm, survives 340 deg of head yaw, TE 292133-6 at both ends.  2026-09-24</text>
+<line x1="40.0" y1="88.0" x2="1460.0" y2="88.0" stroke="#cfcabd" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="128.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1b1b1b" text-anchor="start" font-weight="bold">Connector face, looking into the housing (TE AMP CT 292133-6, 2.00 mm pitch)</text>
+<rect x="60.0" y="148.0" width="292.0" height="62.0" rx="5" fill="#f2f0ea" stroke="#3a3a3a" stroke-width="1.4"/>
+<rect x="68.0" y="156.0" width="38.0" height="46.0" rx="4" fill="#fdf3e3" stroke="#c34b3a" stroke-width="2"/>
+<text x="87.0" y="176.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="bold">1</text>
+<text x="87.0" y="192.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5c5c5c" text-anchor="middle" font-weight="normal">VBAT</text>
+<rect x="114.0" y="156.0" width="38.0" height="46.0" rx="4" fill="#fdf3e3" stroke="#c34b3a" stroke-width="2"/>
+<text x="133.0" y="176.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="bold">2</text>
+<text x="133.0" y="192.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5c5c5c" text-anchor="middle" font-weight="normal">VBAT</text>
+<rect x="160.0" y="156.0" width="38.0" height="46.0" rx="4" fill="#f2f0ea" stroke="#2b2b2b" stroke-width="2"/>
+<text x="179.0" y="176.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="bold">3</text>
+<text x="179.0" y="192.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5c5c5c" text-anchor="middle" font-weight="normal">GND</text>
+<rect x="206.0" y="156.0" width="38.0" height="46.0" rx="4" fill="#f2f0ea" stroke="#2b2b2b" stroke-width="2"/>
+<text x="225.0" y="176.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="bold">4</text>
+<text x="225.0" y="192.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5c5c5c" text-anchor="middle" font-weight="normal">GND</text>
+<rect x="252.0" y="156.0" width="38.0" height="46.0" rx="4" fill="#e9f1fb" stroke="#3b6ea5" stroke-width="2"/>
+<text x="271.0" y="176.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="bold">5</text>
+<text x="271.0" y="192.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5c5c5c" text-anchor="middle" font-weight="normal">DATA</text>
+<rect x="298.0" y="156.0" width="38.0" height="46.0" rx="4" fill="#ffffff" stroke="#7a7a7a" stroke-width="2"/>
+<text x="317.0" y="176.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="bold">6</text>
+<text x="317.0" y="192.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5c5c5c" text-anchor="middle" font-weight="normal">spare</text>
+<text x="60.0" y="230.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5c5c5c" text-anchor="start" font-weight="normal">Pin 1 is the keyed corner. Both ends are wired straight through, 1 to 1.</text>
+<text x="60.0" y="274.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#1b1b1b" text-anchor="start" font-weight="bold">Every conductor</text>
+<text x="70.0" y="294.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#5c5c5c" text-anchor="start" font-weight="bold">#</text>
+<text x="130.0" y="294.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#5c5c5c" text-anchor="start" font-weight="bold">signal</text>
+<text x="250.0" y="294.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#5c5c5c" text-anchor="start" font-weight="bold">gauge</text>
+<text x="350.0" y="294.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#5c5c5c" text-anchor="start" font-weight="bold">carries</text>
+<text x="650.0" y="294.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#5c5c5c" text-anchor="start" font-weight="bold">worst case in this cable</text>
+<text x="950.0" y="294.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#5c5c5c" text-anchor="start" font-weight="bold">rating</text>
+<text x="1180.0" y="294.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#5c5c5c" text-anchor="start" font-weight="bold">verdict</text>
+<rect x="60.0" y="304.0" width="1330.0" height="40.0" rx="4" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<text x="70.0" y="330.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">1</text>
+<text x="130.0" y="330.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">VBAT</text>
+<text x="250.0" y="330.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">22 AWG</text>
+<text x="350.0" y="330.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">half the head feed</text>
+<text x="650.0" y="330.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">3.14 A rated / 6.39 A stall</text>
+<text x="950.0" y="330.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">7 A chassis, 4 A contact</text>
+<text x="1180.0" y="330.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#15713a" text-anchor="start" font-weight="bold">WORKS 79 %</text>
+<rect x="60.0" y="350.0" width="1330.0" height="40.0" rx="4" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<text x="70.0" y="376.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">2</text>
+<text x="130.0" y="376.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">VBAT</text>
+<text x="250.0" y="376.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">22 AWG</text>
+<text x="350.0" y="376.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">half the head feed</text>
+<text x="650.0" y="376.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">3.14 A rated / 6.39 A stall</text>
+<text x="950.0" y="376.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">7 A chassis, 4 A contact</text>
+<text x="1180.0" y="376.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#15713a" text-anchor="start" font-weight="bold">WORKS 79 %</text>
+<rect x="60.0" y="396.0" width="1330.0" height="40.0" rx="4" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<text x="70.0" y="422.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">3</text>
+<text x="130.0" y="422.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">GND</text>
+<text x="250.0" y="422.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">22 AWG</text>
+<text x="350.0" y="422.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">half the return</text>
+<text x="650.0" y="422.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">3.14 A rated / 6.39 A stall</text>
+<text x="950.0" y="422.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">7 A chassis, 4 A contact</text>
+<text x="1180.0" y="422.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#15713a" text-anchor="start" font-weight="bold">WORKS 79 %</text>
+<rect x="60.0" y="442.0" width="1330.0" height="40.0" rx="4" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<text x="70.0" y="468.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">4</text>
+<text x="130.0" y="468.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">GND</text>
+<text x="250.0" y="468.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">22 AWG</text>
+<text x="350.0" y="468.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">half the return</text>
+<text x="650.0" y="468.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">3.14 A rated / 6.39 A stall</text>
+<text x="950.0" y="468.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">7 A chassis, 4 A contact</text>
+<text x="1180.0" y="468.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#15713a" text-anchor="start" font-weight="bold">WORKS 79 %</text>
+<rect x="60.0" y="488.0" width="1330.0" height="40.0" rx="4" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<text x="70.0" y="514.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">5</text>
+<text x="130.0" y="514.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">DATA</text>
+<text x="250.0" y="514.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">26 AWG</text>
+<text x="350.0" y="514.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">half duplex, 1 Mbps, 16 devices</text>
+<text x="650.0" y="514.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">&lt; 40 mA, 33 R series at the driver</text>
+<text x="950.0" y="514.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">2.2 A chassis</text>
+<text x="1180.0" y="514.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#15713a" text-anchor="start" font-weight="bold">WORKS</text>
+<rect x="60.0" y="534.0" width="1330.0" height="40.0" rx="4" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<text x="70.0" y="560.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">6</text>
+<text x="130.0" y="560.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">spare</text>
+<text x="250.0" y="560.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">26 AWG</text>
+<text x="350.0" y="560.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">unassigned - second data pair or fault line</text>
+<text x="650.0" y="560.0" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">0 A</text>
+<text x="950.0" y="560.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1b1b1b" text-anchor="start" font-weight="normal">2.2 A chassis</text>
+<text x="1180.0" y="560.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#5c5c5c" text-anchor="start" font-weight="bold">held back on purpose</text>
+<rect x="60.0" y="610.0" width="1380.0" height="176.0" rx="6" fill="#fdf3e3" stroke="#3a3a3a" stroke-width="1.4"/>
+<text x="78.0" y="640.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#1b1b1b" text-anchor="start" font-weight="bold">Why the stock 3-pin servo lead is not enough here, and this 6-pin one is</text>
+<text x="78.0" y="672.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1b1b1b" text-anchor="start" font-weight="normal">- The head takes 5 head servos at rated torque (4.50 A) plus the Radxa referred to the bus (1.78 A) = 6.28 A rated, 12.78 A at stall.</text>
+<text x="78.0" y="698.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#b3261e" text-anchor="start" font-weight="normal">- One TE 292133 contact is rated 4 A (TE's own product page). Through a single 3-pin lead that is 157 % at rated load and 320 % at stall.</text>
+<text x="78.0" y="724.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#15713a" text-anchor="start" font-weight="normal">- Doubling the power contacts gives 8 A per rail: 79 % loaded. Putting the head board FIRST in the head chain keeps the Radxa's 1.78 A out of every servo body.</text>
+<text x="78.0" y="750.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1b1b1b" text-anchor="start" font-weight="normal">- Cost of the fix: one extra 3-pin socket on the head board and one custom 6-way lead. No second cable through the neck, which the mechanical census has no room for.</text>
+<text x="60.0" y="826.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5c5c5c" text-anchor="start" font-weight="normal">Drop and heat: at 6.28 A over a 400 mm loop, 22 AWG drops 0.067 V and dissipates 0.42 W. 26 AWG would drop only 0.336 V but dissipate 2.11 W inside a 25 mm neck and run at 3x its</text>
+<text x="60.0" y="844.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5c5c5c" text-anchor="start" font-weight="normal">chassis rating - so what sizes this cable is ampacity and the per-contact rating, not voltage drop.  Sources: electronics/SIGNALS-PIN-BUDGET-REV-C.md S6-S8, te.com 292133-3, powerstream wire table.</text>
+</svg>
