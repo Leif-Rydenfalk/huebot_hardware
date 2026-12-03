@@ -1,0 +1,24 @@
+{
+  "baseline_commit": "bbd03a53a646208be875d9aef72c0ada1b6e5c84",
+  "changed_nets": {
+    "SERVO_PULLUP": {
+      "added": [
+        "D40.1",
+        "R15.2",
+        "R21.2"
+      ],
+      "removed": []
+    },
+    "+3V3": {
+      "added": [
+        "D40.2"
+      ],
+      "removed": [
+        "R15.2",
+        "R21.2"
+      ]
+    }
+  },
+  "all_other_nets_unchanged": true,
+  "author": "foreman/huey-live-01a111f7"
+}

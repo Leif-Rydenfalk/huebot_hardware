@@ -1,0 +1,112 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-07T15:32:50",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3346e7e8-2640-58aa-9fdb-f9e8fc544496",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the footprint library 'unoq_hat'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [Conn_02x30_Odd_Even]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 1.6256
+                            },
+                            "uuid": "b9d631d4-15d1-5632-8330-37e808a9bf97"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'unoq_hat'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Conn_02x30_Odd_Even]",
+                            "pos": {
+                                "x": 0.3429,
+                                "y": 0.635
+                            },
+                            "uuid": "1cc9918d-9d50-5670-a5d3-d78d09289ec3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'unoq_hat'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [Conn_01x22_Shielded]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 0.5334
+                            },
+                            "uuid": "ea2436cf-e6df-5a39-b694-5ab12fb8b617"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'MMBT3906' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q1 [MMBT3906]",
+                            "pos": {
+                                "x": 4.4196,
+                                "y": 1.1938
+                            },
+                            "uuid": "7a9233f1-2c8b-5240-9121-baed76f2f83a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'unoq_hat'",
+                    "items": [
+                        {
+                            "description": "Symbol L1 [L]",
+                            "pos": {
+                                "x": 6.6421,
+                                "y": 0.3048
+                            },
+                            "uuid": "a3e723b8-ca75-5b8a-846d-d97ffa054099"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                }
+            ]
+        }
+    ],
+    "source": "unoq_hat.kicad_sch"
+}

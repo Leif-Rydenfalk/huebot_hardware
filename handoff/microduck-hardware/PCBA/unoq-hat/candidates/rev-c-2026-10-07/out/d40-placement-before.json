@@ -1,0 +1,153 @@
+{
+  "scope": "D40 projection onto retained RevB PCB; courtyard and pad/copper bounding boxes only",
+  "verdict": "CANNOT DETERMINE",
+  "source_pcb": "../../out/unoq_hat.kicad_pcb",
+  "source_sha256": "648953787ef333f9219a723afef5b39f35ad53889641f83794f6ea81378fe870",
+  "candidate_source_sha256": "347ed257ad3b7b66782b62ac312ed42413b51aa9e389a1a744c6476795e41679",
+  "position_design_mm": [
+    46.5,
+    21.0
+  ],
+  "courtyard_kicad_mm": [
+    44.2775,
+    31.145,
+    48.7675,
+    33.535
+  ],
+  "courtyard_overlap_candidates": [
+    {
+      "ref": "U2",
+      "bounds_mm": [
+        36.305,
+        33.2575,
+        44.695,
+        41.0475
+      ]
+    },
+    {
+      "ref": "R26",
+      "bounds_mm": [
+        44.025,
+        31.825,
+        45.975,
+        32.855
+      ]
+    }
+  ],
+  "missing_bottom_courtyards": [],
+  "pads": [
+    {
+      "pin": "1",
+      "bounds_mm": [
+        44.5725,
+        31.79,
+        45.6725,
+        32.89
+      ],
+      "copper_candidates_within_0_2mm_box": [
+        {
+          "net": "+3V3",
+          "type": "PCB_VIA",
+          "bounds_mm": [
+            45.075,
+            32.115,
+            45.525001,
+            32.565001
+          ]
+        },
+        {
+          "net": "+3V3",
+          "type": "PCB_TRACK",
+          "bounds_mm": [
+            45.15,
+            32.19,
+            45.660001,
+            32.490001
+          ]
+        },
+        {
+          "net": "DATA_BUF",
+          "type": "PCB_TRACK",
+          "bounds_mm": [
+            45.85,
+            32.99,
+            46.950001,
+            34.090001
+          ]
+        },
+        {
+          "net": "FOOT_L",
+          "type": "PCB_TRACK",
+          "bounds_mm": [
+            45.725,
+            33.065,
+            46.175001,
+            33.515001
+          ]
+        },
+        {
+          "net": "FOOT_R",
+          "type": "PCB_VIA",
+          "bounds_mm": [
+            44.275,
+            32.715,
+            44.725001,
+            33.165001
+          ]
+        },
+        {
+          "net": "FOOT_R",
+          "type": "PCB_TRACK",
+          "bounds_mm": [
+            44.425,
+            32.565,
+            44.575001,
+            33.015001
+          ]
+        },
+        {
+          "net": "FOOT_R",
+          "type": "PCB_TRACK",
+          "bounds_mm": [
+            44.415,
+            32.265,
+            44.575001,
+            32.715001
+          ]
+        }
+      ]
+    },
+    {
+      "pin": "2",
+      "bounds_mm": [
+        47.3725,
+        31.79,
+        48.4725,
+        32.89
+      ],
+      "copper_candidates_within_0_2mm_box": [
+        {
+          "net": "GND",
+          "type": "PCB_VIA",
+          "bounds_mm": [
+            47.775,
+            32.115,
+            48.225001,
+            32.565001
+          ]
+        }
+      ]
+    }
+  ],
+  "nearest_clear_screening_positions": [
+    {
+      "position_design_mm": [
+        50.5,
+        21.0
+      ],
+      "displacement_mm": 4.0
+    }
+  ],
+  "limits": "No board saved or routed. Copper hits are conservative candidates, not measured clearance violations. Zones need refill and final candidate requires complete DRC and enclosure clearance.",
+  "author": "foreman/huey-live-01a111f7"
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Eight MCU header nets against official pin table, candidate source and installed core digital-index table; no build or electrical measurement",
+  "checks": [
+    {
+      "signal": "SERVO_TX",
+      "official_pin_candidate_net_core_index_agree": true
+    },
+    {
+      "signal": "SERVO_RX",
+      "official_pin_candidate_net_core_index_agree": true
+    },
+    {
+      "signal": "IMU_INT1",
+      "official_pin_candidate_net_core_index_agree": true
+    },
+    {
+      "signal": "EXP_INT",
+      "official_pin_candidate_net_core_index_agree": true
+    },
+    {
+      "signal": "INA_ALERT",
+      "official_pin_candidate_net_core_index_agree": true
+    },
+    {
+      "signal": "TOF_INT",
+      "official_pin_candidate_net_core_index_agree": true
+    },
+    {
+      "signal": "TXEN_GPIO",
+      "official_pin_candidate_net_core_index_agree": true
+    },
+    {
+      "signal": "AMP_SD",
+      "official_pin_candidate_net_core_index_agree": true
+    }
+  ],
+  "installed_usart3_route": "PB10/PB11; incompatible with candidate PD8/PD9",
+  "firmware_compatibility": "FAIL pending dedicated target and loader",
+  "author": "foreman/win-8321"
+}

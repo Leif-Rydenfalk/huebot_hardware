@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/zephyrproject-rtos/hal_stm32/main/dts/st/u5/stm32u585aiixq-pinctrl.dtsi",
+    "path": "stm32u585aiixq-pinctrl.dtsi",
+    "sha256": "bf1c7283e3937d5c43b556cc6f3960c63067d688cb4f99d970f23bede85b563e",
+    "observed_utc": "2026-10-07T10:45:42.923086+00:00",
+    "scope": "Upstream main snapshot, not proof of installed loader source revision"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/main/include/zephyr/dt-bindings/pinctrl/stm32-pinctrl.h",
+    "path": "include/zephyr/dt-bindings/pinctrl/stm32-pinctrl.h",
+    "sha256": "9b116a002a5e6ce269c7b85ac10e930e1b4fb7a7462b02a52383b91b385fee7a",
+    "observed_utc": "2026-10-07T10:45:42.923721+00:00",
+    "scope": "Upstream main snapshot, not proof of installed loader source revision"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/main/include/zephyr/dt-bindings/pinctrl/stm32-pinctrl-common.h",
+    "path": "include/zephyr/dt-bindings/pinctrl/stm32-pinctrl-common.h",
+    "sha256": "8236d5b339ae407a864a7af306b590e2d3b7b889e82d7c8daa781c064d715a4d",
+    "observed_utc": "2026-10-07T10:45:42.924207+00:00",
+    "scope": "Upstream main snapshot, not proof of installed loader source revision"
+  }
+]

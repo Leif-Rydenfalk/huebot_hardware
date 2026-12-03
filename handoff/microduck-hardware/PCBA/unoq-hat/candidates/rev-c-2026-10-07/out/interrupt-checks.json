@@ -1,0 +1,12 @@
+{
+  "scope": "Candidate schematic interrupt endpoints only",
+  "verdict": "PASS",
+  "errors": [],
+  "negative_control": [
+    "EXP_INT endpoints differ",
+    "EXP_INT uses reserved SoC endpoint"
+  ],
+  "source": "KiCad exported netlist.xml",
+  "overall_manufacturing": "HOLD",
+  "author": "foreman/win-8321"
+}

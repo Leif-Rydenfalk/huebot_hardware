@@ -1,0 +1,24 @@
+{
+  "scope": "All 120 candidate header contacts; mapping regression only",
+  "mapping_regression": "PASS",
+  "counts": {
+    "MAPPING MATCH": 58,
+    "UNUSED": 59,
+    "CANNOT DETERMINE": 3
+  },
+  "errors": [],
+  "unresolved_rail_contacts": [
+    "J2.54",
+    "J2.56",
+    "J2.57"
+  ],
+  "overall_manufacturing": "HOLD",
+  "limits": "No new direction/current/sequence qualification. Exact reference connector, PCB parity, firmware and physical mating remain open.",
+  "reference_sha256": "46d69a85d540e4653b6899a555fba0529461f98ddacc69a93fe36eb60ac89766",
+  "netlist_sha256": "25c7f2b359d40d813b9571db0fd7e72adff844d65dae7767e791b6056c5acbda",
+  "negative_controls": [
+    "Old IMU endpoint detected",
+    "Missing contact detected"
+  ],
+  "author": "foreman/huey-live-01a111f7"
+}
