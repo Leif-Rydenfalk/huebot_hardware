@@ -1,0 +1,115 @@
+{
+  "focus": null,
+  "out": "/home/asdfghj/dev/microduck-ce/cad/charge-dock/out/inspect-cradle",
+  "parts": [
+    {
+      "name": "charger-cradle.stl",
+      "path": "/home/asdfghj/dev/microduck-ce/cad/charge-dock/out/charger-cradle.stl",
+      "rgb": [
+        0.30000001192092896,
+        0.699999988079071,
+        0.4000000059604645
+      ]
+    }
+  ],
+  "px": 900,
+  "turntable": 0,
+  "views": [
+    {
+      "dir": [
+        0,
+        -1,
+        0
+      ],
+      "name": "front",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        1,
+        0
+      ],
+      "name": "back",
+      "ortho": true
+    },
+    {
+      "dir": [
+        -1,
+        0,
+        0
+      ],
+      "name": "left",
+      "ortho": true
+    },
+    {
+      "dir": [
+        1,
+        0,
+        0
+      ],
+      "name": "right",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "name": "top",
+      "ortho": true
+    },
+    {
+      "dir": [
+        0,
+        0,
+        -1
+      ],
+      "name": "bottom",
+      "ortho": true
+    },
+    {
+      "dir": [
+        1,
+        -1,
+        0.8
+      ],
+      "name": "iso"
+    },
+    {
+      "dir": [
+        -1,
+        1,
+        -0.8
+      ],
+      "name": "iso-under"
+    },
+    {
+      "cut": {
+        "at": 0.0,
+        "axis": "x",
+        "keep_positive": true
+      },
+      "dir": [
+        -1.0,
+        -0.35,
+        0.3
+      ],
+      "name": "cut-x@0.0"
+    },
+    {
+      "cut": {
+        "at": 0.0,
+        "axis": "y",
+        "keep_positive": true
+      },
+      "dir": [
+        0.35,
+        -1.0,
+        0.3
+      ],
+      "name": "cut-y@0.0"
+    }
+  ]
+}
