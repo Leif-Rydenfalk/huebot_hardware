@@ -12,7 +12,7 @@ description: Build a purchasing list for one or more Huebots and prepare the PCB
 - Parts, quantities, public prices with dates: [`BOM.md`](../../BOM.md)
 - Cable lengths: [`BOM.md#cable-set`](../../BOM.md#cable-set)
 - Companies and public websites: [`BOM.md#suppliers`](../../BOM.md#suppliers)
-- Contacts, quoted prices, quote templates (private): [`SUPPLIERS.md`](../../SUPPLIERS.md), [`docs/SUPPLIERS-CRM.md`](../../docs/SUPPLIERS-CRM.md)
+- Contacts, quoted prices, quote templates: [`SUPPLIERS.md`](../../SUPPLIERS.md), [`docs/SUPPLIERS-CRM.md`](../../docs/SUPPLIERS-CRM.md)
 - Specifications to buy against: [`docs/BOM.md`](../../docs/BOM.md)
 
 ## Steps
@@ -48,4 +48,4 @@ Ready-made in [`PCBA/trunk-imu/out/fab/`](../../PCBA/trunk-imu/out/fab/): `trunk
 
 ## When writing to a supplier
 
-Draft only; the person sends. Start from the template under the part in `SUPPLIERS.md`. Include part number or specification, quantity, drawing or file, delivery country. Promise no payment, quantity or date. Contacts and quotes stay inside this private repository.
+Draft only; the person sends. Start from the template under the part in `SUPPLIERS.md`. Include part number or specification, quantity, drawing or file, delivery country. Promise no payment, quantity or date. This repository is public (supplier details are published on purpose): ask the owner before adding a new contact or quote.

@@ -1,6 +1,6 @@
 # Handoff: the full working set
 
-**Private. Do not republish.** This folder and the supplier files contain contact names, addresses, quoted prices and order records.
+**Public on purpose.** The owner decided on 2026-12-03 to publish the full working set, supplier contacts included. This folder and the supplier files contain contact names, addresses, quoted prices and order records.
 
 | What | Where |
 | --- | --- |
@@ -17,5 +17,5 @@
 - The links inside the two top-level supplier files are relative to `handoff/microduck-hardware/`; open the copy there to follow them.
 - Only macOS `._*` metadata files were left out.
 - Scripts mention other internal repositories (`ce-workshop`, `servo-bus-control`) that are not part of this handoff.
-- No passwords or keys belong here.
+- No passwords or keys belong here: everything in this repository is publicly readable.
 - Prices and contacts are as of their dates. Do not order or pay from these files without the owner's approval.

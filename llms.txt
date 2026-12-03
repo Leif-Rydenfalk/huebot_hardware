@@ -7,8 +7,6 @@
 - [readme](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/readme.md): overview
 - [Roadmap](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/ROADMAP.md): what is proven and what is not
 
-Private repository: these links need an authenticated GitHub request.
-
 ## Skills
 - [Print the robot](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/skills/print-the-robot/SKILL.md)
 - [Order parts from suppliers](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/skills/order-parts-from-suppliers/SKILL.md)
@@ -30,7 +28,7 @@ Private repository: these links need an authenticated GitHub request.
 - [Firmware](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/firmware/README.md)
 - [Simulation](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/rl/sim/README.md)
 
-## Private handoff
+## Suppliers and handoff
 - [Suppliers](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/SUPPLIERS.md)
 - [Supplier CRM](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/docs/SUPPLIERS-CRM.md)
 - [Handoff index](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/handoff/README.md)

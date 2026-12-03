@@ -20,7 +20,7 @@ The open hardware of **Huebot** ("Huey"): a small duck-shaped biped by ce-net, b
 | [rl/](rl/) | MuJoCo simulation, ONNX policies, bench and analysis scripts |
 | [tools/make_3mf.py](tools/make_3mf.py) | Builds the 3MF project from an STL folder |
 | [skills/](skills/) | One `SKILL.md` per task |
-| [SUPPLIERS.md](SUPPLIERS.md), [docs/SUPPLIERS-CRM.md](docs/SUPPLIERS-CRM.md) | Suppliers with contacts, quotes, templates (private) |
+| [SUPPLIERS.md](SUPPLIERS.md), [docs/SUPPLIERS-CRM.md](docs/SUPPLIERS-CRM.md) | Suppliers with contacts, quotes, templates |
 | [handoff/](handoff/README.md) | Full snapshot of the internal hardware repository: all files, orders, runtime, logs, plans |
 
 ## Skills: pick the task
@@ -74,7 +74,7 @@ Anything under an `archive/` folder is history. Dated bench logs and READMEs des
 
 **Honesty.** Say what was checked: documentation only, simulation, bench, or real robot. A CAD or simulation pass is not a hardware pass. Do not fill gaps with guessed pinouts, part numbers or lengths.
 
-**Private repository.** Supplier contacts, quotes and order records are here ([SUPPLIERS.md](SUPPLIERS.md), [docs/SUPPLIERS-CRM.md](docs/SUPPLIERS-CRM.md), [handoff/](handoff/README.md)). Do not republish them or make the repository public without the owner's approval. Never add passwords or keys.
+**Public repository.** Supplier contacts, quotes and order records are published here on purpose, by the owner's decision of 2026-12-03 ([SUPPLIERS.md](SUPPLIERS.md), [docs/SUPPLIERS-CRM.md](docs/SUPPLIERS-CRM.md), [handoff/](handoff/README.md)). Anything you commit is public: never add passwords, keys or network credentials, and ask the owner before adding new contact or personal data.
 
 **Licence.** CC BY-NC-SA 4.0 (non-commercial, share-alike). Keep the Pollen Robotics attribution: [LICENSING.md](LICENSING.md), [UPSTREAM.md](UPSTREAM.md).
 
