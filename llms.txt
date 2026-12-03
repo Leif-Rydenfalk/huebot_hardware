@@ -1,0 +1,35 @@
+# Huebot hardware
+
+> Open hardware for a 3D-printable duck biped by ce-net, based on Pollen Robotics' Microduck: 15 Feetech HD-1910 bus servos, Arduino UNO Q, MuJoCo checks. Prototype stage. CC BY-NC-SA 4.0.
+
+## Start here
+- [AGENTS.md](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/AGENTS.md): map, sources of truth, rules, safety, how to verify
+- [readme](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/readme.md): overview
+- [Roadmap](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/ROADMAP.md): what is proven and what is not
+
+## Skills
+- [Print the robot](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/skills/print-the-robot/SKILL.md)
+- [Order parts from suppliers](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/skills/order-parts-from-suppliers/SKILL.md)
+- [Assemble and wire](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/skills/assemble-and-wire/SKILL.md)
+- [Flash firmware on the UNO Q](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/skills/flash-firmware-uno-q/SKILL.md)
+- [Calibrate servos](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/skills/calibrate-servos/SKILL.md)
+- [Run the MuJoCo sim](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/skills/run-the-mujoco-sim/SKILL.md)
+- [Modify a part and validate](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/skills/modify-a-part-and-validate/SKILL.md)
+- [Radxa Zero 3W path](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/skills/radxa-zero-3w-path/SKILL.md)
+
+## Reference
+- [Bill of materials](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/BOM.md)
+- [Component specifications](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/docs/BOM.md)
+- [Build guide](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/docs/BUILD_GUIDE.md)
+- [Print inventory](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/docs/PRINTING.md)
+- [Validation](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/docs/VALIDATION.md)
+- [Troubleshooting](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/docs/TROUBLESHOOTING.md)
+- [Hat rev F](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/PCBA/README.md)
+- [Firmware](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/firmware/README.md)
+- [Simulation](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/rl/sim/README.md)
+
+## Optional
+- [FAQ](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/docs/FAQ.md)
+- [Origins](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/UPSTREAM.md)
+- [Licensing](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/LICENSING.md)
+- [Contributing](https://raw.githubusercontent.com/Leif-Rydenfalk/huebot_hardware/main/CONTRIBUTING.md)

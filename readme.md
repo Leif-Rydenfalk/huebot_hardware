@@ -170,6 +170,8 @@ Keep the hardware, firmware and policy revisions together in your build record. 
 
 Huebot builds on [Microduck](https://github.com/pollen-robotics/microduck) and [microduck_rl](https://github.com/pollen-robotics/microduck_rl) by **Pollen Robotics**. The duck form, body parts, 15-servo arrangement and walking policy originate in that work. Our adaptation focuses on **the UNO Q head (top shell, hat, camera, ToF, audio), the Feetech HD-1910 servo bus, screw-seat fixes for a kit, and the Radxa compute path**. See [origins and adaptations](UPSTREAM.md).
 
+Working with an AI coding agent? Point it at [AGENTS.md](AGENTS.md); task guides are in [skills/](skills/) and the short index is [llms.txt](llms.txt).
+
 Build reports, tested print settings, assembly photos and reproducible fixes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) or [open an issue](https://github.com/Leif-Rydenfalk/huebot_hardware/issues).
 
 ## Hardware licensing

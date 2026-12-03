@@ -8,3 +8,9 @@ __pycache__/
 # macOS Finder metadata
 .DS_Store
 ._*
+
+# Local simulation inputs and outputs (see skills/run-the-mujoco-sim)
+.venv/
+rl/reference/
+rl/out/
+rl/electronics

@@ -82,6 +82,8 @@ Huebot（也叫 "Huey"）是 **ce-net** 基于 Pollen Robotics 的 **Microduck**
 
 Huebot 基于 **Pollen Robotics** 的 [Microduck](https://github.com/pollen-robotics/microduck) 和 [microduck_rl](https://github.com/pollen-robotics/microduck_rl)。详见[来源与改编](UPSTREAM.md)。欢迎提交制作报告、打印参数、组装照片和可复现的修复，请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 或[提交 issue](https://github.com/Leif-Rydenfalk/huebot_hardware/issues)。
 
+使用 AI 编程助手？请让它先读 [AGENTS.md](AGENTS.md)；按任务分类的指南在 [skills/](skills/)，简要索引见 [llms.txt](llms.txt)。
+
 ## 硬件许可
 
 我们的原创硬件设计文件以 **CC BY-NC-SA 4.0** 发布，与上游 Microduck 3D 模型条款相同。详见 [LICENSING.md](LICENSING.md)。商业授权请提交 issue 或致函 ce-net, Kungsgatan 103, 903 31 Umeå, Sweden。
