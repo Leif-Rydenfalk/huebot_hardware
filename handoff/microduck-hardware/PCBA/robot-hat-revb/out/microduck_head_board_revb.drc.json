@@ -1,0 +1,161 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-18T08:30:07",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "microduck_head_board_revb.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 31 [AIC_RESET] of U5 on F.Cu",
+                    "pos": {
+                        "x": 55.6875,
+                        "y": 15.2
+                    },
+                    "uuid": "beee759c-6794-4564-9d3e-279011388163"
+                },
+                {
+                    "description": "Pad 1 [AIC_RESET] of C19 on F.Cu",
+                    "pos": {
+                        "x": 56.85,
+                        "y": 16.22
+                    },
+                    "uuid": "3c4c10c6-d436-42ed-9ec9-af66fdb7e5a9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 10 [BMI_SDO2] of U4 on F.Cu",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 21.6625
+                    },
+                    "uuid": "5f7915ac-ded0-4bd7-8b52-91ef2405907b"
+                },
+                {
+                    "description": "Track [BMI_SDO2] on F.Cu, length 0.2759 mm",
+                    "pos": {
+                        "x": 7.1,
+                        "y": 20.61
+                    },
+                    "uuid": "6096c54a-c54d-4422-8da7-b6918d61a9d5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 18 [AVDD_3V3] of U5 on F.Cu",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 18.8875
+                    },
+                    "uuid": "1635df92-bd49-4eeb-9c14-37b8e4aa7e80"
+                },
+                {
+                    "description": "Pad 1 [AVDD_3V3] of C11 on F.Cu",
+                    "pos": {
+                        "x": 51.3,
+                        "y": 21.22
+                    },
+                    "uuid": "d13e1d2c-394b-41ee-9edc-d5e09dc7e9f7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 35 [i2s3/WCLK] of J1",
+                    "pos": {
+                        "x": 51.55,
+                        "y": 4.77
+                    },
+                    "uuid": "c38feddf-1f72-4a77-9f5a-d1ecae3a9b06"
+                },
+                {
+                    "description": "Pad 3 [i2s3/WCLK] of U5 on F.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 14.0125
+                    },
+                    "uuid": "abead27f-19ee-43f1-b419-e4ebacbb2370"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [HAT_3V3] on F.Cu, length 0.9375 mm",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 19.1375
+                    },
+                    "uuid": "40d21f3f-8c4d-4e48-a94b-58e8c1c7a815"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [i2s3/DOUT] on F.Cu, length 0.1414 mm",
+                    "pos": {
+                        "x": 55.3,
+                        "y": 9.4
+                    },
+                    "uuid": "d0386bda-309e-414a-8a04-3239db8667e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

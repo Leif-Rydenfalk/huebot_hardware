@@ -1,0 +1,379 @@
+{
+ "board": "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/out/microduck_head_board_revb.kicad_pcb",
+ "verdict": "FAIL",
+ "rows": [
+  {
+   "row": "unrouted",
+   "verdict": "PASS",
+   "value": 0,
+   "detail": "0 connections the netlist states and the copper does not make"
+  },
+  {
+   "row": "drc",
+   "verdict": "PASS",
+   "value": 0,
+   "detail": "KiCad DRC: no violations of any severity"
+  },
+  {
+   "row": "placement/outline",
+   "verdict": "PASS",
+   "value": 0,
+   "detail": "every courtyard inside Edge.Cuts"
+  },
+  {
+   "row": "placement/courtyards",
+   "verdict": "PASS",
+   "value": 0,
+   "detail": "no two courtyards on a shared face overlap"
+  },
+  {
+   "row": "decoupling",
+   "verdict": "CANNOT DETERMINE",
+   "value": 12,
+   "detail": "over limit: none | within, limit unsourced: ['C4-U2.5 2.99/3.0', 'C5-U3.5 1.56/3.0', 'C6-U4.7 2.21/3.0', 'C7-U4.11 2.18/3.0', 'C10-U5.7 2.90/3.0', 'C11-U5.18 2.44/3.0', 'C12-U5.24 2.33/3.0', 'C8-U5.25 1.33/3.0', 'C13-U5.32 1.42/3.0', 'C15-U6.1 1.70/3.0', 'C16-U6.5 1.63/3.0', 'C17-Y1.4 1.51/3.0'] | within, cited: none"
+  },
+  {
+   "row": "power_width",
+   "verdict": "PASS",
+   "value": 4,
+   "detail": "PASS SERVO_V 2000 mA (one conductor would need 0.781 mm, IPC-2221 1.0 oz dT 10); weakest point 1.000 mm at (9.65,5.00)-(15.95,5.00) F.Cu with parallel copper carries 2.39 A | PASS V5_HAT 2750 mA (one conductor would need 1.212 mm, IPC-2221 1.0 oz dT 10); weakest point 1.500 mm at (6.99,19.83)-(39.13,19.83) F.Cu with parallel copper carries 3.21 A | PASS VBAT 3790 mA (one conductor would need 1.887 mm, IPC-2221 1.0 oz dT 10); weakest point 2.000 mm at (43.00,2.35)-(43.00,5.21) F.Cu with parallel copper carries 3.95 A | PASS VBAT_F 3790 mA (one conductor would need 1.887 mm, IPC-2221 1.0 oz dT 10); weakest point 2.000 mm at (43.00,12.21)-(39.13,12.21) F.Cu with parallel copper carries 3.95 A"
+  },
+  {
+   "row": "pour_islands/GND@B.Cu",
+   "verdict": "FAIL",
+   "value": 3,
+   "detail": "3 separate copper outline(s), exact polygons from the zone fill (not a raster): [(1447.24, (34.4, 15.48)), (5.97, (18.57, 25.16)), (5.97, (38.89, 25.16))]"
+  },
+  {
+   "row": "fill/GND@F.Cu",
+   "verdict": null,
+   "value": 32,
+   "detail": "a fill, reported only: 32 outline(s), 1000 mm2"
+  },
+  {
+   "row": "layer_budget/B.Cu",
+   "verdict": "FAIL",
+   "value": 104.57,
+   "detail": "non-plane copper on B.Cu outside 1 exempt rect(s): total 104.57 mm (limit 30.0), longest run 7.21 mm (limit 7.5): [('uart2/TX', 7.21), ('i2s3/BCLK', 4.8), ('HAT_3V3', 4.7), ('TXEN_GPIO', 3.6), ('HAT_1V8', 3.4), ('AVDD_3V3', 3.1)]. why: DESIGN.md R17: at most 30 mm of non-GND copper on B.Cu and no run over 7.5 mm, outside the socket pin field (40 THT pads already cut the plane there)"
+  },
+  {
+   "row": "detour",
+   "verdict": "FAIL",
+   "value": 3.19,
+   "detail": "limit 2.00 (our limit: routed copper at most 2x the pads' MST); worst (ratio, net, copper mm, MST mm): [(3.19, 'MICBIAS', 40.3, 12.6), (2.8, 'HAT_1V8', 39.1, 14.0), (2.43, 'SPK_N', 28.5, 11.7), (2.15, 'DATA_BUF', 22.2, 10.3), (2.13, 'i2c3/SDA', 137.1, 64.2), (2.03, 'MIC_RAW', 30.5, 15.0)]; over: [('DATA_BUF', 2.15), ('HAT_1V8', 2.8), ('MICBIAS', 3.19), ('MIC_RAW', 2.03), ('SPK_N', 2.43), ('i2c3/SDA', 2.13)]"
+  },
+  {
+   "row": "gnd_via",
+   "verdict": "PASS",
+   "value": 0,
+   "detail": "limit 1.00 mm from the pad's copper edge (DESIGN.md R17: every surface ground pad within 1.0 mm of a layer change, measured to the pad's copper edge). over: none | exempt with a reason: [\"J5.MP 0.21 mm to pad edge (centre 1.28) via at (2.40, 17.95) exempt: the ToF connector's two mounting tabs are solder anchors, not a return path: the ground pin of that cable is J5 pad 1. bond() put a via 1.05 mm from the tab's copper, which is as close as the tab's own 1.2 x 1.8 mm pad allows\", \"J5.MP 0.40 mm to pad edge (centre 1.45) via at (6.40, 15.75) exempt: the ToF connector's two mounting tabs are solder anchors, not a return path: the ground pin of that cable is J5 pad 1. bond() put a via 1.05 mm from the tab's copper, which is as close as the tab's own 1.2 x 1.8 mm pad allows\", \"U4.4 0.63 mm to pad edge (centre 0.98) via at (4.50, 11.75) exempt: the IMU's north row is NC, GND, 3V3, GND, NC, GND, 3V3 on a 0.5 mm pitch. A via of its own for each ground pin leaves 0.4 mm between the via pads and pin 3's 3.3 V escape needs 0.45 mm to thread them, so pins 4 and 6 stub into the solid F.Cu ground fill, which the flanking vias and the stitching lattice tie to the plane. DESIGN.md R17 revised for this land, with these numbers\", 'U4.6 0.63 mm to pad edge (centre 0.98) via at (4.50, 11.75) exempt: same land, same reason: its stub joins the F.Cu ground fill and the nearer flanking via is 1.05 mm away'] | exempt with NO reason: none | within: 32 pads"
+  },
+  {
+   "row": "class_width",
+   "verdict": "PASS",
+   "value": 0,
+   "detail": "19 net(s) declared, 0 segment(s) below width outside a pad neck, 0.79 mm of narrowed copper in all. over: none | allowed necks (within 1.0 mm of a pad finer than the class): ['HAT_3V3 0.20<0.26 mm, 0.79 mm long at (52.00,16.04) F.Cu neck at U5.7']"
+  },
+  {
+   "row": "via_current/V5-lane",
+   "verdict": "PASS",
+   "value": 2.21,
+   "detail": "3 via(s) of V5_HAT inside [6.4, 22.0, 7.6, 23.8] carry 2.21 A against 1.38 A (18 um plating, JLCPCB capability page, fetched to ce-pcb/data/pages/jlcpcb-capabilities.txt: \"Average Hole Plating Thickness 18um\"): [('6.99,23.40', 0.74), ('6.99,22.20', 0.74), ('6.99,22.80', 0.74)]. why: the 0.6 mm 5 V lane beside H3 is the same length and width on both layers between the same two nodes (J1.2's plated hole and these vias), so the B.Cu half carries half of the fuse's 2.60 A hold current at 5 V"
+  },
+  {
+   "row": "silk",
+   "verdict": "CANNOT DETERMINE",
+   "value": 36,
+   "detail": "16 reference(s) readable on their own part; too small (min 1.0 mm): none; further than 3.0 mm from their part: none; printed on another part: none; hidden: 36 ['C12', 'C13', 'C15', 'C16', 'C17', 'C18', 'C19', 'C20', 'C4', 'C5', 'C6', 'C7', 'C8', 'D1', 'FB1', 'J2', 'JP1', 'R1', 'R10', 'R12', 'R13', 'R14', 'R15', 'R16', 'R2', 'R4', 'R5', 'R6', 'R7', 'R8', 'R9', 'TP1', 'U3', 'U4', 'U5', 'U6']; assembly drawing: /Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/out/assembly-top.svg (on disk)"
+  },
+  {
+   "row": "track_length",
+   "verdict": null,
+   "value": 890.3,
+   "detail": "B.Cu 232.8 mm, F.Cu 657.5 mm"
+  },
+  {
+   "row": "vias",
+   "verdict": null,
+   "value": 148,
+   "detail": "GND 57, HAT_3V3 22, i2c3/SDA 9, i2c3/SCL 7, MICBIAS 6, uart2/RX 6, uart2/TX 5, TXEN 5, SPK_N 4, TXEN_AUTO 4, TXEN_GPIO 4, V5_HAT 3, HAT_1V8 2, i2s3/BCLK 2, i2s3/WCLK 2, i2s3/DIN 2, MIC_IN 2, AVDD_3V3 2, DATA_BUF 2, dxl/DATA 2"
+  },
+  {
+   "row": "longest_nets",
+   "verdict": null,
+   "value": 185.0,
+   "detail": "HAT_3V3 185.0, i2c3/SDA 137.1, i2c3/SCL 72.5, V5_HAT 51.1, i2s3/BCLK 44.9, MICBIAS 40.3, HAT_1V8 39.1, MIC_RAW 30.5, SPK_N 28.5, GND 27.4"
+  },
+  {
+   "row": "stitching",
+   "verdict": null,
+   "value": 57,
+   "detail": "vias on plane net(s) ['GND']"
+  },
+  {
+   "row": "place/room",
+   "verdict": "CANNOT DETERMINE",
+   "value": null,
+   "detail": "F1 in 12.0 mm room, height undeclared"
+  },
+  {
+   "row": "join_closer",
+   "verdict": "PASS",
+   "value": 0,
+   "detail": "every one of the 1 join(s) the router left open was drawn and measured: [('i2c3/SDA', 'F.Cu', 0.655)]"
+  },
+  {
+   "row": "reproducible/placement",
+   "verdict": "PASS",
+   "value": 4,
+   "detail": "the placer stopped on converged: a full sweep accepted nothing, with PLACE_SWEEPS=12 and no wall clock in it. MEASURED: builds 7 and 8 of round 4, identical source, gave identical part positions for all 56 parts and identical placement/outline, placement/courtyards, decoupling and gnd_via rows. Round 3's placer took a time budget and stopped mid-sweep at whichever part the machine reached"
+  },
+  {
+   "row": "copper_fingerprint",
+   "verdict": "PASS",
+   "value": "b19fc3aac6502421",
+   "detail": "sha256 over every track, via and pad, sorted and rounded to 1 nm. Expected b19fc3aac6502421, the value builds 9 and 10 of round 4 both produced from this source with 0 of 27 meter rows differing. Same board."
+  },
+  {
+   "row": "reproducible/routing",
+   "verdict": "PASS",
+   "value": null,
+   "detail": "MEASURED BY RUNNING THE SAME SOURCE TWICE, not asserted. Round 3's build was a random process with no seed and its numbers moved by more than any fix it claimed. Two causes were found: the placer took a wall clock (fixed with PLACE_SWEEPS), and RoutePlan.repair() iterated `victims`, a set of net-name STRINGS, while Python randomises string hashing per process, so same-class victims were rerouted in a different order every run (fixed by making that order total: class index, then net name). Before the second fix, builds 7 and 8 disagreed about `unrouted` itself, 5 against 4. After it, builds 9 and 10 printed the same copper fingerprint and 0 of 27 rows differed. notes/08-round4.md has every number"
+  }
+ ],
+ "spec": {
+  "extra_rows": [
+   {
+    "row": "place/room",
+    "verdict": "CANNOT DETERMINE",
+    "detail": "F1 in 12.0 mm room, height undeclared"
+   },
+   {
+    "row": "join_closer",
+    "verdict": "PASS",
+    "value": 0,
+    "detail": "every one of the 1 join(s) the router left open was drawn and measured: [('i2c3/SDA', 'F.Cu', 0.655)]"
+   },
+   {
+    "row": "reproducible/placement",
+    "verdict": "PASS",
+    "value": 4,
+    "detail": "the placer stopped on converged: a full sweep accepted nothing, with PLACE_SWEEPS=12 and no wall clock in it. MEASURED: builds 7 and 8 of round 4, identical source, gave identical part positions for all 56 parts and identical placement/outline, placement/courtyards, decoupling and gnd_via rows. Round 3's placer took a time budget and stopped mid-sweep at whichever part the machine reached"
+   },
+   {
+    "row": "copper_fingerprint",
+    "verdict": "PASS",
+    "value": "b19fc3aac6502421",
+    "detail": "sha256 over every track, via and pad, sorted and rounded to 1 nm. Expected b19fc3aac6502421, the value builds 9 and 10 of round 4 both produced from this source with 0 of 27 meter rows differing. Same board."
+   },
+   {
+    "row": "reproducible/routing",
+    "verdict": "PASS",
+    "value": null,
+    "detail": "MEASURED BY RUNNING THE SAME SOURCE TWICE, not asserted. Round 3's build was a random process with no seed and its numbers moved by more than any fix it claimed. Two causes were found: the placer took a wall clock (fixed with PLACE_SWEEPS), and RoutePlan.repair() iterated `victims`, a set of net-name STRINGS, while Python randomises string hashing per process, so same-class victims were rerouted in a different order every run (fixed by making that order total: class index, then net name). Before the second fix, builds 7 and 8 disagreed about `unrouted` itself, 5 against 4. After it, builds 9 and 10 printed the same copper fingerprint and 0 of 27 rows differed. notes/08-round4.md has every number"
+   }
+  ],
+  "currents": {
+   "VBAT": {
+    "mA": 3790,
+    "cite": "notes/02-revb-requirements.md section 2: 4 A out, 80 %, 6.6 V pack",
+    "exempt_pads": []
+   },
+   "VBAT_F": {
+    "mA": 3790,
+    "cite": "same",
+    "exempt_pads": [
+     "C1.1",
+     "C2.1"
+    ]
+   },
+   "V5_HAT": {
+    "mA": 2750,
+    "cite": "DESIGN.md R6: F1 hold 2.60 A at 20 degC, at 5 V",
+    "exempt_pads": []
+   },
+   "SERVO_V": {
+    "mA": 2000,
+    "cite": "research/hd1910-servo-2026-09-17 HD p.3/7: 2 A stall at 7.4 V, one bench servo",
+    "exempt_pads": []
+   }
+  },
+  "decoupling": [
+   {
+    "cap": "C4",
+    "pin": "U2.5",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C5",
+    "pin": "U3.5",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C6",
+    "pin": "U4.7",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C7",
+    "pin": "U4.11",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C10",
+    "pin": "U5.7",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C11",
+    "pin": "U5.18",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C12",
+    "pin": "U5.24",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C8",
+    "pin": "U5.25",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C13",
+    "pin": "U5.32",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C15",
+    "pin": "U6.1",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C16",
+    "pin": "U6.5",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   },
+   {
+    "cap": "C17",
+    "pin": "Y1.4",
+    "max_mm": 3.0,
+    "cite": null,
+    "why": "DESIGN.md section 3: every decoupling cap within 3.0 mm, pad centre to pin centre. Our practice; no fetched datasheet states a distance"
+   }
+  ],
+  "widths": {
+   "VBAT": 2.0,
+   "VBAT_F": 2.0,
+   "V5_HAT": 0.6,
+   "SERVO_V": 1.0,
+   "HAT_3V3": 0.26,
+   "AVDD_3V3": 0.3,
+   "HAT_1V8": 0.3,
+   "HAT:Y1_OUT": 0.15,
+   "i2s3/BCLK": 0.15,
+   "i2s3/WCLK": 0.15,
+   "dxl/DATA": 0.25,
+   "DATA_BUF": 0.25,
+   "SPK_P_C": 0.25,
+   "SPK_N_C": 0.25,
+   "SPK_P": 0.25,
+   "SPK_N": 0.25,
+   "MIC_RAW": 0.2,
+   "MIC_IN": 0.2,
+   "MICBIAS": 0.2
+  },
+  "neck_mm": 1.0,
+  "gnd_via": {
+   "net": "GND",
+   "max_mm": 1.0,
+   "exempt": {
+    "U4.4": "the IMU's north row is NC, GND, 3V3, GND, NC, GND, 3V3 on a 0.5 mm pitch. A via of its own for each ground pin leaves 0.4 mm between the via pads and pin 3's 3.3 V escape needs 0.45 mm to thread them, so pins 4 and 6 stub into the solid F.Cu ground fill, which the flanking vias and the stitching lattice tie to the plane. DESIGN.md R17 revised for this land, with these numbers",
+    "U4.6": "same land, same reason: its stub joins the F.Cu ground fill and the nearer flanking via is 1.05 mm away",
+    "J5.MP": "the ToF connector's two mounting tabs are solder anchors, not a return path: the ground pin of that cable is J5 pad 1. bond() put a via 1.05 mm from the tab's copper, which is as close as the tab's own 1.2 x 1.8 mm pad allows"
+   },
+   "why": "DESIGN.md R17: every surface ground pad within 1.0 mm of a layer change, measured to the pad's copper edge"
+  },
+  "via_current": [
+   {
+    "name": "V5-lane",
+    "net": "V5_HAT",
+    "rect": [
+     6.4,
+     22.0,
+     7.6,
+     23.8
+    ],
+    "mA": 1375,
+    "plating_um": 18,
+    "cite": "JLCPCB capability page, fetched to ce-pcb/data/pages/jlcpcb-capabilities.txt: \"Average Hole Plating Thickness 18um\"",
+    "why": "the 0.6 mm 5 V lane beside H3 is the same length and width on both layers between the same two nodes (J1.2's plated hole and these vias), so the B.Cu half carries half of the fuse's 2.60 A hold current at 5 V"
+   }
+  ],
+  "silk": {
+   "max_mm": 3.0,
+   "min_height_mm": 1.0,
+   "skip_refs": [
+    "H1",
+    "H2",
+    "H3",
+    "H4"
+   ],
+   "fab_drawing": "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/out/assembly-top.svg",
+   "why": "JLCPCB capability page, fetched to ce-pcb/data/pages/jlcpcb-capabilities.txt: \"Minimum text height 40 mil (1.0mm)\""
+  },
+  "planes": [
+   {
+    "net": "GND",
+    "layer": "B.Cu"
+   }
+  ],
+  "layer_budget": {
+   "layer": "B.Cu",
+   "exclude_nets": [
+    "GND"
+   ],
+   "max_total_mm": 30.0,
+   "max_run_mm": 7.5,
+   "exempt": [
+    [
+     5.0,
+     23.4,
+     60.0,
+     30.0
+    ]
+   ],
+   "why": "DESIGN.md R17: at most 30 mm of non-GND copper on B.Cu and no run over 7.5 mm, outside the socket pin field (40 THT pads already cut the plane there)"
+  },
+  "detour": {
+   "max_ratio": 2.0,
+   "min_mst_mm": 3.0,
+   "why": "our limit: routed copper at most 2x the pads' MST",
+   "skip_nets": [
+    "GND"
+   ]
+  }
+ }
+}

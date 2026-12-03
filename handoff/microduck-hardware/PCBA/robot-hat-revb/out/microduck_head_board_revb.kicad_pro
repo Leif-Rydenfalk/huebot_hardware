@@ -1,0 +1,194 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_hole_clearance": 0.25,
+        "min_through_hole_diameter": 0.3,
+        "min_via_diameter": 0.6,
+        "min_copper_edge_clearance": 0.3,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.15,
+        "min_hole_to_hole": 0.25
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.15,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "name": "FEED",
+        "clearance": 0.3,
+        "track_width": 2.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 0
+      },
+      {
+        "name": "V5",
+        "clearance": 0.2,
+        "track_width": 0.6,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 1
+      },
+      {
+        "name": "LINK",
+        "clearance": 0.25,
+        "track_width": 1.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 2
+      },
+      {
+        "name": "TRUNK3V3",
+        "clearance": 0.15,
+        "track_width": 0.26,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 3
+      },
+      {
+        "name": "RAIL",
+        "clearance": 0.15,
+        "track_width": 0.3,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 4
+      },
+      {
+        "name": "CLOCK",
+        "clearance": 0.2,
+        "track_width": 0.15,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 5
+      },
+      {
+        "name": "BUS",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 6
+      },
+      {
+        "name": "AUDIO",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 7
+      },
+      {
+        "name": "AUDIO_IN",
+        "clearance": 0.2,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 8
+      },
+      {
+        "name": "GND",
+        "clearance": 0.15,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 9
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "FEED",
+        "pattern": "VBAT"
+      },
+      {
+        "netclass": "FEED",
+        "pattern": "VBAT_F"
+      },
+      {
+        "netclass": "V5",
+        "pattern": "V5_HAT"
+      },
+      {
+        "netclass": "LINK",
+        "pattern": "SERVO_V"
+      },
+      {
+        "netclass": "TRUNK3V3",
+        "pattern": "HAT_3V3"
+      },
+      {
+        "netclass": "RAIL",
+        "pattern": "AVDD_3V3"
+      },
+      {
+        "netclass": "RAIL",
+        "pattern": "HAT_1V8"
+      },
+      {
+        "netclass": "CLOCK",
+        "pattern": "HAT:Y1_OUT"
+      },
+      {
+        "netclass": "CLOCK",
+        "pattern": "i2s3/BCLK"
+      },
+      {
+        "netclass": "CLOCK",
+        "pattern": "i2s3/WCLK"
+      },
+      {
+        "netclass": "BUS",
+        "pattern": "dxl/DATA"
+      },
+      {
+        "netclass": "BUS",
+        "pattern": "DATA_BUF"
+      },
+      {
+        "netclass": "AUDIO",
+        "pattern": "SPK_P_C"
+      },
+      {
+        "netclass": "AUDIO",
+        "pattern": "SPK_N_C"
+      },
+      {
+        "netclass": "AUDIO",
+        "pattern": "SPK_P"
+      },
+      {
+        "netclass": "AUDIO",
+        "pattern": "SPK_N"
+      },
+      {
+        "netclass": "AUDIO_IN",
+        "pattern": "MIC_RAW"
+      },
+      {
+        "netclass": "AUDIO_IN",
+        "pattern": "MIC_IN"
+      },
+      {
+        "netclass": "AUDIO_IN",
+        "pattern": "MICBIAS"
+      },
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      }
+    ]
+  },
+  "meta": {
+    "filename": "microduck_head_board_revb.kicad_pcb",
+    "version": 3
+  }
+}
