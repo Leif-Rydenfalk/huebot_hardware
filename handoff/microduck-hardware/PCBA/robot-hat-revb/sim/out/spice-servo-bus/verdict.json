@@ -1,0 +1,1170 @@
+{
+  "$cespice": 1,
+  "kind": "verdict",
+  "record": {
+    "source": "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/sim/spice-servo-bus.py",
+    "source_sha256": "638ee362c8efa32504b0be6cd0601e32e50aaa8962f9a388112ca8782ad7994e",
+    "source_mtime_utc": "2026-09-18T03:32:50Z",
+    "source_bytes": 33212,
+    "example": "sim",
+    "verdict": "FAIL",
+    "exit": 1,
+    "why": "tree-distributed-worst: n_cross_vih = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing); n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing); tree-distributed-nominal: v_under_far_V = -1.07586 is not >= -0.5 (TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit); n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing); tree-distributed-light: v_under_far_V = -1.62804 is not >= -0.5 (TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit); n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing); tree-distributed-light-1ns-edge: v_under_far_V = -1.65068 is not >= -0.5 (TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit); n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing); r6-33-worst: n_cross_vih = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing); r6-33-nominal: n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing); r6-100-light: n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing); r6-100-worst: t_rise_far_ns = 179.183 is not <= 100 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge); t_fall_far_ns = 168.591 is not <= 100 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall); r6-150-worst: t_rise_far_ns = 251.075 is not <= 100 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge); t_fall_far_ns = 250.224 is not <= 100 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall); n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing); auto-mode-passive-rise: t_to_vih_ns = 609.792 is not <= 250 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the passive rising edge has to reach 2.0 V inside 250 ns. Longer and the first bit after a turnaround is read as a zero); pin7-passive-rise: t_to_vih_ns = 6234.48 is not <= 250 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the passive rising edge has to reach 2.0 V inside 250 ns. Longer and the first bit after a turnaround is read as a zero); contention-22r-r6-0: i_buffer_mA = 63.2723 is not <= 50 (TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf) section 5.1: 50 mA is the absolute maximum continuous output current. Past it the part is out of warranty for as long as the clash lasts)",
+    "generated": "2026-09-18T11:33:03+08:00",
+    "ngspice": "ngspice-47  (ngspice-47 : Circuit level simulation program)",
+    "scenarios": [
+      {
+        "circuit": "driver-voh-check",
+        "verdict": "PASS",
+        "why": "2 assert(s) evaluated, all held; 2 measurement(s) read",
+        "asserts": [
+          {
+            "name": "v_out_V",
+            "op": "between",
+            "expect": [
+              2.25,
+              2.35
+            ],
+            "actual": 2.29999999386648,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf): the datasheet number is 2.3 V. Outside 0.05 V of it the driver model is not the part."
+          },
+          {
+            "name": "i_out_mA",
+            "op": "between",
+            "expect": [
+              23.0,
+              25.0
+            ],
+            "actual": 24.00000828382702,
+            "verdict": "PASS",
+            "why": "TI's condition is 24 mA. A model graded at the wrong current is not calibrated at all"
+          }
+        ]
+      },
+      {
+        "circuit": "driver-vol-check",
+        "verdict": "PASS",
+        "why": "2 assert(s) evaluated, all held; 2 measurement(s) read",
+        "asserts": [
+          {
+            "name": "v_out_V",
+            "op": "between",
+            "expect": [
+              0.5,
+              0.6
+            ],
+            "actual": 0.5500000065348,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf): the datasheet number is 0.55 V. Outside 0.05 V of it the driver model is not the part."
+          },
+          {
+            "name": "i_out_mA",
+            "op": "between",
+            "expect": [
+              23.0,
+              25.0
+            ],
+            "actual": 24.000078303588257,
+            "verdict": "PASS",
+            "why": "TI's condition is 24 mA. A model graded at the wrong current is not calibrated at all"
+          }
+        ]
+      },
+      {
+        "circuit": "tree-distributed-worst",
+        "verdict": "FAIL",
+        "why": "n_cross_vih = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing); n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing)",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 13.458559375313394,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 11.438190814962427,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.285978729456869,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.037144135328291646,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2842315776010365,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.04019269270212291,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 3.409703813362978,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": -0.15505295938702657,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 3.0,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 3.0,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "tree-distributed-nominal",
+        "verdict": "FAIL",
+        "why": "v_under_far_V = -1.07586 is not >= -0.5 (TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit); n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing)",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 8.573532540917071,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 3.977821699607495,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2851975369251756,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.03006968413031817,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.281398238046113,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.04655071661217784,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 3.939813625333356,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": -1.0758553137048188,
+            "verdict": "FAIL",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 3.0,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "tree-distributed-light",
+        "verdict": "FAIL",
+        "why": "v_under_far_V = -1.62804 is not >= -0.5 (TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit); n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing)",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 2.87656067363609,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 2.6324290608220355,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2724498028126625,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.030935264720606537,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2773313577604886,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.0314627743677537,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 4.5260328022169505,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": -1.6280436257148507,
+            "verdict": "FAIL",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 3.0,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "tree-distributed-light-1ns-edge",
+        "verdict": "FAIL",
+        "why": "v_under_far_V = -1.65068 is not >= -0.5 (TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit); n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing)",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 2.5709007939662123,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 2.4032449940101936,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2597998493569995,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.04503074874836046,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2666602529831033,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.04581173392043198,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 4.552587729393433,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": -1.6506755942614657,
+            "verdict": "FAIL",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 3.0,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "tree-lumped-worst",
+        "verdict": "PASS",
+        "why": "10 assert(s) evaluated, all held; 14 measurement(s) read",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 42.85496793486863,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 33.99748166882874,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.300000000058499,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.007545209005941296,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.3000000000824343,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.00754520900645466,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 3.3000000000824365,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": 0.007545209005792438,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "r6-33-worst",
+        "verdict": "FAIL",
+        "why": "n_cross_vih = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing)",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 72.37745649245511,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 70.12496817152112,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.289798768467894,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.025049089929918732,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2911613561348445,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.02720051567589637,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 3.3275929262326334,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": -0.039444031489205195,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 3.0,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "r6-33-nominal",
+        "verdict": "FAIL",
+        "why": "n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing)",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 30.866504620693707,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 30.321245113675037,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2899056917528284,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.02356003203307805,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.288928719038172,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.028968016034327124,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 3.3692745097787715,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": -0.09045635035773263,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 3.0,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "r6-33-light",
+        "verdict": "PASS",
+        "why": "10 assert(s) evaluated, all held; 14 measurement(s) read",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 9.29371452162716,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 8.769604643878537,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2811010426393405,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.02284106309097579,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2871932285372636,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.02539116467532795,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 3.3723351754935713,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": -0.10511953699480657,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "r6-100-light",
+        "verdict": "FAIL",
+        "why": "n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing)",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 40.83837933254671,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 40.4484333015648,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2875056597901677,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.018722070988253132,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2929866671865375,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.02086400117358045,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 3.3239626573336314,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": -0.016224324782691875,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 3.0,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "r6-100-worst",
+        "verdict": "FAIL",
+        "why": "t_rise_far_ns = 179.183 is not <= 100 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge); t_fall_far_ns = 168.591 is not <= 100 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall)",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 179.18282366092706,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 168.59050716074393,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.282940816290904,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.024605532018783603,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.2924273093955314,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.03902980436647078,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 3.3115845651542486,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": -0.007800075383532726,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "r6-150-worst",
+        "verdict": "FAIL",
+        "why": "t_rise_far_ns = 251.075 is not <= 100 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge); t_fall_far_ns = 250.224 is not <= 100 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall); n_cross_vil = 3 is not == 1 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing)",
+        "asserts": [
+          {
+            "name": "t_rise_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 251.07487683469267,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: 10-90 % rise at most 100 ns, which is 10 % of a 1000 ns bit. Slower and the sample point moves into the edge"
+          },
+          {
+            "name": "t_fall_far_ns",
+            "op": "<=",
+            "expect": 100.0,
+            "actual": 250.22407472281688,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the same on fall"
+          },
+          {
+            "name": "v_high_sample_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.245415534639649,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the level at the sample point is the one the servo's UART turns into a bit"
+          },
+          {
+            "name": "v_low_sample_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.05606351684078144,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: the same for a zero"
+          },
+          {
+            "name": "v_high_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.28854848319505,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: below 2 V the servo is not guaranteed to read a one"
+          },
+          {
+            "name": "v_low_far_V",
+            "op": "<=",
+            "expect": 0.45,
+            "actual": 0.08303546769026202,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: above 0.45 V the servo is not guaranteed to read a zero. This is far stricter than LVC's own 0.8 V and it is the servo that has to read the bus"
+          },
+          {
+            "name": "v_over_far_V",
+            "op": "<=",
+            "expect": 5.0,
+            "actual": 3.3068827873640436,
+            "verdict": "PASS",
+            "why": "Feetech HD-1910-C001 PRODUCT SPECIFICATION edition A/0 dated 2026-09-07, research/hd1910-servo-2026-09-17/, page 7/7 section 12 'Interface Definition', control signal parameter table: 5 V is the top of the stated signal-high range"
+          },
+          {
+            "name": "v_under_far_V",
+            "op": ">=",
+            "expect": -0.5,
+            "actual": 0.00743995932286967,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf), section 5.1: VI minimum -0.5 V. Below it the input clamp conducts and the gate's own rating is the limit"
+          },
+          {
+            "name": "n_cross_vih",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 1.0,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          },
+          {
+            "name": "n_cross_vil",
+            "op": "==",
+            "expect": 1.0,
+            "actual": 3.0,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: no re-crossing"
+          }
+        ]
+      },
+      {
+        "circuit": "auto-mode-passive-rise",
+        "verdict": "FAIL",
+        "why": "t_to_vih_ns = 609.792 is not <= 250 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the passive rising edge has to reach 2.0 V inside 250 ns. Longer and the first bit after a turnaround is read as a zero)",
+        "asserts": [
+          {
+            "name": "t_to_vih_ns",
+            "op": "<=",
+            "expect": 250.0,
+            "actual": 609.7922688539526,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the passive rising edge has to reach 2.0 V inside 250 ns. Longer and the first bit after a turnaround is read as a zero"
+          }
+        ]
+      },
+      {
+        "circuit": "pin7-passive-rise",
+        "verdict": "FAIL",
+        "why": "t_to_vih_ns = 6234.48 is not <= 250 (electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the passive rising edge has to reach 2.0 V inside 250 ns. Longer and the first bit after a turnaround is read as a zero)",
+        "asserts": [
+          {
+            "name": "t_to_vih_ns",
+            "op": "<=",
+            "expect": 250.0,
+            "actual": 6234.477410786595,
+            "verdict": "FAIL",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the passive rising edge has to reach 2.0 V inside 250 ns. Longer and the first bit after a turnaround is read as a zero"
+          }
+        ]
+      },
+      {
+        "circuit": "pin7-release-hold",
+        "verdict": "PASS",
+        "why": "2 assert(s) evaluated, all held; 3 measurement(s) read",
+        "asserts": [
+          {
+            "name": "v_hold_far_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.300000000101462,
+            "verdict": "PASS",
+            "why": "electronics/robot-hat-revb/DESIGN.md section 6.2, pass limits: the line has to hold a one through the turnaround or the servo sees a framing error"
+          },
+          {
+            "name": "v_hold_hat_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.300000000101462,
+            "verdict": "PASS",
+            "why": "U3 passes the bus to the RK3566's RX pin. A sag here is a false start bit in the kernel's UART"
+          }
+        ]
+      },
+      {
+        "circuit": "reply-from-servo-29r",
+        "verdict": "PASS",
+        "why": "4 assert(s) evaluated, all held; 6 measurement(s) read",
+        "asserts": [
+          {
+            "name": "v_over_hat_V",
+            "op": "<=",
+            "expect": 5.5,
+            "actual": 3.610677086490534,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf): 'Inputs accept voltages to 5.5V'. Past it the input protection conducts"
+          },
+          {
+            "name": "v_high_hat_V",
+            "op": ">=",
+            "expect": 2.0,
+            "actual": 3.296650947413054,
+            "verdict": "PASS",
+            "why": "below VIH the RX buffer's output is undefined and the kernel's UART reads noise"
+          },
+          {
+            "name": "v_low_hat_V",
+            "op": "<=",
+            "expect": 0.8,
+            "actual": 0.013491141031139749,
+            "verdict": "PASS",
+            "why": "above VIL the same, on the other rail"
+          },
+          {
+            "name": "slew_hat_ns_per_V",
+            "op": "<=",
+            "expect": 10.0,
+            "actual": 4.539238248260772,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf) section 5.3. A CMOS input crossing its threshold slower than this can oscillate while it crosses, and one oscillation is one false byte"
+          }
+        ]
+      },
+      {
+        "circuit": "contention-22r-r6-0",
+        "verdict": "FAIL",
+        "why": "i_buffer_mA = 63.2723 is not <= 50 (TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf) section 5.1: 50 mA is the absolute maximum continuous output current. Past it the part is out of warranty for as long as the clash lasts)",
+        "asserts": [
+          {
+            "name": "i_buffer_mA",
+            "op": "<=",
+            "expect": 50.0,
+            "actual": 63.27230215792618,
+            "verdict": "FAIL",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf) section 5.1: 50 mA is the absolute maximum continuous output current. Past it the part is out of warranty for as long as the clash lasts"
+          }
+        ]
+      },
+      {
+        "circuit": "contention-22r-r6-33",
+        "verdict": "PASS",
+        "why": "1 assert(s) evaluated, all held; 3 measurement(s) read",
+        "asserts": [
+          {
+            "name": "i_buffer_mA",
+            "op": "<=",
+            "expect": 50.0,
+            "actual": 38.70932782370971,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf) section 5.1: 50 mA is the absolute maximum continuous output current. Past it the part is out of warranty for as long as the clash lasts"
+          }
+        ]
+      },
+      {
+        "circuit": "contention-22r-r6-150",
+        "verdict": "PASS",
+        "why": "1 assert(s) evaluated, all held; 3 measurement(s) read",
+        "asserts": [
+          {
+            "name": "i_buffer_mA",
+            "op": "<=",
+            "expect": 50.0,
+            "actual": 16.28889430715255,
+            "verdict": "PASS",
+            "why": "TI SN74LVC1G126 datasheet SCES224S, revised August 2026, fetched to research/ti-lvc1g-buffers-2026-09-18/sn74lvc1g126-SCES224.pdf (sha256 c73611ec...89cadf) section 5.1: 50 mA is the absolute maximum continuous output current. Past it the part is out of warranty for as long as the clash lasts"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+$ /opt/homebrew/bin/ngspice -b -r cont-emf66-rint250.raw cont-emf66-rint250.cir
+exit 0  0.017 s
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * servo power path at one operating point, cont
+
+binary raw file "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/sim/out/spice-servo-power/cont-emf66-rint250.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 26  
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vcell                                      6.6
+vcellb                                     6.6
+vpack                                0.0305584
+vstar                                 -0.10083
+vlegs                                -0.219995
+glegs                                 0.119165
+vhead                                -0.181863
+ghat                                 0.0941683
+vhatin                                 -0.2007
+hgs                                          0
+j3v                                  -0.195363
+j4v                                  -0.198155
+j4term                               -0.211655
+f1a                                  -0.209709
+f1b                                  -0.784708
+u1vin                                -0.805454
+u1in                                 -0.805454
+vbench                               -0.305824
+vheadd                               -0.276031
+ehead_diff#branch                            0
+ebench_diff#branch                           0
+vhatfeed#branch                        12.7778
+vhatgnd#branch                         12.0483
+vipack#branch                          26.2778
+vcell#branch                          -26.2778
+
+
+No. of Data Rows : 208
+
+Total analysis time (seconds) = 0.001292
+
+Total elapsed time (seconds) = 0.006 
+
+Total DRAM available = 8192.000 MB.
+DRAM currently available = 1531.734 MB.
+Maximum ngspice program size =   10.031 MB.
+Current ngspice program size =   10.031 MB.
+

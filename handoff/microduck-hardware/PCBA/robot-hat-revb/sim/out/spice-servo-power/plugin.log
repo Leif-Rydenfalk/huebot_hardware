@@ -1,0 +1,28 @@
+$ /opt/homebrew/bin/ngspice -b -r plugin.raw plugin.cir
+exit 0  0.031 s
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * hat plug-in onto a charged star
+
+binary raw file "/Users/leifrydenfalk/dev/ce-workshop/ce-designs/microduck/electronics/robot-hat-revb/sim/out/spice-servo-power/plugin.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 13  
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 4031
+
+Total analysis time (seconds) = 0.010206
+
+Total elapsed time (seconds) = 0.016 
+
+Total DRAM available = 8192.000 MB.
+DRAM currently available = 1487.922 MB.
+Maximum ngspice program size =    9.922 MB.
+Current ngspice program size =    9.922 MB.
+
