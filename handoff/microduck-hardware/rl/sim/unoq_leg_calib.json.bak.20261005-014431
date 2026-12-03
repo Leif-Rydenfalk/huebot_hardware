@@ -1,0 +1,260 @@
+{
+ "what": "left-leg servo map for sim/unoq_leg_real.py; null = not measured, joint runs in sim only",
+ "counts_per_rad": 651.8986469044033,
+ "counts_per_rad_source": "HD-1910 spec 12 bit / 360 deg, ASSUMED until a protractor photo",
+ "joints": {
+  "left_hip_yaw": {
+   "id": null,
+   "sign": 1,
+   "zero_count": null,
+   "zero_pose": "STAND",
+   "id_source": null,
+   "zero_source": null
+  },
+  "left_hip_roll": {
+   "id": null,
+   "sign": 1,
+   "zero_count": null,
+   "zero_pose": "STAND",
+   "id_source": null,
+   "zero_source": null
+  },
+  "left_hip_pitch": {
+   "id": 22,
+   "sign": -1,
+   "zero_count": 1259,
+   "zero_pose": "INIT",
+   "id_source": "Leif 18:01 'Then this isnt the knee. this is the hip!' with only it on the adapter (scan {23,100}); re-IDed 23 -> 22 18:02 CST, 30/30 clean at 22",
+   "zero_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source); replaces a STAND zero taken from a hand-held pose that was +30.0 deg from DEFAULT_POSE on this joint",
+   "confirmed": "confirmed by hand-turn 18:07 CST (10:07:19-22Z), whole leg: id 22 swung 874 counts, 23 <= 156 (thigh swing jostles the knee), 24 <= 39; plus Leif 18:01 naming it alone on the bus",
+   "sign_status": "-1 MEASURED from two hand-set poses (flat foot), 2026-10-05 01:38:52",
+   "hand_range_counts": [
+    747,
+    1771
+   ],
+   "hand_range_source": "zero +/- 45 deg (512 counts): covers the policy's 100 % targets (hip -34..-1, knee -33..+39, ankle +7..+33 deg from the dry run) and keeps the knee off the encoder wrap; Leif's casual turns were not full range",
+   "zero_confirmed": "Leif 18:29 'no it looks good.' after the leg was driven to the stored zero and held (all within 1 count, 10:28:12Z)",
+   "count_at_default_pose": 1558,
+   "sign_evidence": {
+    "init_counts": 1259,
+    "stand_counts": 1899,
+    "delta_counts": 640,
+    "deg_at_stand": -56.2,
+    "why": "flat foot: +1*hip_pitch -1*knee +1*ankle = -0.192 rad (-11.0 deg), the closest of 8 sign combinations; next best 11.0 deg",
+    "init_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
+    "stand_source": {
+     "file": "evidence/pose-stand.json",
+     "t": "2026-10-04 21:09:07",
+     "who": "foreman/microduck-assembly.34"
+    },
+    "assumes": "the INIT pose really was 0 rad on these joints and the hand-held stand really had the foot flat"
+   }
+  },
+  "left_knee": {
+   "id": 23,
+   "sign": 1,
+   "zero_count": 1195,
+   "zero_pose": "INIT",
+   "id_source": "17:43 setid_noisy write to id 1 renumbered hip AND knee to 23; hip then moved 23->22 (18:02); whole leg 18:03 scan {22,23,24,100} 30/30 clean",
+   "zero_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source); replaces a STAND zero taken from a hand-held pose that was +26.4 deg from DEFAULT_POSE on this joint",
+   "confirmed": "confirmed by hand-turn 18:05 CST (10:05:25-36Z): Leif 'i just turned the knee'; id 23 swung up to 1743 counts, id 22 0, id 24 <= 80 (jostle); out/unoq-leg/turncheck.jsonl",
+   "disputed": null,
+   "sign_status": "+1 MEASURED from two hand-set poses (flat foot), 2026-10-05 01:38:52",
+   "hand_range_counts": [
+    683,
+    1707
+   ],
+   "hand_range_source": "zero +/- 45 deg (512 counts): covers the policy's 100 % targets (hip -34..-1, knee -33..+39, ankle +7..+33 deg from the dry run) and keeps the knee off the encoder wrap; Leif's casual turns were not full range",
+   "zero_confirmed": "Leif 18:29 'no it looks good.' after the leg was driven to the stored zero and held (all within 1 count, 10:28:12Z)",
+   "count_at_default_pose": 1192,
+   "sign_evidence": {
+    "init_counts": 1195,
+    "stand_counts": 1492,
+    "delta_counts": 297,
+    "deg_at_stand": 26.1,
+    "why": "flat foot: +1*hip_pitch -1*knee +1*ankle = -0.192 rad (-11.0 deg), the closest of 8 sign combinations; next best 11.0 deg",
+    "init_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
+    "stand_source": {
+     "file": "evidence/pose-stand.json",
+     "t": "2026-10-04 21:09:07",
+     "who": "foreman/microduck-assembly.34"
+    },
+    "assumes": "the INIT pose really was 0 rad on these joints and the hand-held stand really had the foot flat"
+   }
+  },
+  "left_ankle": {
+   "id": 24,
+   "sign": 1,
+   "zero_count": 1229,
+   "zero_pose": "INIT",
+   "id_source": "Leif 17:19 'now the ankle and adapter is connected together'; bus = [2,100]; re-IDed 2->24 (Pollen left_ankle) 2026-10-03 17:20 CST, 30/30 clean at 24",
+   "zero_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source); replaces a STAND zero taken from a hand-held pose that was +45.4 deg from DEFAULT_POSE on this joint",
+   "confirmed": "confirmed by hand-turn 18:07 CST (10:07:14-17Z), whole leg on the bus: id 24 swung 579 counts, 22 and 23 = 0; earlier 17:54 turn agrees",
+   "sign_status": "+1 MEASURED from two hand-set poses (flat foot), 2026-10-05 01:38:52",
+   "hand_range_counts": [
+    717,
+    1741
+   ],
+   "hand_range_source": "zero +/- 45 deg (512 counts): covers the policy's 100 % targets (hip -34..-1, knee -33..+39, ankle +7..+33 deg from the dry run) and keeps the knee off the encoder wrap; Leif's casual turns were not full range",
+   "zero_confirmed": "Leif 18:29 'no it looks good.' after the leg was driven to the stored zero and held (all within 1 count, 10:28:12Z)",
+   "count_at_default_pose": 1524,
+   "sign_evidence": {
+    "init_counts": 1229,
+    "stand_counts": 2041,
+    "delta_counts": 812,
+    "deg_at_stand": 71.4,
+    "why": "flat foot: +1*hip_pitch -1*knee +1*ankle = -0.192 rad (-11.0 deg), the closest of 8 sign combinations; next best 11.0 deg",
+    "init_source": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
+    "stand_source": {
+     "file": "evidence/pose-stand.json",
+     "t": "2026-10-04 21:09:07",
+     "who": "foreman/microduck-assembly.34"
+    },
+    "assumes": "the INIT pose really was 0 rad on these joints and the hand-held stand really had the foot flat"
+   }
+  }
+ },
+ "pollen_design_ids": {
+  "left_hip_yaw": 20,
+  "left_hip_roll": 21,
+  "left_hip_pitch": 22,
+  "left_knee": 23,
+  "left_ankle": 24
+ },
+ "pollen_design_ids_source": "electronics/bringup-2026-09-25/firmware/src/model.rs JOINT_IDS (Pollen numbering)",
+ "sign_source": {
+  "what": "leg joint signs derived from two hand-set poses, flat-foot constraint",
+  "tool": "servo-bus-control/tools/sign_from_poses.py",
+  "when": "2026-10-05 01:38:52",
+  "stand_pose": {
+   "file": "evidence/pose-stand.json",
+   "t": "2026-10-04 21:09:07",
+   "who": "foreman/microduck-assembly.34"
+  },
+  "init_pose": "Leif 2026-10-03 18:07 CST 'now i have them all in zero position'; torque off, median of 40 reads, spread 0 counts (unoq_leg_calib.json zero_source)",
+  "sides": {
+   "left": {
+    "signs": [
+     -1,
+     1,
+     1
+    ],
+    "residual_rad": -0.19174759848570516,
+    "why": "flat foot: +1*hip_pitch -1*knee +1*ankle = -0.192 rad (-11.0 deg), the closest of 8 sign combinations; next best 11.0 deg",
+    "joints": [
+     {
+      "joint": "left_hip_pitch",
+      "id": 22,
+      "init": 1259,
+      "stand": 1899,
+      "delta_counts": 640,
+      "foot_pitch_coeff": 1,
+      "sign": -1,
+      "rad_at_stand": -0.9817,
+      "deg_at_stand": -56.2,
+      "default_pose_rad": -0.4579
+     },
+     {
+      "joint": "left_knee",
+      "id": 23,
+      "init": 1195,
+      "stand": 1492,
+      "delta_counts": 297,
+      "foot_pitch_coeff": -1,
+      "sign": 1,
+      "rad_at_stand": 0.4556,
+      "deg_at_stand": 26.1,
+      "default_pose_rad": -0.0049
+     },
+     {
+      "joint": "left_ankle",
+      "id": 24,
+      "init": 1229,
+      "stand": 2041,
+      "delta_counts": 812,
+      "foot_pitch_coeff": 1,
+      "sign": 1,
+      "rad_at_stand": 1.2456,
+      "deg_at_stand": 71.4,
+      "default_pose_rad": 0.453
+     }
+    ]
+   },
+   "right": {
+    "signs": null,
+    "residual_rad": null,
+    "why": "CANNOT DETERMINE: no INIT count for right_hip_pitch, right_knee, right_ankle, so there is no second point to difference against",
+    "joints": [
+     {
+      "joint": "right_hip_pitch",
+      "id": 112,
+      "init": null,
+      "stand": 4062,
+      "delta_counts": null,
+      "foot_pitch_coeff": -1
+     },
+     {
+      "joint": "right_knee",
+      "id": 13,
+      "init": null,
+      "stand": 3260,
+      "delta_counts": null,
+      "foot_pitch_coeff": 1
+     },
+     {
+      "joint": "right_ankle",
+      "id": 14,
+      "init": null,
+      "stand": 1345,
+      "delta_counts": null,
+      "foot_pitch_coeff": -1
+     }
+    ]
+   }
+  },
+  "home_counts": {
+   "left_hip_pitch": {
+    "id": 22,
+    "zero_count_at_0rad": 1259,
+    "count_at_default_pose": 1558,
+    "hand_stand_count": 1899,
+    "error_in_hand_stand_counts": 341,
+    "error_in_hand_stand_deg": 30.0
+   },
+   "left_knee": {
+    "id": 23,
+    "zero_count_at_0rad": 1195,
+    "count_at_default_pose": 1192,
+    "hand_stand_count": 1492,
+    "error_in_hand_stand_counts": 300,
+    "error_in_hand_stand_deg": 26.4
+   },
+   "left_ankle": {
+    "id": 24,
+    "zero_count_at_0rad": 1229,
+    "count_at_default_pose": 1524,
+    "hand_stand_count": 2041,
+    "error_in_hand_stand_counts": 517,
+    "error_in_hand_stand_deg": 45.4
+   }
+  },
+  "not_constrained": {
+   "joints": [
+    "left_hip_roll",
+    "left_hip_yaw",
+    "right_hip_roll",
+    "right_hip_yaw"
+   ],
+   "why": "hip yaw turns about world z and hip roll about world x, so neither changes the foot's PITCH; a flat foot constrains them not at all. They stay '+1 ASSUMED'. What settles them: one frame of the camera per joint while it is driven +-300 counts, or an IMU roll/yaw read with the opposite leg held."
+  }
+ },
+ "adapter": {
+  "id": 100,
+  "never_commanded": true,
+  "what": "Leif's connector/adapter servo between the controller cable and the leg chain, not part of the leg (Leif 16:58)",
+  "id_source": "was id 3; Leif 17:08 'only the so-called adapter servo is connected, change its ID'; full ping scan showed only id 3; re-IDed 3->100 2026-10-03 17:10 CST (unlock 55, id 5, lock), read back 30/30 clean at 100, scan [100]",
+  "why_100": "outside Pollen joint ids 10-14/20-24/30-34 and IMU 200 (firmware/src/model.rs)"
+ },
+ "knee_wrap_note": "knee full range crosses the encoder wrap: present position read 3291..4713 then 33040 (sign bit = -272) and 73 (09:55:17-23Z). Position must be decoded sign-magnitude and the zero chosen so the commanded range does not cross the wrap.",
+ "signs_measured": true
+}
