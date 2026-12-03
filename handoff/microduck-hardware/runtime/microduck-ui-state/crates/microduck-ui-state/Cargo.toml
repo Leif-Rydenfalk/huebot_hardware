@@ -1,0 +1,11 @@
+[package]
+name = "microduck-ui-state"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+microduck-ui-state-api = { path = "../microduck-ui-state-api" }
+state-store-api = { git = "https://github.com/Leif-Rydenfalk/state-store-cell", rev = "05da21cac13723ed1523ec73fcb3d1f31dda1991" }
+ce-wire = { git = "https://github.com/Leif-Rydenfalk/rust-stack", rev = "8d3ae1f4562dc3c5ae4a3873e21f9f8f272db918" }
+ce-gate = { git = "https://github.com/Leif-Rydenfalk/rust-stack", rev = "8d3ae1f4562dc3c5ae4a3873e21f9f8f272db918" }
+tokio = { version = "1", features = ["rt", "rt-multi-thread", "macros", "net", "time", "sync"] }

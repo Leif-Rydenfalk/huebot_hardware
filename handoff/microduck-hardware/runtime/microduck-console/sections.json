@@ -1,0 +1,269 @@
+{
+  "_about": "Every page of the Microduck app group (microduck.console). href is the path on apps.ce-net.com (or a full https URL); local is where this Mac reaches it, and the server probes it for the live dot. doc/<root>/<path> pages are rendered by server.py from the design repos. Edit here, no code change needed. foreman/microduck-assembly.2, goal 77.",
+  "sections": [
+    {
+      "id": "servos",
+      "title": "Servos",
+      "live": "servos",
+      "blurb": "Every servo on the bus: angle, temperature, voltage, load, current, and the wave and stop controls.",
+      "links": [
+        {
+          "title": "Servo live page: metrics and controls",
+          "href": "servos/",
+          "local": "servos/",
+          "note": "Uno Q bus bridge, 1 Mbit/s, IDs 1 to 3"
+        },
+        {
+          "title": "Uno Q bus bring-up log, 2026-10-02",
+          "href": "doc/microduck/electronics/bringup-2026-10-02-unoq-bus/README.md",
+          "note": "first reply, 90 degree move, three-servo wave"
+        },
+        {
+          "title": "Servo test, 2026-10-01",
+          "href": "doc/microduck/docs/SERVO-TEST-LEIF-2026-10-01.md"
+        },
+        {
+          "title": "Servo guide",
+          "href": "/cad/microduck/electronics/SERVO-GUIDE-2026-09-29.html",
+          "local": "http://cad.localhost:8790/microduck/electronics/SERVO-GUIDE-2026-09-29.html"
+        },
+        {
+          "title": "Servo controller board",
+          "href": "/cad/microduck/electronics/SERVO-CONTROLLER-BOARD-2026-09-28.html",
+          "local": "http://cad.localhost:8790/microduck/electronics/SERVO-CONTROLLER-BOARD-2026-09-28.html"
+        },
+        {
+          "title": "servo.bus-over-wifi: ESP32 bus bridge",
+          "href": "doc/servo-wifi/README.md",
+          "note": "the Wi-Fi bus path, built 2026-09-28"
+        }
+      ]
+    },
+    {
+      "id": "feeds",
+      "title": "Live feeds",
+      "live": "feeds",
+      "blurb": "What is streaming right now: the servo encoders, the cameras on camera.stream, the print farm cameras.",
+      "links": [
+        {
+          "title": "Servo encoders, live",
+          "href": "servos/",
+          "local": "servos/api/state"
+        },
+        {
+          "title": "Print farm cameras (Microduck parts)",
+          "href": "/print-farm/",
+          "local": "http://127.0.0.1:8770/"
+        },
+        {
+          "title": "Camera stream status",
+          "href": "camera-status",
+          "local": "http://127.0.0.1:8743/api/cameras",
+          "note": "cameras on this Mac; listed live above"
+        }
+      ]
+    },
+    {
+      "id": "connections",
+      "title": "Controllers and connections",
+      "live": "connections",
+      "blurb": "The boards between the Mac and the servos, and whether each answers now.",
+      "links": [
+        {
+          "title": "Uno Q bench guide",
+          "href": "/cad/microduck/docs/UNOQ-BENCH-LEIF-2026-10-01.html",
+          "local": "http://cad.localhost:8790/microduck/docs/UNOQ-BENCH-LEIF-2026-10-01.html"
+        },
+        {
+          "title": "Uno Q app: microduck-bus-servo",
+          "href": "doc/microduck/electronics/bringup-2026-10-02-unoq-bus/app/app.yaml"
+        },
+        {
+          "title": "URT-2 servo bench, Leif's copy",
+          "href": "/cad/microduck/electronics/URT2-SERVO-BENCH-LEIF-2026-09-30.html",
+          "local": "http://cad.localhost:8790/microduck/electronics/URT2-SERVO-BENCH-LEIF-2026-09-30.html"
+        },
+        {
+          "title": "Two boards, rev C",
+          "href": "doc/microduck/electronics/TWO-BOARDS-REV-C.md"
+        },
+        {
+          "title": "Electronics and software",
+          "href": "/cad/microduck/docs/ELECTRONICS-AND-SOFTWARE.html",
+          "local": "http://cad.localhost:8790/microduck/docs/ELECTRONICS-AND-SOFTWARE.html"
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "title": "Assembly instructions",
+      "blurb": "Build it: the step book with timers and voice notes, the 3D tutorial, the CAD.",
+      "links": [
+        {
+          "title": "Assembly guide: 46 steps, timers, voice notes",
+          "href": "/assembly-guide/",
+          "local": "http://assembly-guide.localhost:8790/"
+        },
+        {
+          "title": "Microduck V1 tutorial in 3D",
+          "href": "/assembly-guide/#/p/tutorial-microduck",
+          "local": "http://assembly-guide.localhost:8790/"
+        },
+        {
+          "title": "Microduck production line: stations, runs, 3D floor",
+          "href": "/ocean/?doc=f2aa224980a7",
+          "local": "http://ocean.localhost:8790/?doc=f2aa224980a7",
+          "note": "the old Follow a Microduck sim lives here now"
+        },
+        {
+          "title": "Build book",
+          "href": "/cad/microduck/BUILD-BOOK.html",
+          "local": "http://cad.localhost:8790/microduck/BUILD-BOOK.html"
+        },
+        {
+          "title": "Assembly guide (printable)",
+          "href": "/cad/microduck/ASSEMBLY-GUIDE.html",
+          "local": "http://cad.localhost:8790/microduck/ASSEMBLY-GUIDE.html"
+        },
+        {
+          "title": "CAD repository",
+          "href": "/cad/microduck/",
+          "local": "http://cad.localhost:8790/microduck/INDEX.html"
+        }
+      ]
+    },
+    {
+      "id": "electronics",
+      "title": "Electronics and wiring",
+      "blurb": "How every wire goes, from the battery to the last servo, and to the phone.",
+      "links": [
+        {
+          "title": "Uno Q + URT-2 wiring in 3D, 2026-10-01",
+          "href": "/cad/microduck/electronics/URT2-ARDUINO-WIRING-2026-10-01-1535.html",
+          "local": "http://cad.localhost:8790/microduck/electronics/URT2-ARDUINO-WIRING-2026-10-01-1535.html",
+          "note": "the 09-30 guide has D0/D1 the wrong way round; this bus works crossed"
+        },
+        {
+          "title": "Phone wiring, 2026-10-02",
+          "href": "/cad/microduck/electronics/MICRODUCK-PHONE-WIRING-2026-10-02.html",
+          "local": "http://cad.localhost:8790/microduck/electronics/MICRODUCK-PHONE-WIRING-2026-10-02.html"
+        },
+        {
+          "title": "Servo wiring render",
+          "href": "/cad/microduck/electronics/SERVO-WIRING-RENDER-2026-09-29.html",
+          "local": "http://cad.localhost:8790/microduck/electronics/SERVO-WIRING-RENDER-2026-09-29.html"
+        },
+        {
+          "title": "Electronics datasheet",
+          "href": "/cad/microduck/docs/ELECTRONICS-DATASHEET-2026-09-23.html",
+          "local": "http://cad.localhost:8790/microduck/docs/ELECTRONICS-DATASHEET-2026-09-23.html"
+        },
+        {
+          "title": "Chip setup wiring",
+          "href": "/cad/microduck/docs/CHIP-SETUP-WIRING-LEIF-2026-09-30.html",
+          "local": "http://cad.localhost:8790/microduck/docs/CHIP-SETUP-WIRING-LEIF-2026-09-30.html"
+        },
+        {
+          "title": "Block diagram",
+          "href": "/cad/microduck/electronics/1-block-diagram.svg",
+          "local": "http://cad.localhost:8790/microduck/electronics/1-block-diagram.svg"
+        }
+      ]
+    },
+    {
+      "id": "parts",
+      "title": "Parts",
+      "blurb": "What to buy, what to print, what is in each bag.",
+      "links": [
+        {
+          "title": "Bill of materials",
+          "href": "/cad/microduck/docs/BOM.html",
+          "local": "http://cad.localhost:8790/microduck/docs/BOM.html"
+        },
+        {
+          "title": "Parts list",
+          "href": "/cad/microduck/docs/PARTS.html",
+          "local": "http://cad.localhost:8790/microduck/docs/PARTS.html"
+        },
+        {
+          "title": "Fasteners",
+          "href": "/cad/microduck/FASTENERS.html",
+          "local": "http://cad.localhost:8790/microduck/FASTENERS.html"
+        },
+        {
+          "title": "Mechanical buy list",
+          "href": "/cad/microduck/docs/BUY-LIST-MECHANICAL-2026-09-26.html",
+          "local": "http://cad.localhost:8790/microduck/docs/BUY-LIST-MECHANICAL-2026-09-26.html"
+        },
+        {
+          "title": "Shops near Black Ark",
+          "href": "/cad/microduck/docs/SHOPS-NEAR-BLACK-ARK-2026-09-28.html",
+          "local": "http://cad.localhost:8790/microduck/docs/SHOPS-NEAR-BLACK-ARK-2026-09-28.html"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Training and simulation",
+      "blurb": "The MuJoCo model built from our CAD, and Pollen's training code running on it.",
+      "links": [
+        {
+          "title": "Simulation: videos and results",
+          "href": "/cad/microduckling/simulation/",
+          "local": "http://cad.localhost:8790/microduckling/simulation/index.html"
+        },
+        {
+          "title": "Training (PPO trials)",
+          "href": "doc/microduckling/simulation/rl/TRAINING.md"
+        },
+        {
+          "title": "Pollen bridge: microduck_rl on our model",
+          "href": "doc/microduckling/simulation/pollen-bridge/README.md",
+          "note": "trains a 61 -> 14 ONNX policy"
+        },
+        {
+          "title": "Model from the CAD (cad-mjcf)",
+          "href": "doc/microduckling/simulation/cad-mjcf/README.md"
+        },
+        {
+          "title": "What the simulation can do",
+          "href": "/cad/microduck/docs/SIM-CAPABILITY.html",
+          "local": "http://cad.localhost:8790/microduck/docs/SIM-CAPABILITY.html"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "title": "Open-source apps",
+      "blurb": "Upstream code we read and run, with the licence checked for each.",
+      "links": [
+        {
+          "title": "pollen-robotics/microduck (runtime, Apache-2.0)",
+          "href": "https://github.com/pollen-robotics/microduck"
+        },
+        {
+          "title": "pollen-robotics/microduck_rl (training, Apache-2.0)",
+          "href": "https://github.com/pollen-robotics/microduck_rl",
+          "note": "3D models are CC BY-NC-SA: read, never shipped"
+        },
+        {
+          "title": "Rhoban/bam (actuator model, Apache-2.0)",
+          "href": "https://github.com/Rhoban/bam"
+        },
+        {
+          "title": "Open Duck Mini (no licence file)",
+          "href": "https://github.com/apirrone/Open_Duck_Mini",
+          "note": "read only, no code copied"
+        },
+        {
+          "title": "Licences and pins we checked",
+          "href": "doc/microduckling/simulation/third-party/SOURCES.md"
+        },
+        {
+          "title": "Microduck replica study (fanhao375)",
+          "href": "doc/microduck/research/fetched/microduck-replica-fanhao375/README.en.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# One repo = one cell = one function (ce-fleet standards/a-cell-is-one-function.md). Made by cell.forge.
+# Contract: rust-stack docs/CELL-RECIPE.md (launch, depends_on, health, versions).
+[cell]
+api = "microduck.ui-state"
+kind = "ui-state"
+crate = "microduck-ui-state"
+args = ["serve"]
+# The lane that made this cell; error.report routes a crash here.
+owner = "foreman/lead.microduck-ce"
+# Cells this one calls, as <api>@<major>; the door starts them first, bottom-up.
+depends_on = ["state.store@2"]
+
+[launch]
+# The op the supervisor calls to decide the cell is up; it must answer within start_timeout_ms of the start.
+health = "HealthOp"
+start_timeout_ms = 5000
+# A crashed cell restarts with backoff from the first to the second value.
+restart_backoff_ms = [1000, 300000]
+
+[stamp]
+id = "cell:microduck.ui-state"
+kind = "cell"
+path = "cell.toml"
+updated_at = 2026-10-22T17:50:01Z
+version = "0.7"
+access = "internal"
+canonical_of = []
+duplicate_of = ""
+owner = "foreman/lead.microduck-ce"
+source_of_truth = "https://github.com/Leif-Rydenfalk/microduck-ui-state"
+stale_after = 180

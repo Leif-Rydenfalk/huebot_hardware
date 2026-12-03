@@ -1,0 +1,3 @@
+[workspace]
+resolver = "2"
+members = ["crates/microduck-ui-state-api", "crates/microduck-ui-state"]

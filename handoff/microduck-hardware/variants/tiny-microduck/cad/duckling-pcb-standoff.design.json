@@ -1,0 +1,21 @@
+{
+ "name": "duckling-pcb-standoff",
+ "family": "spacer",
+ "params": [
+  [
+   "od",
+   5
+  ],
+  [
+   "id",
+   2.2
+  ],
+  [
+   "h",
+   5
+  ]
+ ],
+ "process": "fdm-pla",
+ "qty": 4,
+ "role": "Lifts the main board off the tray floor for the parts on its bottom"
+}

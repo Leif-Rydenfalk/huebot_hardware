@@ -1,0 +1,37 @@
+{
+ "name": "duckling-battery-strap-bracket",
+ "family": "bracket",
+ "params": [
+  [
+   "width",
+   20
+  ],
+  [
+   "leg_a",
+   20
+  ],
+  [
+   "leg_b",
+   15
+  ],
+  [
+   "t",
+   2
+  ],
+  [
+   "fillet_r",
+   1.5
+  ],
+  [
+   "hole_d",
+   2.2
+  ],
+  [
+   "hole_margin",
+   4
+  ]
+ ],
+ "process": "fdm-pla",
+ "qty": 2,
+ "role": "Anchors the 2S pack strap in the trunk base"
+}

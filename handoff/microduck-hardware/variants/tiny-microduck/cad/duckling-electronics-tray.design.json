@@ -1,0 +1,53 @@
+{
+ "name": "duckling-electronics-tray",
+ "family": "enclosure",
+ "params": [
+  [
+   "board_w",
+   40
+  ],
+  [
+   "board_l",
+   50
+  ],
+  [
+   "inner_h",
+   14
+  ],
+  [
+   "wall",
+   1.6
+  ],
+  [
+   "floor",
+   1.6
+  ],
+  [
+   "clearance",
+   0.5
+  ],
+  [
+   "corner_r",
+   2
+  ],
+  [
+   "hole_d",
+   2.2
+  ],
+  [
+   "hole_inset",
+   3.5
+  ],
+  [
+   "usb_w",
+   10
+  ],
+  [
+   "usb_h",
+   4
+  ]
+ ],
+ "process": "fdm-pla",
+ "qty": 1,
+ "role": "Holds the 40x50 main board inside the trunk, with USB-C reachable"
+}

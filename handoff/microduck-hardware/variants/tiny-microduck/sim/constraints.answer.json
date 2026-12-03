@@ -1,0 +1,92 @@
+{
+ "verdict": "Sat",
+ "assignment": {
+  "battery": "lipo_2s_800",
+  "mcu": "esp32s3",
+  "reg": "buck_10a",
+  "servo": "mg90s_smart"
+ },
+ "holds": [
+  {
+   "id": "leif_thomas_servos",
+   "says": "Leif: use Thomas's converted small servos (drop this line to compare the reference servos)",
+   "ok": true,
+   "lhs": 1,
+   "cmp": ">=",
+   "rhs": 1,
+   "margin": 0,
+   "detail": "1 >= 1"
+  },
+  {
+   "id": "mass_cap",
+   "says": "servo set (12 x mass + 1.5 g board each if converted) + battery + mcu <= 400 g - 123 g fixed (frame 100, pcb 8, wiring 15); grams x10",
+   "ok": true,
+   "lhs": 2298,
+   "cmp": "<=",
+   "rhs": 2770,
+   "margin": 472,
+   "detail": "2298 <= 2770"
+  },
+  {
+   "id": "torque_margin_worst_joint",
+   "says": "1000 x stall torque (N\u00b7cm x10) >= 45 x total mass (g x10): mass x g x 2 cm x 1.5 dynamic x 1.5 safety; fixed 1230 x 45 = 55350 on the right",
+   "ok": true,
+   "lhs": 112590,
+   "cmp": ">=",
+   "rhs": 55350,
+   "margin": 57240,
+   "detail": "112590 >= 55350"
+  },
+  {
+   "id": "regulator_stall",
+   "says": "2 x all-servo stall mA <= 3 x regulator mA (2/3 of servos stalled at once)",
+   "ok": true,
+   "lhs": -14400,
+   "cmp": "<=",
+   "rhs": 0,
+   "margin": 14400,
+   "detail": "-14400 <= 0"
+  },
+  {
+   "id": "battery_peak_current",
+   "says": "3 x battery continuous mA >= 2 x all-servo stall mA",
+   "ok": true,
+   "lhs": 32400,
+   "cmp": ">=",
+   "rhs": 0,
+   "margin": 32400,
+   "detail": "32400 >= 0"
+  },
+  {
+   "id": "runtime_20min",
+   "says": "60 x mAh >= 20 min x average mA, as 3 x mAh - servo avg - mcu avg >= 0",
+   "ok": true,
+   "lhs": 480,
+   "cmp": ">=",
+   "rhs": 0,
+   "margin": 480,
+   "detail": "480 >= 0"
+  },
+  {
+   "id": "wifi_required",
+   "says": "The phone app needs Wi-Fi on the controller",
+   "ok": true,
+   "lhs": 1,
+   "cmp": ">=",
+   "rhs": 1,
+   "margin": 0,
+   "detail": "1 >= 1"
+  }
+ ],
+ "objective": 10200,
+ "optimal": true,
+ "found_by": "solver",
+ "candidates": [],
+ "backend": "constraint-solve-core 0.1.0 (finite domain: propagation + backtracking + branch and bound; conflict by deletion filter)",
+ "evidence": "checked: every holds row re-computed from the numbers by check.rs, independent of the search; it does not show the constraints are the right ones, and the inputs keep their own class",
+ "stats": {
+  "nodes": 3,
+  "solutions": 1,
+  "conflict_probes": 0
+ }
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "R1",
+  "text": "Use Thomas Lengyel's converted smart servos at every joint",
+  "value": 1,
+  "unit": "bool",
+  "source_or_assumption": "Leif's ask, verbatim"
+ },
+ {
+  "id": "R2",
+  "text": "Overall height of a scaled-down Microduck (about 0.6 x 26 cm)",
+  "value": 16,
+  "unit": "cm",
+  "source_or_assumption": "Assumption. Torque scales with roughly s^4; 0.6^4 is about 0.13, close to the MG90S/HD-1910 torque ratio"
+ },
+ {
+  "id": "R3",
+  "text": "Joint count: 5 per leg (hip yaw, hip roll, hip pitch, knee, ankle) plus neck pitch and head yaw, so the Microduck policy structure carries over",
+  "value": 12,
+  "unit": "servos",
+  "source_or_assumption": "Assumption, proposed. The existing concept B uses 6 SG90; Leif must choose (see human_needed)"
+ },
+ {
+  "id": "R4",
+  "text": "Total mass at most",
+  "value": 400,
+  "unit": "g",
+  "source_or_assumption": "Assumption, product target"
+ },
+ {
+  "id": "R5",
+  "text": "Worst-joint torque case: whole mass x g x 2 cm lever x 1.5 dynamic x 1.5 safety must be at or below servo stall torque",
+  "value": 4.5,
+  "unit": "cm effective lever",
+  "source_or_assumption": "Assumption; replace with MuJoCo joint torques once the model is scaled"
+ },
+ {
+  "id": "R6",
+  "text": "The servo rail regulator carries 2/3 of all servos stalling at once",
+  "value": 0.667,
+  "unit": "fraction",
+  "source_or_assumption": "Assumption"
+ },
+ {
+  "id": "R7",
+  "text": "Walking runtime per charge at least",
+  "value": 20,
+  "unit": "min",
+  "source_or_assumption": "Assumption, product target"
+ },
+ {
+  "id": "R8",
+  "text": "Wireless (Wi-Fi) control from the phone app, the same as Huey",
+  "value": 1,
+  "unit": "bool",
+  "source_or_assumption": "Assumption, from microduck-console / huey-app, which have phone faces"
+ },
+ {
+  "id": "R9",
+  "text": "Servo bus: one half-duplex TTL chain, STS-style IDs 10-14 / 20-24 / 30-31",
+  "value": 1000000,
+  "unit": "bit/s",
+  "source_or_assumption": "walking-robot-kit/docs/servos.md; Thomas's protocol not confirmed"
+ },
+ {
+  "id": "R10",
+  "text": "Servo rail voltage (the SG90/MG90S class is rated to about 6 V)",
+  "value": 6.0,
+  "unit": "V",
+  "source_or_assumption": "sg90-clone-market.md (4.8-6 V on most pages)"
+ },
+ {
+  "id": "R11",
+  "text": "The thigh link deflects no more than this under 2 g body load",
+  "value": 0.3,
+  "unit": "mm",
+  "source_or_assumption": "Assumption"
+ },
+ {
+  "id": "R12",
+  "text": "No published price and no 'open source' wording until Leif decides",
+  "value": 0,
+  "unit": "bool",
+  "source_or_assumption": "microduck-ce/PRODUCTION-PLAN.md rules"
+ }
+]

@@ -20,6 +20,8 @@ The open hardware of **Huebot** ("Huey"): a small duck-shaped biped by ce-net, b
 | [rl/](rl/) | MuJoCo simulation, ONNX policies, bench and analysis scripts |
 | [tools/make_3mf.py](tools/make_3mf.py) | Builds the 3MF project from an STL folder |
 | [skills/](skills/) | One `SKILL.md` per task |
+| [SUPPLIERS.md](SUPPLIERS.md), [docs/SUPPLIERS-CRM.md](docs/SUPPLIERS-CRM.md) | Suppliers with contacts, quotes, templates (private) |
+| [handoff/](handoff/README.md) | Full snapshot of the internal hardware repository: all files, orders, runtime, logs, plans |
 
 ## Skills: pick the task
 
@@ -42,6 +44,7 @@ When two files disagree, trust them in this order, then fix the stale one.
 | --- | --- |
 | What works today | [ROADMAP.md](ROADMAP.md) |
 | What to buy, cable lengths, screws | [BOM.md](BOM.md) |
+| Who sells it, at what price | [SUPPLIERS.md](SUPPLIERS.md), [docs/SUPPLIERS-CRM.md](docs/SUPPLIERS-CRM.md) |
 | Which parts to print | [structure/HUEBOT_V074_/](structure/HUEBOT_V074_/) and [docs/PRINTING.md](docs/PRINTING.md) |
 | Board parts | [PCBA/BOM/UnoQHatRevF-bom.csv](PCBA/BOM/UnoQHatRevF-bom.csv) and the KiCad files |
 | Joint order and default pose | [rl/sim/common.py](rl/sim/common.py) |
@@ -71,7 +74,7 @@ Anything under an `archive/` folder is history. Dated bench logs and READMEs des
 
 **Honesty.** Say what was checked: documentation only, simulation, bench, or real robot. A CAD or simulation pass is not a hardware pass. Do not fill gaps with guessed pinouts, part numbers or lengths.
 
-**Public repository.** No passwords, keys, network names, private contacts, quotes or personal data. Suppliers appear by company name and public website only.
+**Private repository.** Supplier contacts, quotes and order records are here ([SUPPLIERS.md](SUPPLIERS.md), [docs/SUPPLIERS-CRM.md](docs/SUPPLIERS-CRM.md), [handoff/](handoff/README.md)). Do not republish them or make the repository public without the owner's approval. Never add passwords or keys.
 
 **Licence.** CC BY-NC-SA 4.0 (non-commercial, share-alike). Keep the Pollen Robotics attribution: [LICENSING.md](LICENSING.md), [UPSTREAM.md](UPSTREAM.md).
 

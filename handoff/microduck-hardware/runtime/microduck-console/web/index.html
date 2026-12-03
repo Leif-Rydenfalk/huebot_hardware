@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Microduck</title>
+<style>
+:root{--bg:#f6f5f1;--fg:#1b1b19;--mut:#6c6b65;--card:#fff;--line:#e3e1da;--acc:#d9480f;--ok:#2b8a3e;--bad:#c92a2a;--idle:#adb5bd;--chip:#efede7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141413;--fg:#ecebe6;--mut:#9b9990;--card:#1e1e1c;--line:#33322d;--chip:#2a2a27}}
+:root[data-theme="dark"]{--bg:#141413;--fg:#ecebe6;--mut:#9b9990;--card:#1e1e1c;--line:#33322d;--chip:#2a2a27}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+a{color:inherit}
+header{padding:20px 16px 8px;max-width:1180px;margin:0 auto}
+h1{font-size:26px;margin:0;letter-spacing:-.01em}
+h1 b{color:var(--acc)}
+.sub{color:var(--mut);font-size:13px;margin-top:2px}
+nav.chips{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav.chips::-webkit-scrollbar{display:none}
+nav.chips a{flex:none;text-decoration:none;font-size:13px;padding:5px 11px;border-radius:999px;background:var(--chip);white-space:nowrap}
+nav.chips a .d{margin-right:5px}
+main{max-width:1180px;margin:0 auto;padding:12px 16px 48px}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin:4px 0 16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.tile .k{font-size:12px;color:var(--mut)}
+.tile .v{font-size:18px;font-weight:600;margin-top:2px;font-variant-numeric:tabular-nums}
+.tile .w{font-size:12px;color:var(--mut);margin-top:2px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 14px 6px;margin:0 0 14px;scroll-margin-top:52px}
+section h2{font-size:17px;margin:0;display:flex;align-items:center;gap:8px}
+section .blurb{color:var(--mut);font-size:13px;margin:2px 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+.grid section{margin:0}
+ul.links{list-style:none;margin:0;padding:0}
+ul.links li{border-top:1px solid var(--line)}
+ul.links a{display:flex;gap:10px;align-items:baseline;padding:9px 2px;text-decoration:none}
+ul.links a:hover .t{text-decoration:underline}
+ul.links .t{font-weight:500}
+ul.links .n{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.d{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--idle);flex:none;transform:translateY(-1px)}
+.d.ok{background:var(--ok)}.d.bad{background:var(--bad)}
+.ext{font-size:11px;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{text-align:right;padding:6px 8px;border-top:1px solid var(--line);white-space:nowrap}
+th{font-size:12px;color:var(--mut);font-weight:500;border-top:0}
+th:first-child,td:first-child{text-align:left}
+.tablewrap{overflow-x:auto;margin-bottom:10px}
+.btns{display:flex;gap:8px;margin:2px 0 10px;flex-wrap:wrap}
+button{font:inherit;font-size:14px;padding:7px 14px;border-radius:8px;border:1px solid var(--line);background:var(--chip);color:var(--fg);cursor:pointer}
+button.stop{background:var(--bad);border-color:var(--bad);color:#fff;font-weight:600}
+iframe{width:100%;height:560px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+details summary{cursor:pointer;color:var(--mut);font-size:13px;margin:4px 0 10px}
+.mut{color:var(--mut);font-size:12px}
+.feeds{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.feeds span{font-size:12px;padding:3px 8px;border-radius:6px;background:var(--chip)}
+footer{color:var(--mut);font-size:12px;text-align:center;padding:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1><b>Microduck</b> app group</h1>
+  <div class="sub" id="sub">Servos, live feeds, connections, assembly, wiring, parts, training and open source on one page.</div>
+</header>
+<nav class="chips" id="chips"></nav>
+<main>
+  <div class="strip" id="strip"></div>
+  <div id="sections"></div>
+</main>
+<footer id="foot">microduck.console · foreman/microduck-assembly</footer>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const PUBLIC = /(^|\.)ce-net\.com$/.test(location.hostname);
+let SECTIONS = [], STATUS = null;
+
+// a link's address for this viewer: apps.ce-net.com paths on the phone, this Mac's local address on the Mac
+function addr(l) {
+  const h = l.href;
+  if (/^https?:/.test(h) || !h.startsWith("/")) return h;           // external, or relative to this app
+  return PUBLIC ? h : (l.local || h);
+}
+function dot(r) { return `<span class="d ${r == null ? "" : r.ok ? "ok" : r.ok === false ? "bad" : ""}" title="${esc(r ? (r.ok ? `answers ${r.code} in ${r.ms} ms` : r.why || r.code) : "checking")}"></span>`; }
+
+function renderSections() {
+  $("chips").innerHTML = SECTIONS.map((s) => `<a href="#${s.id}"><span class="d" id="chip-${s.id}"></span>${esc(s.title)}</a>`).join("");
+  const card = (s) => `<section id="${s.id}"><h2>${esc(s.title)}</h2><div class="blurb">${esc(s.blurb || "")}</div>
+    ${s.live ? `<div id="live-${s.live}"></div>` : ""}
+    <ul class="links">${s.links.map((l, i) => `<li><a href="${esc(addr(l))}" ${/^https?:/.test(l.href) ? 'target="_blank" rel="noopener"' : ""}>
+      <span id="dot-${s.id}-${i}">${dot(null)}</span><span><span class="t">${esc(l.title)}</span>${/^https:\/\/github/.test(l.href) ? ' <span class="ext">GitHub</span>' : ""}
+      ${l.note ? `<span class="n">${esc(l.note)}</span>` : ""}</span></a></li>`).join("")}</ul></section>`;
+  const [servos, ...rest] = SECTIONS;
+  const pairs = [];
+  for (let i = 0; i < rest.length; i += 2) pairs.push(`<div class="grid" style="margin-bottom:14px">${card(rest[i])}${rest[i + 1] ? card(rest[i + 1]) : ""}</div>`);
+  $("sections").innerHTML = card(servos) + pairs.join("");
+  const host = $("live-servos");
+  host.innerHTML = `<div class="tablewrap" id="servo-table"><span class="mut">Reading the bus…</span></div>
+    <div class="btns"><button onclick="servo('wave')">Start wave</button><button class="stop" onclick="servo('stop')">Stop</button>
+    <span class="mut" id="servo-msg" style="align-self:center"></span></div>
+    <details><summary>Full servo page (graphs and every control)</summary><iframe loading="lazy" src="servos/" title="Servo page"></iframe></details>`;
+}
+
+async function servo(cmd) {
+  $("servo-msg").textContent = cmd === "stop" ? "stopping…" : "starting…";
+  try {
+    const r = await fetch("servos/api/" + cmd, { method: "POST" });
+    $("servo-msg").textContent = r.ok ? (cmd === "stop" ? "stop sent" : "wave on") : "the servo page said " + r.status;
+  } catch (e) { $("servo-msg").textContent = "not sent: " + e.message; }
+  loadServo();
+}
+
+function servoTable(sv) {
+  if (!sv || !sv.up) return `<span class="mut">${esc(sv ? sv.why : "no answer")}</span>`;
+  const rows = sv.servos.map((s) => `<tr><td>${s.ok ? '<span class="d ok"></span>' : '<span class="d bad"></span>'} ID ${s.id}</td>
+    <td>${s.deg ?? "–"}°</td><td>${s.pos ?? "–"}</td><td>${s.temp ?? "–"} °C</td><td>${s.volt ?? "–"} V</td>
+    <td>${s.load}</td><td>${s.current}</td><td>${s.speed ?? "–"}</td><td>${s.moving ? "yes" : "no"}</td></tr>`).join("");
+  return `<table><thead><tr><th>Servo</th><th>Angle</th><th>Encoder</th><th>Temp</th><th>Volt</th><th>Load</th><th>Current</th><th>Speed</th><th>Moving</th></tr></thead><tbody>${rows}</tbody></table>
+    <div class="mut">Wave ${sv.wave ? "running" : "off"}${sv.why ? " · " + esc(sv.why) : ""}${sv.moves ? " · " + sv.moves + " moves since " + esc(sv.started) : ""}. Load, current and speed are raw servo counts.</div>`;
+}
+
+function renderStatus(st) {
+  STATUS = st;
+  const sv = st.servo || {}, cam = st.cameras || {}, uq = st.unoq || {};
+  const servos = sv.up ? sv.servos : [];
+  const hot = servos.length ? Math.max(...servos.map((s) => s.temp || 0)) : null;
+  const vmin = servos.length ? Math.min(...servos.map((s) => s.volt || 99)) : null;
+  $("strip").innerHTML = [
+    ["Servo bus", sv.up ? `${servos.filter((s) => s.ok).length} of ${servos.length} answer` : "down", sv.up ? (sv.wave ? "wave running" : "holding / limp") : sv.why],
+    ["Hottest servo", hot != null ? hot + " °C" : "–", vmin != null ? "lowest supply " + vmin + " V" : ""],
+    ["Uno Q", uq.up ? "on USB" : uq.up === false ? "not on USB" : "unknown", uq.up ? uq.serials.join(", ") : uq.why],
+    ["Cameras", cam.up ? `${cam.live.length} live` : "down", cam.up ? (cam.live.join(", ") || Object.keys(cam.off || {}).length + " known, none plugged in") : cam.why],
+    ["Pages", `${st.up} of ${st.total} answer`, st.down ? st.down + " not answering" : st.unknown ? st.unknown + " could not be checked (network)" : "checked " + st.at.slice(11)],
+  ].map(([k, v, w]) => `<div class="tile"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="w">${esc(w || "")}</div></div>`).join("");
+  $("servo-table").innerHTML = servoTable(sv);
+  const fe = $("live-feeds");
+  if (fe) fe.innerHTML = `<div class="feeds">${sv.up ? "<span>servo encoders: live</span>" : "<span>servo encoders: off</span>"}${
+    cam.up ? (cam.live.map((c) => `<span>camera ${esc(c)}: live</span>`).join("") + Object.keys(cam.off || {}).map((c) => `<span>camera ${esc(c)}: not plugged in</span>`).join("")) : `<span>${esc(cam.why)}</span>`}</div>`;
+  const volts = servos.filter((s) => s.ok).map((s) => s.volt).filter((v) => v != null);
+  const co = $("live-connections");
+  if (co) co.innerHTML = `<div class="feeds"><span>${dot({ ok: uq.up, why: uq.why })} Uno Q USB (adb)</span><span>${dot({ ok: sv.up, why: sv.why })} URT-2 servo bus via Uno Q</span><span>${dot({ ok: sv.up ? (volts.length ? volts.every((v) => v >= 6.0) : null) : null, why: "servo supply" })} 7.4 V servo supply</span></div>`;
+  for (const s of SECTIONS) {
+    let bad = 0, ok = 0;
+    s.links.forEach((l, i) => {
+      const r = st.links[`${s.id}/${i}`];
+      const el = $(`dot-${s.id}-${i}`);
+      if (el) el.innerHTML = dot(r);
+      if (r && r.ok) ok++; else if (r && r.ok === false) bad++;
+    });
+    const c = $("chip-" + s.id);
+    if (c) c.className = "d " + (bad ? "bad" : ok ? "ok" : "");
+  }
+  $("foot").textContent = `microduck.console · checked ${st.at} from Leif's Mac · foreman/microduck-assembly`;
+}
+
+async function loadStatus() {
+  try { renderStatus(await (await fetch("api/status")).json()); } catch (e) { $("sub").textContent = "Status not answering: " + e.message; }
+}
+const loadServo = loadStatus;
+(async () => {
+  SECTIONS = (await (await fetch("api/sections")).json()).sections;
+  renderSections();
+  await loadStatus();
+  setInterval(loadStatus, 3000);
+})();
+</script>
+</body>
+</html>

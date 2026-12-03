@@ -1,0 +1,21 @@
+{
+ "name": "duckling-idler-spacer",
+ "family": "spacer",
+ "params": [
+  [
+   "od",
+   6
+  ],
+  [
+   "id",
+   3.2
+  ],
+  [
+   "h",
+   3
+  ]
+ ],
+ "process": "fdm-pla",
+ "qty": 12,
+ "role": "Idler-side axle spacer opposite each servo horn"
+}

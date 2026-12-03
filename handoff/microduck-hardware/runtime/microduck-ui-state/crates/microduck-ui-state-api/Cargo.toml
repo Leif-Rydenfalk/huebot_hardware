@@ -1,0 +1,7 @@
+[package]
+name = "microduck-ui-state-api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ce-wire = { git = "https://github.com/Leif-Rydenfalk/rust-stack", rev = "8d3ae1f4562dc3c5ae4a3873e21f9f8f272db918", default-features = false, features = ["codec"] }
