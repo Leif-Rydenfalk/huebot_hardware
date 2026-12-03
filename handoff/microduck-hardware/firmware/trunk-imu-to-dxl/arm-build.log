@@ -1,0 +1,12 @@
+mkdir -p /tmp/trunk-imu-scrapmeta-build
+arm-none-eabi-gcc -std=c11 -Wall -Wextra -O2 -g \
+		-mcpu=cortex-m0plus -mthumb \
+		-DMD_PLATFORM_STM32G031 \
+		-Iinclude \
+		-Tplatform/stm32g031/STM32G031F8Px_FLASH.ld \
+		-Wl,--gc-sections -ffunction-sections -fdata-sections \
+		src/main.c src/dxl_crc.c src/half_float.c src/imu_pack.c src/control_table.c src/dxl_slave.c src/lsm6dsv16x.c platform/stm32g031/board_g031.c platform/stm32g031/startup_stm32g031xx.s platform/stm32g031/syscalls.c -o /tmp/trunk-imu-scrapmeta-build/imu_to_dxl.elf -lc -lm -lnosys
+arm-none-eabi-objcopy -O binary /tmp/trunk-imu-scrapmeta-build/imu_to_dxl.elf /tmp/trunk-imu-scrapmeta-build/imu_to_dxl.bin
+arm-none-eabi-size /tmp/trunk-imu-scrapmeta-build/imu_to_dxl.elf
+   text	   data	    bss	    dec	    hex	filename
+   4348	      0	   1512	   5860	   16e4	/tmp/trunk-imu-scrapmeta-build/imu_to_dxl.elf

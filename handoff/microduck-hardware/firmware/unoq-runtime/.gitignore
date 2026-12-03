@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+target/
+build/
+dist/
+.venv/
+tools/vision-bench/.cache/
+tools/vision-bench/models/
+tools/speech-bench/.cache/
+tools/speech-bench/results/clips/

@@ -1,0 +1,137 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/README.md",
+    "path": "scrapmeta/imu_to_dxl/README.md",
+    "sha256": "8e2cebdfeb06910b05071943437fb755863e9eadef5f87347409026bd71eb076"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/docs/hardware.md",
+    "path": "scrapmeta/imu_to_dxl/docs/hardware.md",
+    "sha256": "27c2373582cae1e6faa48707356f7fab570001b5883299b4a01d216cdec82dee"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/docs/protocol.md",
+    "path": "scrapmeta/imu_to_dxl/docs/protocol.md",
+    "sha256": "6e15534ae0d15548e6baeef7fc7ad577adafb965a32e3ce601a172b1308eef76"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/Makefile",
+    "path": "scrapmeta/imu_to_dxl/firmware/Makefile",
+    "sha256": "44756fb364312ba9d3707524054e458d9825e17e29facb6045059c69bacac1d3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/include/board.h",
+    "path": "scrapmeta/imu_to_dxl/firmware/include/board.h",
+    "sha256": "198b9b3a862bc9de45bb82101b9e7011a695d9208fb1272250f1def4d76ab284"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/include/control_table.h",
+    "path": "scrapmeta/imu_to_dxl/firmware/include/control_table.h",
+    "sha256": "5f370f88aa95c3a6fa95cc7b148b5dd262ffaeaa2724c5299388654a45fb3a07"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/include/dxl_crc.h",
+    "path": "scrapmeta/imu_to_dxl/firmware/include/dxl_crc.h",
+    "sha256": "59a81b86b3e8867e0a063d83c64b4ab154cf335ef172eaa159ec8aa873923e08"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/include/dxl_slave.h",
+    "path": "scrapmeta/imu_to_dxl/firmware/include/dxl_slave.h",
+    "sha256": "00ee34b532e5bca3ba6665e71b4d213a53fa995830bdeea54eac8878d923c873"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/include/half_float.h",
+    "path": "scrapmeta/imu_to_dxl/firmware/include/half_float.h",
+    "sha256": "4c2629891b4558353da4152bb07068a259d2e6d26a2018953943a38761422127"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/include/imu_pack.h",
+    "path": "scrapmeta/imu_to_dxl/firmware/include/imu_pack.h",
+    "sha256": "82ea85243c0da8a4c1b232c4de5aebf6c010a7372bb67d30090bf100b9194577"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/include/lsm6dsv16x.h",
+    "path": "scrapmeta/imu_to_dxl/firmware/include/lsm6dsv16x.h",
+    "sha256": "46037af2548da07350653dd697c2e8a103a887e5a1e556ab1b0d5d02bf72f1ec"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/include/md_config.h",
+    "path": "scrapmeta/imu_to_dxl/firmware/include/md_config.h",
+    "sha256": "8648df1ea3c79174e0085238dbfe7eb304621f91801b5a0623d7d72394abc70b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/platform/host/board_host.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/platform/host/board_host.c",
+    "sha256": "1a928964b770c8e256643213acc7e15ee2554dc28aa0401d3b4b1f30682affeb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/platform/host/host_test.h",
+    "path": "scrapmeta/imu_to_dxl/firmware/platform/host/host_test.h",
+    "sha256": "a3323a4199bf4a83675db3d98e569a26edd6d15870c124fef65b4c2e4602f9a7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/platform/stm32g031/STM32G031F8Px_FLASH.ld",
+    "path": "scrapmeta/imu_to_dxl/firmware/platform/stm32g031/STM32G031F8Px_FLASH.ld",
+    "sha256": "3c85ce93d2743f390c51b831a1a032aaba9748cec47b1ea696bb238010cafdc2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/platform/stm32g031/board_g031.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/platform/stm32g031/board_g031.c",
+    "sha256": "6f0705439b6b4c0522aea3387fe86987ad63e3250de84e23eab52821bf727030"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/platform/stm32g031/startup_stm32g031xx.s",
+    "path": "scrapmeta/imu_to_dxl/firmware/platform/stm32g031/startup_stm32g031xx.s",
+    "sha256": "ffef798ba4348dc99c99edc5bb77020ad7ef0d6f0da69a2f2865bb6085f165be"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/platform/stm32g031/syscalls.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/platform/stm32g031/syscalls.c",
+    "sha256": "365bad33692e3bc1dc553bff81a11edbe16564bfa7dedc791270e12a34fa03c5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/src/control_table.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/src/control_table.c",
+    "sha256": "7227e85da5ee924ac055c808758bee8979e6cb449ede12ee40046dd8a59627c7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/src/dxl_crc.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/src/dxl_crc.c",
+    "sha256": "feece2b9f007e5845fe1d1eaf9e1fab6ae31998cec2b3598f572d4037931efd2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/src/dxl_slave.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/src/dxl_slave.c",
+    "sha256": "fabe00b67b025a0fb841cca975b95512eeb7496139389cbb8b29bdf36eea5fbc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/src/half_float.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/src/half_float.c",
+    "sha256": "e103d2fe0bed7fad7f3720f517942d61d304d90299023ee57d3838f406e7417c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/src/imu_pack.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/src/imu_pack.c",
+    "sha256": "616f756e8fb3fc87b18516c67c9e0a3181e1c6eb759a0d67433953da0f5ad000"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/src/lsm6dsv16x.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/src/lsm6dsv16x.c",
+    "sha256": "74de9e3181d4d65fae2213a27d9bbeed229405f29d6eba03b74dd0f62e309f0a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/src/main.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/src/main.c",
+    "sha256": "8a71a80b8b5d0ba0feaa88f8703b79556a98835443d6a42062f2471788ce8116"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/firmware/tests/test_host.c",
+    "path": "scrapmeta/imu_to_dxl/firmware/tests/test_host.c",
+    "sha256": "77d6967fdd9b2fb9a591c1bb2c3917293e97a045decee5b858e858a30c750c1e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ScrapMeta/microduck-diy/14ebc239f8f4fae2e287a554e4b6f60afa1359e2/imu_to_dxl/LICENSE",
+    "path": "scrapmeta/imu_to_dxl/LICENSE",
+    "sha256": "a1285d47b0e6ef205165a5acb9ac305691581480c53dedfc14890c6e9b345c36"
+  }
+]

@@ -1,0 +1,12 @@
+#!/bin/sh
+# unoq-ssh [command...]: admin shell on Huey's UNO Q (CPH08), no USB needed.
+# Tries the LAN first (192.168.1.115); if that fails, opens the ce-net tunnel
+# (wallet alias "huey", full-admin grant nonce 1791112601) and goes through the mesh.
+# Root: `sudo` needs no password (/etc/sudoers.d/95-foreman-admin). Doc: docs/REMOTE-ADMIN.md
+KEY="$HOME/.ssh/unoq_cph08"; LAN=192.168.1.115; PORT=2238
+OPTS="-i $KEY -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=accept-new"
+if [ "$1" = "--mesh" ]; then shift; else
+  if nc -z -G 3 "$LAN" 22 2>/dev/null; then exec ssh $OPTS -o ConnectTimeout=8 arduino@"$LAN" "$@"; fi
+fi
+nc -z -G 2 localhost "$PORT" 2>/dev/null || { ce tunnel huey "$PORT:22" >/dev/null 2>&1 & sleep 5; }
+exec ssh $OPTS -o ConnectTimeout=15 -p "$PORT" arduino@localhost "$@"

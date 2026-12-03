@@ -1,0 +1,103 @@
+{
+ "tof": [
+  {
+   "pilot": "ToF",
+   "x": -8.86,
+   "z": 45.14,
+   "pilot_d": 1.7,
+   "pilot_depth": 4.2,
+   "board_mm": 1.02,
+   "screw": "M2x5",
+   "entry_y": -56.9,
+   "floor_y": -61.1,
+   "tip_y": -60.88,
+   "bite_mm": 3.98,
+   "behind_floor_mm": 0.7
+  },
+  {
+   "pilot": "ToF",
+   "x": 8.92,
+   "z": 45.14,
+   "pilot_d": 1.7,
+   "pilot_depth": 4.2,
+   "board_mm": 1.02,
+   "screw": "M2x5",
+   "entry_y": -56.9,
+   "floor_y": -61.1,
+   "tip_y": -60.88,
+   "bite_mm": 3.98,
+   "behind_floor_mm": 0.7
+  }
+ ],
+ "camera_clamp": [
+  {
+   "pilot": "camera clamp",
+   "x": -28.9,
+   "z": 8.6,
+   "pilot_d": 1.7,
+   "pilot_depth": 9.0,
+   "leg_mm": 3.2,
+   "screw": "M2x8",
+   "cb_floor_y": -39.6,
+   "tip_y": -47.6,
+   "bite_mm": 4.8,
+   "pilot_left_mm": 4.2
+  },
+  {
+   "pilot": "camera clamp",
+   "x": -28.9,
+   "z": 31.4,
+   "pilot_d": 1.7,
+   "pilot_depth": 9.0,
+   "leg_mm": 3.2,
+   "screw": "M2x8",
+   "cb_floor_y": -39.6,
+   "tip_y": -47.6,
+   "bite_mm": 4.8,
+   "pilot_left_mm": 4.2
+  },
+  {
+   "pilot": "camera clamp",
+   "x": 28.9,
+   "z": 8.6,
+   "pilot_d": 1.7,
+   "pilot_depth": 9.0,
+   "leg_mm": 3.2,
+   "screw": "M2x8",
+   "cb_floor_y": -39.6,
+   "tip_y": -47.6,
+   "bite_mm": 4.8,
+   "pilot_left_mm": 4.2
+  },
+  {
+   "pilot": "camera clamp",
+   "x": 28.9,
+   "z": 31.4,
+   "pilot_d": 1.7,
+   "pilot_depth": 9.0,
+   "leg_mm": 3.2,
+   "screw": "M2x8",
+   "cb_floor_y": -39.6,
+   "tip_y": -47.6,
+   "bite_mm": 4.8,
+   "pilot_left_mm": 4.2
+  }
+ ],
+ "counts": {
+  "before": {
+   "M2x5": 102,
+   "M2x8": 16,
+   "M2x4": 2,
+   "M2x5_16": 4,
+   "standoffs": 3
+  },
+  "after": {
+   "M2x5": 104,
+   "M2x8": 20,
+   "M2x4": 0,
+   "M2x5_16": 0,
+   "standoffs": 3
+  }
+ },
+ "keys": "one 1.5 mm hex key (the 2 mm key leaves with M2.5x16)"
+}

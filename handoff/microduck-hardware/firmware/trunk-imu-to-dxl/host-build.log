@@ -1,0 +1,25 @@
+mkdir -p /tmp/trunk-imu-scrapmeta-build
+gcc -std=c11 -Wall -Wextra -O2 -Iinclude -Iplatform/host src/dxl_crc.c src/half_float.c src/imu_pack.c src/control_table.c src/dxl_slave.c src/lsm6dsv16x.c platform/host/board_host.c tests/test_host.c -lm -o /tmp/trunk-imu-scrapmeta-build/host_test
+/tmp/trunk-imu-scrapmeta-build/host_test
+ok: half(1.0)==0x3C00
+ok: half decode 1.0
+ok: SFLP init with register readback
+ok: SFLP game enable bit1
+ok: SFLP game FIFO enable bit1
+ok: SFLP 60Hz ODR in bits5:3
+ok: SFLP init bit1
+ok: FIFO tag decodes from bits7:3
+ok: gyro x le
+ok: gyro y le
+ok: quat x half le
+ok: ping status
+ok: read status len
+ok: read gyro x in params
+ok: read quat half
+ok: sync_read ID200 first
+ok: overlong read returns data range
+ok: overlong write returns data range
+ok: status stuffs FF FF FD and CRC covers wire packet
+ok: RX unstuffing preserves write payload
+ok: TX direction returns to RX without self-listen state
+all tests passed

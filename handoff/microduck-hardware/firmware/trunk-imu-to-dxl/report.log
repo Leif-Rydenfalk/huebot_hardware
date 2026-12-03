@@ -1,0 +1,17 @@
+{
+  "counter_as_sensor_freshness": "FAIL:30 empty-FIFO polls advance counter while quaternion and live status remain unchanged",
+  "build": {
+    "text_bytes": 4348,
+    "data_bytes": 0,
+    "bss_bytes": 1512,
+    "bss_detail": {
+      "variables": 488,
+      "reserved_heap": 1024
+    },
+    "toolchain": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623",
+    "artifacts": {
+      "imu_to_dxl.bin": "431e5a26fc3ed1c35b4990ca40978ffee96f1e698e6e406ab59392b16bd5dc90",
+      "imu_to_dxl.elf": "cbf7a41c9b2a5e9be5410a3c94e17d116413fc0c59f6d743526bacfca66b5e3c"
+    }
+  }
+}
